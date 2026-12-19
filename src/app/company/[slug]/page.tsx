@@ -4,7 +4,7 @@ import { BrandTitle } from "@/components/BrandTitle";
 import { CompanyBenefits } from "@/components/CompanyBenefits";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
-import { getCompany, getCompanySlugs } from "@/lib/companies";
+import { getCompany, getCompanyOptions, getCompanySlugs } from "@/lib/companies";
 
 type CompanyPageProps = { params: Promise<{ slug: string }> };
 
@@ -34,7 +34,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
     <PageCard>
       <BrandTitle as="p" />
       <CompanySearchForm
-        companySlugs={getCompanySlugs()}
+        companies={getCompanyOptions()}
         compact
         className="mt-6"
       />

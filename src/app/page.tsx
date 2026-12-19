@@ -1,7 +1,7 @@
 import { BrandTitle } from "@/components/BrandTitle";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
-import { getCompanySlugs } from "@/lib/companies";
+import { getCompanyOptions } from "@/lib/companies";
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
         Find out if your employer matches donations, matches volunteer hours,
         or gives you paid time off to volunteer.
       </p>
-      <CompanySearchForm companySlugs={getCompanySlugs()} className="mt-6" />
+      <CompanySearchForm companies={getCompanyOptions()} className="mt-6" />
     </PageCard>
   );
 }
