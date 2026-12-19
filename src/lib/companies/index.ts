@@ -1,8 +1,11 @@
 import data from "../../../data/companies.json";
 import { CompaniesSchema, type Company } from "./schema";
+import { compareCompanies } from "./score";
 import type { CompanyOption } from "./search";
 
-export type { BenefitStatus, Company, Verification } from "./schema";
+export type { BenefitStatus, Company, Tier, Verification } from "./schema";
+export { daysText } from "./format";
+export { compareCompanies, tierScore } from "./score";
 
 // Validated once at build time, so a bad data file fails the build.
 const companies: Company[] = CompaniesSchema.parse(data);
@@ -24,13 +27,10 @@ export function getCompanyOptions(): CompanyOption[] {
   return companies.map(({ slug, name }) => ({ slug, name }));
 }
 
-/** Verified companies, highest rank first (ties by name); all of them unless `limit` is given. */
+/** Verified companies, best first (see compareCompanies); all of them unless `limit` is given. */
 export function getTopVerifiedCompanies(limit?: number): Company[] {
   return companies
     .filter((company) => company.verified)
-    .sort(
-      (a, b) =>
-        (b.rank ?? 0) - (a.rank ?? 0) || a.name.localeCompare(b.name),
-    )
+    .sort(compareCompanies)
     .slice(0, limit);
 }

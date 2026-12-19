@@ -11,6 +11,16 @@ export type BenefitStatus = z.infer<typeof BenefitStatusSchema>;
 const DetailText = z.string().min(1).optional();
 
 /**
+ * How a benefit compares with other companies' (Sheet columns "Relative Rank:
+ * Donation Match", "Relative Rank: Volunteer Match" and "Relative Rank:
+ * VTO"): S is offered but
+ * relatively low, M is pretty good, L is top tier. Absent when the Sheet has
+ * no tier for it.
+ */
+export const TierSchema = z.enum(["S", "M", "L"]);
+export type Tier = z.infer<typeof TierSchema>;
+
+/**
  * Who confirmed the company's benefits. Sheet columns "Official Verified" and
  * "Employee Verified"; only a "Y" counts. Absent when neither is "Y".
  */
@@ -21,21 +31,28 @@ export const CompanySchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: z.string().min(1),
   verified: VerificationSchema.optional(),
-  /** Sheet column "Rank": a score where higher ranks first. Absent when blank. */
-  rank: z.number().int().nonnegative().optional(),
+  /**
+   * Sheet column "Rank": a finer-grained score, higher first. Breaks ties
+   * between companies with the same tier score. Absent when blank.
+   */
+  rank: z.number().nonnegative().optional(),
   donationMatch: z.object({
     status: BenefitStatusSchema,
     ratio: DetailText,
     annualMax: DetailText,
+    tier: TierSchema.optional(),
   }),
   volunteerMatch: z.object({
     status: BenefitStatusSchema,
     grantPerHour: DetailText,
     annualMax: DetailText,
+    tier: TierSchema.optional(),
   }),
   volunteerTimeOff: z.object({
     status: BenefitStatusSchema,
+    /** Days off a year, usually a bare number ("2.5"); the Sheet may say more. */
     paidTime: DetailText,
+    tier: TierSchema.optional(),
   }),
 });
 export type Company = z.infer<typeof CompanySchema>;

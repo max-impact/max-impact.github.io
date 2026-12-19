@@ -8,7 +8,8 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -22,12 +23,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$10,000 (combined with donation match)"
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -40,11 +43,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$20.00"
+      "grantPerHour": "$20.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -57,20 +62,20 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
     "slug": "allianz-life",
     "name": "Allianz Life",
-    "rank": 0,
+    "rank": 1,
     "donationMatch": {
       "status": "unknown"
     },
@@ -81,7 +86,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -106,12 +112,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -125,12 +133,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$10,000 (combined with donation match)"
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -154,7 +164,7 @@
   {
     "slug": "associated-bank",
     "name": "Associated Bank",
-    "rank": 250,
+    "rank": 251,
     "donationMatch": {
       "status": "unknown"
     },
@@ -165,52 +175,59 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours (plus 4 hours for Day of Service)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
     "slug": "atlassian",
     "name": "Atlassian",
-    "rank": 1000,
+    "rank": 1005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "unknown"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours (5 days)"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
     "slug": "autodesk",
     "name": "Autodesk",
-    "rank": 5000,
+    "rank": 5006,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00 ($100 per 10 hrs)"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "48 hours (full-time); 24 hours (20-29 hrs/week)"
+      "paidTime": "6",
+      "tier": "L"
     }
   },
   {
     "slug": "bdo-usa",
     "name": "BDO USA",
-    "rank": 0,
+    "rank": 300,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$300 (secondary source; min $25; period unclear)"
+      "annualMax": "$300",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program"
@@ -222,26 +239,29 @@
   {
     "slug": "blackrock",
     "name": "BlackRock",
-    "rank": 10000,
+    "rank": 10002,
     "donationMatch": {
       "status": "program",
       "ratio": "Up to 2:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$10,000 (combined with donation match)"
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours (2 days)"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
     "slug": "blue-cross-and-blue-shield-of-rhode-island",
     "name": "Blue Cross & Blue Shield of Rhode Island",
-    "rank": 0,
+    "rank": 1.5,
     "donationMatch": {
       "status": "unknown"
     },
@@ -250,7 +270,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "12 hours"
+      "paidTime": "1.5",
+      "tier": "S"
     }
   },
   {
@@ -275,7 +296,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
@@ -287,35 +309,40 @@
   {
     "slug": "cadence-design-systems",
     "name": "Cadence Design Systems",
-    "rank": 3500,
+    "rank": 3505,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,500"
+      "annualMax": "$2,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
     "slug": "carmax",
     "name": "CarMax",
-    "rank": 0,
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000 (combined with volunteer hours)"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$15.00",
-      "annualMax": "$5,000 combined with donation match"
+      "annualMax": "$5,000 combined with donation match",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -342,12 +369,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -356,20 +385,23 @@
   {
     "slug": "cisco-systems",
     "name": "Cisco Systems",
-    "rank": 10000,
+    "rank": 10010,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$10,000 (combined with donation match)"
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "80 hours"
+      "paidTime": "10",
+      "tier": "L"
     }
   },
   {
@@ -390,7 +422,7 @@
     "slug": "criteo",
     "name": "Criteo",
     "verified": "company",
-    "rank": 0,
+    "rank": 2,
     "donationMatch": {
       "status": "unknown"
     },
@@ -399,7 +431,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours (2 days)"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -423,11 +456,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$15.00 ($150 per 10 hrs)"
+      "grantPerHour": "$15.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -436,18 +471,20 @@
   {
     "slug": "delta-air-lines",
     "name": "Delta Air Lines",
-    "rank": 0,
+    "rank": 1,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000 (education only)"
+      "annualMax": "$5,000 (education only)",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "1 day (Great Delta Give-Back, 2019)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -457,20 +494,20 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,500"
+      "annualMax": "$2,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
     "slug": "dow",
     "name": "Dow",
-    "rank": 0,
+    "rank": 1.5,
     "donationMatch": {
       "status": "unknown"
     },
@@ -479,38 +516,43 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "12 hours"
+      "paidTime": "1.5",
+      "tier": "S"
     }
   },
   {
     "slug": "dropbox",
     "name": "Dropbox",
-    "rank": 2000,
+    "rank": 2004,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "32 hours (4 days)"
+      "paidTime": "4",
+      "tier": "M"
     }
   },
   {
     "slug": "elevance-health",
     "name": "Elevance Health",
-    "rank": 0,
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000 per year"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program"
@@ -520,38 +562,44 @@
     "slug": "entergy",
     "name": "Entergy",
     "verified": "company",
-    "rank": 0,
+    "rank": 2,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$3,000 (education only)"
+      "annualMax": "$3,000 (education only)",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$12.50 ($250 per 20 hrs)",
-      "annualMax": "$750 per year"
+      "grantPerHour": "$12.50",
+      "annualMax": "$750 per year",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
     "slug": "experian",
     "name": "Experian",
-    "rank": 0,
+    "rank": 502,
     "donationMatch": {
       "status": "program",
-      "annualMax": "$500 per fiscal year"
+      "annualMax": "$500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$25 up to $1,500 per year to nonprofit for tracked volunteer hours (exact per-hour basis unclear)",
-      "annualMax": "$1,500 per year"
+      "grantPerHour": "$25.00",
+      "annualMax": "$1,500 per year",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -566,18 +614,18 @@
       "status": "unknown"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
     "slug": "freeport-mcmoran",
     "name": "Freeport-McMoRan",
-    "rank": 0,
+    "rank": 40000,
     "donationMatch": {
       "status": "program",
       "ratio": "2:1 on first $1,000 per nonprofit, then 1:1",
-      "annualMax": "$40,000 per year"
+      "annualMax": "$40,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
@@ -596,7 +644,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
@@ -612,12 +661,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$300"
+      "annualMax": "$300",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -632,8 +683,9 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$500 per 50 hrs",
-      "annualMax": "$500 per organization"
+      "grantPerHour": "$10.00",
+      "annualMax": "$500 per organization",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -642,62 +694,70 @@
   {
     "slug": "godaddy",
     "name": "GoDaddy",
-    "rank": 1500,
+    "rank": 1502.5,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,500"
+      "annualMax": "$1,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$35.00",
-      "annualMax": "$1,500 (combined with donation match)"
+      "annualMax": "$1,500 (combined with donation match)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "20 hours"
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
     "slug": "goldman-sachs",
     "name": "Goldman Sachs",
     "verified": "company",
-    "rank": 20000,
+    "rank": 20001,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$20,000"
+      "annualMax": "$20,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours (1 day)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
     "slug": "google",
     "name": "Google",
-    "rank": 10000,
+    "rank": 10002.5,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "20 hours"
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
     "slug": "hasbro",
     "name": "Hasbro",
-    "rank": 0,
+    "rank": 6,
     "donationMatch": {
       "status": "unknown"
     },
@@ -706,33 +766,37 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "48 hours (4 hours per month)"
+      "paidTime": "6",
+      "tier": "L"
     }
   },
   {
     "slug": "hewlett-packard-enterprise",
     "name": "Hewlett Packard Enterprise",
-    "rank": 5000,
+    "rank": 5008,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$5,000 (combined with donation match)"
+      "annualMax": "$5,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "60 hours"
+      "paidTime": "8",
+      "tier": "L"
     }
   },
   {
     "slug": "hitachi-vantara",
     "name": "Hitachi Vantara",
     "verified": "company",
-    "rank": 0,
+    "rank": 1,
     "donationMatch": {
       "status": "none"
     },
@@ -741,7 +805,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours (full-time); 4 hours (part-time)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -761,19 +826,22 @@
   {
     "slug": "hp-inc",
     "name": "HP Inc",
-    "rank": 5000,
+    "rank": 5006,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$5.00 ($50 per 10 hrs, per quarter)"
+      "grantPerHour": "$5.00",
+      "tier": "S"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "48 hours (4 hrs/month)"
+      "paidTime": "6",
+      "tier": "L"
     }
   },
   {
@@ -783,16 +851,17 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$1,000 (100 hrs/yr)"
+      "annualMax": "$1,000 (100 hrs/yr)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
@@ -802,11 +871,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -815,19 +886,22 @@
   {
     "slug": "intuit",
     "name": "Intuit",
-    "rank": 5000,
+    "rank": 5005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
@@ -847,18 +921,20 @@
   {
     "slug": "johnson-and-johnson",
     "name": "Johnson & Johnson",
-    "rank": 20000,
+    "rank": 20002,
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
-      "annualMax": "$20,000"
+      "annualMax": "$20,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -868,11 +944,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00 ($150 per 15 hrs)"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -881,36 +959,40 @@
   {
     "slug": "juniper-networks",
     "name": "Juniper Networks",
-    "rank": 1000,
+    "rank": 1005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours (1 week)"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
     "slug": "keybank",
     "name": "KeyBank",
     "verified": "company",
-    "rank": 2000,
+    "rank": 2001,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "unknown"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "1 day (Neighbors Make the Difference Day)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -920,7 +1002,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1 (2:1 for some schools/mental health/relief fund)",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
@@ -939,7 +1022,8 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -952,11 +1036,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -969,7 +1055,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1 (100%)",
-      "annualMax": "No upper limit stated"
+      "annualMax": "No upper limit stated",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
@@ -986,12 +1073,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$15,000"
+      "annualMax": "$15,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$15,000 (combined with donation match)"
+      "annualMax": "$15,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1000,7 +1089,7 @@
   {
     "slug": "louisiana-blue",
     "name": "Louisiana Blue",
-    "rank": 0,
+    "rank": 2,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1009,7 +1098,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -1019,12 +1109,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1033,20 +1125,23 @@
   {
     "slug": "mastercard",
     "name": "Mastercard",
-    "rank": 10000,
+    "rank": 10005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$12.50 ($500 per 40 hrs)",
-      "annualMax": "$10,000 (combined with donation match)"
+      "grantPerHour": "$12.50",
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours (5 days)"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
@@ -1056,7 +1151,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$200"
+      "annualMax": "$200",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1074,12 +1170,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$30,000"
+      "annualMax": "$30,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$12.50 ($500 per 40 hrs)",
-      "annualMax": "$1,000 (80 hrs)"
+      "grantPerHour": "$12.50",
+      "annualMax": "$1,000 (80 hrs)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1088,19 +1186,22 @@
   {
     "slug": "metlife",
     "name": "MetLife",
-    "rank": 5000,
+    "rank": 5001,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$35.00"
+      "grantPerHour": "$35.00",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "1 day"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -1111,12 +1212,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$15,000"
+      "annualMax": "$15,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$15,000 (combined with donation match)"
+      "annualMax": "$15,000 (combined with donation match)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1125,7 +1228,7 @@
   {
     "slug": "millerknoll",
     "name": "MillerKnoll",
-    "rank": 0,
+    "rank": 1,
     "donationMatch": {
       "status": "program"
     },
@@ -1134,7 +1237,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "1 day (company closed Global Day of Purpose)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -1144,12 +1248,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$50.00",
-      "annualMax": "$20,000"
+      "annualMax": "$20,000",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1162,12 +1268,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$25,000"
+      "annualMax": "$25,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$2,500"
+      "annualMax": "$2,500",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1176,7 +1284,7 @@
   {
     "slug": "northern-trust",
     "name": "Northern Trust",
-    "rank": 0,
+    "rank": 2,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1185,7 +1293,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours (2 paid days)"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -1195,39 +1304,42 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$30.00",
-      "annualMax": "$10,000 (combined with donation match)"
+      "annualMax": "$10,000 (combined with donation match)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
     "slug": "okta",
     "name": "Okta",
-    "rank": 500,
+    "rank": 504,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$500"
+      "annualMax": "$500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "32 hours (4 days)"
+      "paidTime": "4",
+      "tier": "M"
     }
   },
   {
     "slug": "old-national-bank",
     "name": "Old National Bank",
-    "rank": 0,
+    "rank": 3,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1236,24 +1348,27 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "24 hours"
+      "paidTime": "3",
+      "tier": "M"
     }
   },
   {
     "slug": "oracle",
     "name": "Oracle",
-    "rank": 1000,
+    "rank": 1005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
@@ -1262,7 +1377,8 @@
     "rank": 15500,
     "donationMatch": {
       "status": "program",
-      "annualMax": "$15,500"
+      "annualMax": "$15,500",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program"
@@ -1278,11 +1394,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$25.00"
+      "grantPerHour": "$25.00",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1309,12 +1427,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$20.00",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1327,12 +1447,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$15,000"
+      "annualMax": "$15,000",
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "Unknown (third-party: up to 160 hrs/yr)"
+      "annualMax": "Unknown (third-party: up to 160 hrs/yr)",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1355,19 +1477,22 @@
   {
     "slug": "pinterest",
     "name": "Pinterest",
-    "rank": 1000,
+    "rank": 1005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$30.00"
+      "grantPerHour": "$30.00",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
@@ -1377,7 +1502,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
@@ -1389,7 +1515,7 @@
   {
     "slug": "point32health",
     "name": "Point32Health",
-    "rank": 0,
+    "rank": 3,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1398,26 +1524,30 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "24 hours"
+      "paidTime": "3",
+      "tier": "M"
     }
   },
   {
     "slug": "prudential-financial",
     "name": "Prudential Financial",
-    "rank": 5500,
+    "rank": 5501,
     "donationMatch": {
       "status": "program",
       "ratio": "Unknown (ratio not stated)",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$500"
+      "annualMax": "$500",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "1 day (personal volunteer day)"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
@@ -1427,11 +1557,13 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,500"
+      "annualMax": "$2,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$16.67 ($250 per 15 hrs)"
+      "grantPerHour": "$16.67",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1441,7 +1573,7 @@
     "slug": "reddit",
     "name": "Reddit",
     "verified": "employee",
-    "rank": 0,
+    "rank": 12,
     "donationMatch": {
       "status": "none"
     },
@@ -1450,7 +1582,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "96 hours (12 days, 1x/month)"
+      "paidTime": "12",
+      "tier": "L"
     }
   },
   {
@@ -1488,62 +1621,70 @@
   {
     "slug": "salesforce",
     "name": "Salesforce",
-    "rank": 10000,
+    "rank": 10007,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "56 hours (7 days)"
+      "paidTime": "7",
+      "tier": "L"
     }
   },
   {
     "slug": "servicenow",
     "name": "ServiceNow",
     "verified": "company",
-    "rank": 1000,
+    "rank": 1002.5,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "20 hours"
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
     "slug": "splunk",
     "name": "Splunk",
-    "rank": 11000,
+    "rank": 11005,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "40 hours (5 days)"
+      "paidTime": "5",
+      "tier": "M"
     }
   },
   {
     "slug": "standard-chartered-bank",
     "name": "Standard Chartered Bank",
-    "rank": 0,
+    "rank": 3,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1552,7 +1693,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "3 days"
+      "paidTime": "3",
+      "tier": "M"
     }
   },
   {
@@ -1562,12 +1704,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$5.00",
-      "annualMax": "$1,000 (combined with donation match)"
+      "annualMax": "$1,000 (combined with donation match)",
+      "tier": "S"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1576,19 +1720,22 @@
   {
     "slug": "state-street",
     "name": "State Street",
-    "rank": 10000,
+    "rank": 10004,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$31.25 ($250 per 8 hrs)"
+      "grantPerHour": "$31.25",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "32 hours (4 days)"
+      "paidTime": "4",
+      "tier": "M"
     }
   },
   {
@@ -1598,7 +1745,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -1614,15 +1762,16 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$350"
+      "annualMax": "$350",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$20.00"
+      "grantPerHour": "$20.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "Not stated"
+      "status": "program"
     }
   },
   {
@@ -1634,7 +1783,8 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1646,7 +1796,8 @@
     "rank": 1500,
     "donationMatch": {
       "status": "program",
-      "annualMax": "$1,500"
+      "annualMax": "$1,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program"
@@ -1659,26 +1810,29 @@
     "slug": "the-hershey-company",
     "name": "The Hershey Company",
     "verified": "company",
-    "rank": 0,
+    "rank": 5002,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000 (annual matching gifts); $10,000 (Season of Giving payroll giving)"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$500 per 50 hrs (Dollars for Doers)",
-      "annualMax": "$500 per calendar year"
+      "grantPerHour": "$10.00",
+      "annualMax": "$500 per calendar year",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "2 days"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
     "slug": "total-quality-logistics",
     "name": "Total Quality Logistics",
-    "rank": 0,
+    "rank": 1,
     "donationMatch": {
       "status": "program",
       "ratio": "1:2 (50% match)"
@@ -1688,24 +1842,27 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours"
+      "paidTime": "1",
+      "tier": "S"
     }
   },
   {
     "slug": "twilio",
     "name": "Twilio",
-    "rank": 1000,
+    "rank": 1002.5,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "20 hours"
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
@@ -1730,7 +1887,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,500"
+      "annualMax": "$2,500",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1744,11 +1902,12 @@
     "slug": "usaa",
     "name": "USAA",
     "verified": "company",
-    "rank": 1000,
+    "rank": 1002,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1756,25 +1915,29 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
     "slug": "visa",
     "name": "Visa",
-    "rank": 10000,
+    "rank": 10002,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -1784,7 +1947,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000"
+      "annualMax": "$5,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "none"
@@ -1800,7 +1964,8 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$6,000"
+      "annualMax": "$6,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "none"
@@ -1812,11 +1977,12 @@
   {
     "slug": "wells-fargo",
     "name": "Wells Fargo",
-    "rank": 4000,
+    "rank": 4002,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$2,000"
+      "annualMax": "$2,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1824,7 +1990,8 @@
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "16 hours"
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -1834,12 +2001,14 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$40.00 ($1,000 per 25 hrs)",
-      "annualMax": "$1,000"
+      "grantPerHour": "$40.00",
+      "annualMax": "$1,000",
+      "tier": "L"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1855,8 +2024,9 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$20.00 ($500 per 25 hrs)",
-      "annualMax": "$2,000 per year (100 hrs); up to 4 requests/yr; $10,000 max per nonprofit"
+      "grantPerHour": "$20.00",
+      "annualMax": "$2,000 per year (100 hrs); up to 4 requests/yr; $10,000 max per nonprofit",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1865,38 +2035,44 @@
   {
     "slug": "youtube",
     "name": "YouTube",
-    "rank": 10000,
+    "rank": 10002.5,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$10,000"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$10.00"
+      "grantPerHour": "$10.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "20 hours"
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
     "slug": "zillow",
     "name": "Zillow",
-    "rank": 1000,
+    "rank": 1001,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000"
+      "annualMax": "$1,000",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$1,000 (combined with donation match)"
+      "annualMax": "$1,000 (combined with donation match)",
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
-      "paidTime": "8 hours"
+      "paidTime": "1",
+      "tier": "S"
     }
   }
 ]
