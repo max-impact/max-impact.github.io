@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ComponentPropsWithoutRef } from "react";
 import type { BenefitStatus, Company } from "@/lib/companies";
 import { HeartIcon } from "./HeartIcon";
 
@@ -20,21 +21,29 @@ function BenefitHeart({ status, name }: { status: BenefitStatus; name: string })
   );
 }
 
-type TopCompaniesTableProps = {
+type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
   companies: Company[];
-  className?: string;
+  /** Visible title. Without one, name the table another way (aria-labelledby). */
+  caption?: string;
 };
 
 /**
  * Companies in the given order with a heart per benefit. Each row is one
  * link to the company's page: the name's link is stretched over the row.
  */
-export function TopCompaniesTable({ companies, className = "" }: TopCompaniesTableProps) {
+export function TopCompaniesTable({
+  companies,
+  caption,
+  className = "",
+  ...props
+}: TopCompaniesTableProps) {
   return (
-    <table className={`w-full border-collapse text-left ${className}`.trim()}>
-      <caption className="mb-3 text-left text-xl font-bold italic tracking-tight">
-        Top verified companies
-      </caption>
+    <table className={`w-full border-collapse text-left ${className}`.trim()} {...props}>
+      {caption && (
+        <caption className="mb-3 text-left text-xl font-bold italic tracking-tight">
+          {caption}
+        </caption>
+      )}
       <thead>
         <tr className="border-b-2 border-ink/20 text-xs text-ink-secondary sm:text-sm">
           <th scope="col" className="py-2 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">Company</th>

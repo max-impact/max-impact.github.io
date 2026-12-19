@@ -2,7 +2,7 @@ import { getCompanies, getTopVerifiedCompanies } from ".";
 
 describe("getTopVerifiedCompanies", () => {
   it("returns only verified companies, highest rank first, ties by name", () => {
-    const top = getTopVerifiedCompanies(100);
+    const top = getTopVerifiedCompanies();
     expect(top.length).toBeGreaterThan(0);
     expect(top.every((company) => company.verified)).toBe(true);
     expect(top).toHaveLength(getCompanies().filter((c) => c.verified).length);

@@ -1,4 +1,5 @@
 import { BrandTitle } from "@/components/BrandTitle";
+import { ButtonLink } from "@/components/Button";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
 import { TopCompaniesTable } from "@/components/TopCompaniesTable";
@@ -9,7 +10,15 @@ export default function Home() {
     <PageCard
       after={
         <section aria-label="Top verified companies">
-          <TopCompaniesTable companies={getTopVerifiedCompanies(10)} />
+          <TopCompaniesTable
+            companies={getTopVerifiedCompanies(10)}
+            caption="Top verified companies"
+          />
+          <div className="mt-6 flex justify-end">
+            <ButtonLink href="/rankings" variant="tertiary">
+              See all →
+            </ButtonLink>
+          </div>
         </section>
       }
     >
