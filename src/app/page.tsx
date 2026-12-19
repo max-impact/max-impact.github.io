@@ -3,16 +3,16 @@ import { ButtonLink } from "@/components/Button";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
 import { TopCompaniesTable } from "@/components/TopCompaniesTable";
-import { getCompanyOptions, getTopVerifiedCompanies } from "@/lib/companies";
+import { getCompanyOptions, getTopCompanies } from "@/lib/companies";
 
 export default function Home() {
   return (
     <PageCard
       after={
-        <section aria-label="Top verified companies">
+        <section aria-label="Top companies">
           <TopCompaniesTable
-            companies={getTopVerifiedCompanies(10)}
-            caption="Top verified companies"
+            companies={getTopCompanies(10)}
+            caption="Top companies"
           />
           <div className="mt-6 flex justify-end">
             <ButtonLink href="/rankings" variant="tertiary">

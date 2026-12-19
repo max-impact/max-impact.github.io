@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { BrandTitle } from "@/components/BrandTitle";
 import { PageColumn } from "@/components/PageColumn";
 import { TopCompaniesTable } from "@/components/TopCompaniesTable";
-import { getTopVerifiedCompanies } from "@/lib/companies";
+import { getTopCompanies } from "@/lib/companies";
 
 export const metadata: Metadata = {
-  title: "Verified company rankings | Max your impact",
+  title: "Company rankings | Max your impact",
   description:
-    "Every verified company, ranked by how well it matches donations, matches volunteer hours, and gives paid time off to volunteer.",
+    "Every company, ranked by how well it matches donations, matches volunteer hours, and gives paid time off to volunteer.",
 };
 
 export default function RankingsPage() {
@@ -15,13 +15,13 @@ export default function RankingsPage() {
     <PageColumn>
       <BrandTitle as="p" />
       <h1 id="rankings-heading" className="mt-10 text-3xl font-bold italic tracking-tight">
-        Verified company rankings
+        Company rankings
       </h1>
       <p className="mt-2 leading-relaxed text-ink-secondary">
-        Every company whose benefits we&apos;ve verified, best first.
+        Every company we track, verified or not, best first.
       </p>
       <TopCompaniesTable
-        companies={getTopVerifiedCompanies()}
+        companies={getTopCompanies()}
         aria-labelledby="rankings-heading"
         className="mt-6"
       />
