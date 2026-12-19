@@ -35,10 +35,10 @@ export function TextInput({
 
   return (
     <div className={className}>
-      <label htmlFor={inputId} className="mb-2 block text-sm font-bold">
+      <label htmlFor={inputId} className="mb-2 block text-sm font-bold text-ink-secondary">
         {label}
       </label>
-      <div className="flex items-center gap-2 rounded-lg border-2 border-line/40 bg-transparent px-3 focus-within:border-line">
+      <div className="flex items-center gap-2 rounded-lg border-2 border-ink-secondary bg-transparent px-3 focus-within:border-accent">
         <input
           {...props}
           ref={inputRef}
@@ -46,14 +46,14 @@ export function TextInput({
           type="text"
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          className="min-w-0 flex-1 bg-transparent py-3 [text-transform:inherit] text-light placeholder:text-light/50 focus:outline-none"
+          className="min-w-0 flex-1 bg-transparent py-3 [text-transform:inherit] text-ink placeholder:text-ink/50 focus:outline-none"
         />
         {value ? (
           <button
             type="button"
             onClick={clear}
             aria-label="Clear"
-            className="cursor-pointer rounded p-1 text-light/70 hover:text-light focus-visible:outline-2 focus-visible:outline-light"
+            className="cursor-pointer rounded p-1 text-ink/70 hover:text-ink focus-visible:outline-2 focus-visible:outline-accent"
           >
             <svg
               aria-hidden
@@ -69,7 +69,7 @@ export function TextInput({
           </button>
         ) : (
           icon && (
-            <span aria-hidden className="p-1 text-light/70">
+            <span aria-hidden className="p-1 text-ink/70">
               {icon}
             </span>
           )
