@@ -17,4 +17,11 @@ describe("VerifiedBadge", () => {
     expect(screen.getByRole("img", { name: "Not yet verified" })).toBeInTheDocument();
     expect(screen.getByRole("tooltip", { hidden: true })).toHaveTextContent("Not yet verified");
   });
+
+  it("can go without its tooltip, leaving the tab order too", () => {
+    const { container } = render(<VerifiedBadge verified="company" tooltip={false} />);
+    expect(screen.getByRole("img", { name: "Company verified" })).toBeInTheDocument();
+    expect(screen.queryByRole("tooltip", { hidden: true })).not.toBeInTheDocument();
+    expect(container.firstChild).not.toHaveAttribute("tabindex");
+  });
 });

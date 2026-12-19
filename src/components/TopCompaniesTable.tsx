@@ -4,6 +4,7 @@ import { daysText, type Company } from "@/lib/companies";
 import { HeartIcon } from "./HeartIcon";
 import { TIER_DISPLAY } from "./tierDisplay";
 import { Tooltip } from "./Tooltip";
+import { VerifiedBadge } from "./VerifiedBadge";
 
 type BenefitKey = "donationMatch" | "volunteerMatch" | "volunteerTimeOff";
 
@@ -103,7 +104,8 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
 
 /**
  * Companies in the given order with a heart per benefit, filled by how the
- * benefit compares where it has a tier. Each row is one link to the
+ * benefit compares where it has a tier, and a verified badge by the name of
+ * verified companies (unverified ones get none). Each row is one link to the
  * company's page: the name's link is stretched over the row.
  */
 export function TopCompaniesTable({
@@ -135,10 +137,19 @@ export function TopCompaniesTable({
             key={company.slug}
             className="group relative border-b border-ink/10 transition-colors last:border-b-0 hover:bg-accent-tint hover:cursor-pointer has-[a:focus-visible]:bg-accent-tint has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-accent"
           >
-            <th scope="row" className="py-2.5 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">
-              <Link href={`/company/${company.slug}`} className="underline-offset-4 outline-none after:absolute after:inset-0 after:content-['']">
+            {/* No wrapping between the name and its badge; the name itself still wraps. */}
+            <th scope="row" className="whitespace-nowrap py-2.5 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">
+              <Link href={`/company/${company.slug}`} className="whitespace-normal underline-offset-4 outline-none after:absolute after:inset-0 after:content-['']">
                 {company.name}
               </Link>
+              {company.verified && (
+                <VerifiedBadge
+                  verified={company.verified}
+                  size="sm"
+                  tooltip={false}
+                  className="ml-1 align-[-0.15em]"
+                />
+              )}
             </th>
             {BENEFITS.map(({ key, name, hover }) => {
               const detail = company[key].status === "program" ? hover(company) : undefined;

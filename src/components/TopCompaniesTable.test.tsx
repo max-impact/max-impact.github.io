@@ -20,6 +20,18 @@ describe("TopCompaniesTable", () => {
     expect(screen.getByRole("img", { name: "Volunteer time off not offered" })).toHaveAttribute("fill", "none");
   });
 
+  it("shows the verified badge by a verified company's name, without a tooltip", () => {
+    render(<TopCompaniesTable companies={[acme]} />);
+    const badge = screen.getByRole("img", { name: "Company verified" });
+    expect(badge.closest("[tabindex]")).toBeNull();
+    expect(screen.queryByRole("tooltip", { hidden: true })).not.toBeInTheDocument();
+  });
+
+  it("shows no badge for an unverified company", () => {
+    render(<TopCompaniesTable companies={[{ ...acme, verified: undefined }]} />);
+    expect(screen.queryByRole("img", { name: /verified/i })).not.toBeInTheDocument();
+  });
+
   it.each([
     ["S", "relatively low"],
     ["M", "pretty good"],
