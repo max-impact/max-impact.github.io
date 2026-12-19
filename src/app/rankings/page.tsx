@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BrandTitle } from "@/components/BrandTitle";
 import { PageColumn } from "@/components/PageColumn";
-import { TopCompaniesTable } from "@/components/TopCompaniesTable";
+import { SortableCompaniesTable } from "@/components/SortableCompaniesTable";
 import { getTopCompanies } from "@/lib/companies";
 
 export const metadata: Metadata = {
@@ -18,9 +18,9 @@ export default function RankingsPage() {
         Company rankings
       </h1>
       <p className="mt-2 leading-relaxed text-ink-secondary">
-        Every company we track, verified or not, best first.
+        Every company we track, verified or not, best first. Tap a column to sort by it.
       </p>
-      <TopCompaniesTable
+      <SortableCompaniesTable
         companies={getTopCompanies()}
         aria-labelledby="rankings-heading"
         className="mt-6"
