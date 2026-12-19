@@ -81,7 +81,6 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$25 to $500 donation per individual volunteer, tiered by hours logged",
       "annualMax": "$500 per individual; team: $100 per person up to $10,000"
     },
     "volunteerTimeOff": {
@@ -170,7 +169,6 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$250 grant to nonprofit after 50+ volunteer hours in a year",
       "annualMax": "$250"
     },
     "volunteerTimeOff": {
@@ -242,7 +240,7 @@
     "rank": 10002,
     "donationMatch": {
       "status": "program",
-      "ratio": "Up to 2:1",
+      "ratio": "1:1",
       "annualMax": "$10,000",
       "tier": "M"
     },
@@ -471,11 +469,11 @@
   {
     "slug": "delta-air-lines",
     "name": "Delta Air Lines",
-    "rank": 1,
+    "rank": 5001,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$5,000 (education only)",
+      "annualMax": "$5,000",
       "tier": "S"
     },
     "volunteerMatch": {
@@ -562,11 +560,11 @@
     "slug": "entergy",
     "name": "Entergy",
     "verified": "company",
-    "rank": 2,
+    "rank": 3002,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$3,000 (education only)",
+      "annualMax": "$3,000",
       "tier": "S"
     },
     "volunteerMatch": {
@@ -623,7 +621,7 @@
     "rank": 40000,
     "donationMatch": {
       "status": "program",
-      "ratio": "2:1 on first $1,000 per nonprofit, then 1:1",
+      "ratio": "2:1",
       "annualMax": "$40,000",
       "tier": "L"
     },
@@ -1001,13 +999,12 @@
     "rank": 10000,
     "donationMatch": {
       "status": "program",
-      "ratio": "1:1 (2:1 for some schools/mental health/relief fund)",
+      "ratio": "1:1",
       "annualMax": "$10,000",
       "tier": "M"
     },
     "volunteerMatch": {
-      "status": "program",
-      "grantPerHour": "Unknown (grant after 12+ volunteer hours; amount not stated)"
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1054,13 +1051,10 @@
     "rank": 0,
     "donationMatch": {
       "status": "program",
-      "ratio": "1:1 (100%)",
-      "annualMax": "No upper limit stated",
-      "tier": "L"
+      "ratio": "1:1"
     },
     "volunteerMatch": {
-      "status": "program",
-      "grantPerHour": "$500 grant per quarterly drawing (not per hour)"
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1156,7 +1150,7 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$2.50 ($200 per 80 hrs)",
+      "grantPerHour": "$2.50",
       "annualMax": "$200"
     },
     "volunteerTimeOff": {
@@ -1249,7 +1243,7 @@
       "status": "program",
       "ratio": "2:1",
       "annualMax": "$10,000",
-      "tier": "M"
+      "tier": "L"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1453,7 +1447,6 @@
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "Unknown (third-party: up to 160 hrs/yr)",
       "tier": "L"
     },
     "volunteerTimeOff": {
@@ -1534,7 +1527,6 @@
     "rank": 5501,
     "donationMatch": {
       "status": "program",
-      "ratio": "Unknown (ratio not stated)",
       "annualMax": "$5,000",
       "tier": "S"
     },
@@ -1611,7 +1603,6 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "Tiered grants (not hourly)",
       "annualMax": "$5,000 per grant"
     },
     "volunteerTimeOff": {
@@ -1835,7 +1826,8 @@
     "rank": 1,
     "donationMatch": {
       "status": "program",
-      "ratio": "1:2 (50% match)"
+      "ratio": "1:2",
+      "tier": "S"
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -1891,8 +1883,7 @@
       "tier": "S"
     },
     "volunteerMatch": {
-      "status": "program",
-      "grantPerHour": "Unknown (50 hr minimum)"
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1911,7 +1902,7 @@
     },
     "volunteerMatch": {
       "status": "program",
-      "grantPerHour": "$200 per 24 hrs"
+      "grantPerHour": "$8.33"
     },
     "volunteerTimeOff": {
       "status": "program",

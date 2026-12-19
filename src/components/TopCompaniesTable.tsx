@@ -1,7 +1,10 @@
 import Link from "next/link";
-import type { ComponentPropsWithoutRef } from "react";
-import { daysText, type Company } from "@/lib/companies";
+import type { ComponentPropsWithoutRef, ReactNode } from "react";
+import type { Company } from "@/lib/companies";
+import { daysText } from "@/lib/companies/format";
+import type { Sort, SortDirection, SortKey } from "@/lib/companies/sort";
 import { HeartIcon } from "./HeartIcon";
+import { SortableHeader } from "./SortableHeader";
 import { TIER_DISPLAY } from "./tierDisplay";
 import { Tooltip } from "./Tooltip";
 import { VerifiedBadge } from "./VerifiedBadge";
@@ -100,6 +103,14 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
   companies: Company[];
   /** Visible title. Without one, name the table another way (aria-labelledby). */
   caption?: string;
+  /**
+   * Each company's number in the Rank column. Without it, rows are numbered
+   * in order: 1, 2, 3.
+   */
+  ranks?: Record<string, number>;
+  /** The current order. With onSort, the rank and benefit headings sort the table. */
+  sort?: Sort;
+  onSort?: (key: SortKey) => void;
 };
 
 /**
@@ -115,9 +126,14 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
 export function TopCompaniesTable({
   companies,
   caption,
+  ranks,
+  sort,
+  onSort,
   className = "",
   ...props
 }: TopCompaniesTableProps) {
+  const sortProps = (key: SortKey) =>
+    onSort && { direction: sort?.key === key ? sort.direction : undefined, onSort: () => onSort(key) };
   return (
     <table
       className={`-mx-2 w-[calc(100%+--spacing(4))] border-collapse text-left sm:mx-0 sm:w-full ${className}`.trim()}
@@ -130,12 +146,14 @@ export function TopCompaniesTable({
       )}
       <thead>
         <tr className="border-b-2 border-ink/20 text-xs text-ink-secondary sm:text-sm">
-          <th scope="col" aria-label="Rank" className="py-2 pl-2 font-semibold sm:pl-3">#</th>
+          <ColumnHeader label="Rank" sortProps={sortProps("rank")} className="py-2 pl-2 font-semibold sm:pl-3">
+            #
+          </ColumnHeader>
           <th scope="col" className="py-2 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">Company</th>
           {BENEFITS.map(({ key, heading }) => (
-            <th key={key} scope="col" className="px-1 py-2 text-center font-semibold sm:px-2">
+            <ColumnHeader key={key} sortProps={sortProps(key)} className="px-1 py-2 text-center font-semibold sm:px-2">
               {heading}
-            </th>
+            </ColumnHeader>
           ))}
         </tr>
       </thead>
@@ -145,7 +163,7 @@ export function TopCompaniesTable({
             key={company.slug}
             className="group relative border-b border-ink/10 transition-colors last:border-b-0 hover:bg-accent-tint hover:cursor-pointer has-[a:focus-visible]:bg-accent-tint has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-accent"
           >
-            <td className="py-2.5 pl-2 text-sm tabular-nums text-ink-secondary sm:pl-3">{i + 1}</td>
+            <td className="py-2.5 pl-2 text-sm tabular-nums text-ink-secondary sm:pl-3">{ranks?.[company.slug] ?? i + 1}</td>
             {/* No wrapping between the name and its badge; the name itself still wraps,
                 mid-word only if one word is too long for a phone ("AllianceBernstein").
                 The minimum width keeps ordinary names from being split. */}
@@ -181,5 +199,30 @@ export function TopCompaniesTable({
         ))}
       </tbody>
     </table>
+  );
+}
+
+type ColumnHeaderProps = {
+  children: ReactNode;
+  className: string;
+  /** The accessible name, when the visible heading isn't one ("#"). */
+  label?: string;
+  /** Given when the table can be sorted by this column. */
+  sortProps?: { direction?: SortDirection; onSort: () => void };
+};
+
+/** A plain column heading, or a sorting one when the table is sortable. */
+function ColumnHeader({ children, className, label, sortProps }: ColumnHeaderProps) {
+  if (sortProps) {
+    return (
+      <SortableHeader {...sortProps} label={label} className={className}>
+        {children}
+      </SortableHeader>
+    );
+  }
+  return (
+    <th scope="col" aria-label={label} className={className}>
+      {children}
+    </th>
   );
 }
