@@ -103,10 +103,14 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
 };
 
 /**
- * Companies in the given order with a heart per benefit, filled by how the
+ * Companies in the given order, numbered by rank, with a heart per benefit, filled by how the
  * benefit compares where it has a tier, and a verified badge by the name of
  * verified companies (unverified ones get none). Each row is one link to the
  * company's page: the name's link is stretched over the row.
+ *
+ * On phones the table reaches into the page's side margin by the rows' own
+ * inset, so the text still lines up with what's above it and the name gets
+ * the room.
  */
 export function TopCompaniesTable({
   companies,
@@ -115,14 +119,18 @@ export function TopCompaniesTable({
   ...props
 }: TopCompaniesTableProps) {
   return (
-    <table className={`w-full border-collapse text-left ${className}`.trim()} {...props}>
+    <table
+      className={`-mx-2 w-[calc(100%+--spacing(4))] border-collapse text-left sm:mx-0 sm:w-full ${className}`.trim()}
+      {...props}
+    >
       {caption && (
-        <caption className="mb-3 text-left text-xl font-bold italic tracking-tight">
+        <caption className="mb-3 pl-2 text-left text-xl font-bold italic tracking-tight sm:pl-0">
           {caption}
         </caption>
       )}
       <thead>
         <tr className="border-b-2 border-ink/20 text-xs text-ink-secondary sm:text-sm">
+          <th scope="col" aria-label="Rank" className="py-2 pl-2 font-semibold sm:pl-3">#</th>
           <th scope="col" className="py-2 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">Company</th>
           {BENEFITS.map(({ key, heading }) => (
             <th key={key} scope="col" className="px-1 py-2 text-center font-semibold sm:px-2">
@@ -132,16 +140,21 @@ export function TopCompaniesTable({
         </tr>
       </thead>
       <tbody>
-        {companies.map((company) => (
+        {companies.map((company, i) => (
           <tr
             key={company.slug}
             className="group relative border-b border-ink/10 transition-colors last:border-b-0 hover:bg-accent-tint hover:cursor-pointer has-[a:focus-visible]:bg-accent-tint has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-accent"
           >
-            {/* No wrapping between the name and its badge; the name itself still wraps. */}
-            <th scope="row" className="whitespace-nowrap py-2.5 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">
-              <Link href={`/company/${company.slug}`} className="whitespace-normal underline-offset-4 outline-none after:absolute after:inset-0 after:content-['']">
+            <td className="py-2.5 pl-2 text-sm tabular-nums text-ink-secondary sm:pl-3">{i + 1}</td>
+            {/* No wrapping between the name and its badge; the name itself still wraps,
+                mid-word only if one word is too long for a phone ("AllianceBernstein").
+                The minimum width keeps ordinary names from being split. */}
+            <th scope="row" className="min-w-28 whitespace-nowrap py-2.5 pl-2 pr-2 font-semibold sm:pl-3 sm:pr-3">
+              <Link href={`/company/${company.slug}`} className="whitespace-normal wrap-anywhere underline-offset-4 outline-none after:absolute after:inset-0 after:content-['']">
                 {company.name}
               </Link>
+              {/* A word joiner, so the badge can't wrap away from the last word. */}
+              {company.verified && "\u2060"}
               {company.verified && (
                 <VerifiedBadge
                   verified={company.verified}
