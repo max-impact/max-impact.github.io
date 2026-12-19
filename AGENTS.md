@@ -33,3 +33,8 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 - Prefer the simple solution.
 - For every change, think about how easy it will be to maintain and how well it will scale.
+
+### Mobile-first design
+
+- Design mobile-first. Write base styles for a ~375px phone screen and add `sm:`/`md:` overrides for larger screens, never the reverse.
+- Check every UI change at mobile width (nothing may overflow horizontally) as well as on desktop.

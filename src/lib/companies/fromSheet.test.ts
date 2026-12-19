@@ -13,6 +13,7 @@ const HEADER = [
   "Maximum VTO",
   "Official Verified",
   "Employee Verified",
+  "Rank",
 ];
 
 const row = (...cells: string[]) => cells;
@@ -57,6 +58,29 @@ describe("companiesFromSheet", () => {
     ]);
     expect(company.verified).toBe(verified);
     if (!verified) expect(company).not.toHaveProperty("verified");
+  });
+
+  it.each([
+    ["10000", 10000],
+    ["1,500", 1500],
+    ["0", 0],
+    ["", undefined],
+  ])("rank %j is %s", (cell, rank) => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", cell),
+    ]);
+    expect(company.rank).toBe(rank);
+    if (rank === undefined) expect(company).not.toHaveProperty("rank");
+  });
+
+  it("rejects a rank that is not a whole number", () => {
+    expect(() =>
+      companiesFromSheet([
+        HEADER,
+        row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "high"),
+      ]),
+    ).toThrow(/Rank" has unexpected value "high"/);
   });
 
   it("rejects unexpected status codes and duplicate slugs", () => {

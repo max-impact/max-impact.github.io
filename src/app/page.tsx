@@ -1,11 +1,18 @@
 import { BrandTitle } from "@/components/BrandTitle";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
-import { getCompanyOptions } from "@/lib/companies";
+import { TopCompaniesTable } from "@/components/TopCompaniesTable";
+import { getCompanyOptions, getTopVerifiedCompanies } from "@/lib/companies";
 
 export default function Home() {
   return (
-    <PageCard>
+    <PageCard
+      after={
+        <section aria-label="Top verified companies">
+          <TopCompaniesTable companies={getTopVerifiedCompanies(10)} />
+        </section>
+      }
+    >
       <BrandTitle />
       <p className="mt-4 text-lg leading-relaxed text-ink-secondary">
         Find out if your employer matches donations, matches volunteer hours,

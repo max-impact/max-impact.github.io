@@ -2,6 +2,7 @@
   {
     "slug": "accenture",
     "name": "Accenture",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -17,6 +18,7 @@
     "slug": "adobe",
     "name": "Adobe",
     "verified": "company",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -34,6 +36,7 @@
   {
     "slug": "airbnb",
     "name": "Airbnb",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -50,6 +53,7 @@
   {
     "slug": "alliancebernstein",
     "name": "AllianceBernstein",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -66,6 +70,7 @@
   {
     "slug": "allianz-life",
     "name": "Allianz Life",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -82,6 +87,7 @@
   {
     "slug": "amazon",
     "name": "Amazon",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -96,6 +102,7 @@
     "slug": "amgen",
     "name": "Amgen",
     "verified": "company",
+    "rank": 12000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -114,6 +121,7 @@
     "slug": "apple",
     "name": "Apple",
     "verified": "company",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -131,6 +139,7 @@
   {
     "slug": "ares-management",
     "name": "Ares Management",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1"
@@ -145,6 +154,7 @@
   {
     "slug": "associated-bank",
     "name": "Associated Bank",
+    "rank": 250,
     "donationMatch": {
       "status": "unknown"
     },
@@ -161,6 +171,7 @@
   {
     "slug": "atlassian",
     "name": "Atlassian",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -177,6 +188,7 @@
   {
     "slug": "autodesk",
     "name": "Autodesk",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -194,6 +206,7 @@
   {
     "slug": "bdo-usa",
     "name": "BDO USA",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -209,6 +222,7 @@
   {
     "slug": "blackrock",
     "name": "BlackRock",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "Up to 2:1",
@@ -227,6 +241,7 @@
   {
     "slug": "blue-cross-and-blue-shield-of-rhode-island",
     "name": "Blue Cross & Blue Shield of Rhode Island",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -241,6 +256,7 @@
   {
     "slug": "blue-cross-blue-shield-of-massachusetts",
     "name": "Blue Cross Blue Shield of Massachusetts",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -255,6 +271,7 @@
   {
     "slug": "broadcom",
     "name": "Broadcom",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -270,6 +287,7 @@
   {
     "slug": "cadence-design-systems",
     "name": "Cadence Design Systems",
+    "rank": 3500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -288,6 +306,7 @@
   {
     "slug": "carmax",
     "name": "CarMax",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -305,6 +324,7 @@
   {
     "slug": "charles-schwab",
     "name": "Charles Schwab",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -318,6 +338,7 @@
   {
     "slug": "chevron-corporation",
     "name": "Chevron Corporation",
+    "rank": 11000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -335,6 +356,7 @@
   {
     "slug": "cisco-systems",
     "name": "Cisco Systems",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -353,6 +375,7 @@
   {
     "slug": "constellation",
     "name": "Constellation",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -367,6 +390,7 @@
     "slug": "criteo",
     "name": "Criteo",
     "verified": "company",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -381,6 +405,7 @@
   {
     "slug": "csaa-insurance-group",
     "name": "CSAA Insurance Group",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -394,6 +419,7 @@
   {
     "slug": "dell-technologies",
     "name": "Dell Technologies",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -410,6 +436,7 @@
   {
     "slug": "delta-air-lines",
     "name": "Delta Air Lines",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -426,6 +453,7 @@
   {
     "slug": "doordash",
     "name": "DoorDash",
+    "rank": 2500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -442,6 +470,7 @@
   {
     "slug": "dow",
     "name": "Dow",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -456,6 +485,7 @@
   {
     "slug": "dropbox",
     "name": "Dropbox",
+    "rank": 2000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -472,6 +502,7 @@
   {
     "slug": "elevance-health",
     "name": "Elevance Health",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -489,6 +520,7 @@
     "slug": "entergy",
     "name": "Entergy",
     "verified": "company",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -507,6 +539,7 @@
   {
     "slug": "experian",
     "name": "Experian",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "annualMax": "$500 per fiscal year"
@@ -525,6 +558,7 @@
     "slug": "federal-reserve-bank-of-san-francisco",
     "name": "Federal Reserve Bank of San Francisco",
     "verified": "company",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -539,6 +573,7 @@
   {
     "slug": "freeport-mcmoran",
     "name": "Freeport-McMoRan",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "2:1 on first $1,000 per nonprofit, then 1:1",
@@ -557,6 +592,7 @@
     "slug": "ge",
     "name": "Ge",
     "verified": "company",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -572,6 +608,7 @@
   {
     "slug": "genentech",
     "name": "Genentech",
+    "rank": 2300,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -589,6 +626,7 @@
   {
     "slug": "general-motors",
     "name": "General Motors",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -604,6 +642,7 @@
   {
     "slug": "godaddy",
     "name": "GoDaddy",
+    "rank": 1500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -623,6 +662,7 @@
     "slug": "goldman-sachs",
     "name": "Goldman Sachs",
     "verified": "company",
+    "rank": 20000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -639,6 +679,7 @@
   {
     "slug": "google",
     "name": "Google",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -656,6 +697,7 @@
   {
     "slug": "hasbro",
     "name": "Hasbro",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -670,6 +712,7 @@
   {
     "slug": "hewlett-packard-enterprise",
     "name": "Hewlett Packard Enterprise",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -689,6 +732,7 @@
     "slug": "hitachi-vantara",
     "name": "Hitachi Vantara",
     "verified": "company",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -703,6 +747,7 @@
   {
     "slug": "horizon-healthcare-services",
     "name": "Horizon Healthcare Services",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -716,6 +761,7 @@
   {
     "slug": "hp-inc",
     "name": "HP Inc",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -733,6 +779,7 @@
   {
     "slug": "ibm",
     "name": "IBM",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -751,6 +798,7 @@
   {
     "slug": "intel",
     "name": "Intel",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -767,6 +815,7 @@
   {
     "slug": "intuit",
     "name": "Intuit",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -784,6 +833,7 @@
   {
     "slug": "janus-henderson-investors",
     "name": "Janus Henderson Investors",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -797,6 +847,7 @@
   {
     "slug": "johnson-and-johnson",
     "name": "Johnson & Johnson",
+    "rank": 20000,
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
@@ -813,6 +864,7 @@
   {
     "slug": "jpmorgan-chase",
     "name": "JPMorgan Chase",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -829,6 +881,7 @@
   {
     "slug": "juniper-networks",
     "name": "Juniper Networks",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -846,6 +899,7 @@
     "slug": "keybank",
     "name": "KeyBank",
     "verified": "company",
+    "rank": 2000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -862,6 +916,7 @@
   {
     "slug": "kpmg",
     "name": "KPMG",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1 (2:1 for some schools/mental health/relief fund)",
@@ -878,6 +933,7 @@
   {
     "slug": "kraftheinz",
     "name": "KraftHeinz",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -892,6 +948,7 @@
   {
     "slug": "lam-research",
     "name": "Lam Research",
+    "rank": 2000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -908,6 +965,7 @@
   {
     "slug": "liberty-mutual",
     "name": "Liberty Mutual",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1 (100%)",
@@ -924,6 +982,7 @@
   {
     "slug": "linkedin",
     "name": "LinkedIn",
+    "rank": 15000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -941,6 +1000,7 @@
   {
     "slug": "louisiana-blue",
     "name": "Louisiana Blue",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -955,6 +1015,7 @@
   {
     "slug": "lumen-technologies",
     "name": "Lumen Technologies",
+    "rank": 2000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -972,6 +1033,7 @@
   {
     "slug": "mastercard",
     "name": "Mastercard",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -990,6 +1052,7 @@
   {
     "slug": "mercedes-benz",
     "name": "Mercedes-Benz",
+    "rank": 400,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1007,6 +1070,7 @@
   {
     "slug": "merck",
     "name": "Merck",
+    "rank": 30000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1024,6 +1088,7 @@
   {
     "slug": "metlife",
     "name": "MetLife",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1042,6 +1107,7 @@
     "slug": "microsoft",
     "name": "Microsoft",
     "verified": "company",
+    "rank": 15000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1059,6 +1125,7 @@
   {
     "slug": "millerknoll",
     "name": "MillerKnoll",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -1073,6 +1140,7 @@
   {
     "slug": "netflix",
     "name": "Netflix",
+    "rank": 30000,
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
@@ -1090,6 +1158,7 @@
   {
     "slug": "nike",
     "name": "Nike",
+    "rank": 27500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1107,6 +1176,7 @@
   {
     "slug": "northern-trust",
     "name": "Northern Trust",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1121,6 +1191,7 @@
   {
     "slug": "nvidia",
     "name": "NVIDIA",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1139,6 +1210,7 @@
   {
     "slug": "okta",
     "name": "Okta",
+    "rank": 500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1155,6 +1227,7 @@
   {
     "slug": "old-national-bank",
     "name": "Old National Bank",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1169,6 +1242,7 @@
   {
     "slug": "oracle",
     "name": "Oracle",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1185,6 +1259,7 @@
   {
     "slug": "pacific-life",
     "name": "Pacific Life",
+    "rank": 15500,
     "donationMatch": {
       "status": "program",
       "annualMax": "$15,500"
@@ -1199,6 +1274,7 @@
   {
     "slug": "palo-alto-networks",
     "name": "Palo Alto Networks",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1215,6 +1291,7 @@
   {
     "slug": "pds-health",
     "name": "PDS Health",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1228,6 +1305,7 @@
   {
     "slug": "pfizer",
     "name": "Pfizer",
+    "rank": 6000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1245,6 +1323,7 @@
   {
     "slug": "phillips-66",
     "name": "Phillips 66",
+    "rank": 15000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1262,6 +1341,7 @@
   {
     "slug": "pimco",
     "name": "PIMCO",
+    "rank": 0,
     "donationMatch": {
       "status": "program"
     },
@@ -1275,6 +1355,7 @@
   {
     "slug": "pinterest",
     "name": "Pinterest",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1292,6 +1373,7 @@
   {
     "slug": "playstation",
     "name": "PlayStation",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1307,6 +1389,7 @@
   {
     "slug": "point32health",
     "name": "Point32Health",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1321,6 +1404,7 @@
   {
     "slug": "prudential-financial",
     "name": "Prudential Financial",
+    "rank": 5500,
     "donationMatch": {
       "status": "program",
       "ratio": "Unknown (ratio not stated)",
@@ -1339,6 +1423,7 @@
   {
     "slug": "qualcomm",
     "name": "Qualcomm",
+    "rank": 2500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1356,6 +1441,7 @@
     "slug": "reddit",
     "name": "Reddit",
     "verified": "employee",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -1370,6 +1456,7 @@
   {
     "slug": "regeneron",
     "name": "Regeneron",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1"
@@ -1384,6 +1471,7 @@
   {
     "slug": "rtx",
     "name": "RTX",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1"
@@ -1400,6 +1488,7 @@
   {
     "slug": "salesforce",
     "name": "Salesforce",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1417,6 +1506,7 @@
     "slug": "servicenow",
     "name": "ServiceNow",
     "verified": "company",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1434,6 +1524,7 @@
   {
     "slug": "splunk",
     "name": "Splunk",
+    "rank": 11000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1452,6 +1543,7 @@
   {
     "slug": "standard-chartered-bank",
     "name": "Standard Chartered Bank",
+    "rank": 0,
     "donationMatch": {
       "status": "unknown"
     },
@@ -1466,6 +1558,7 @@
   {
     "slug": "starbucks",
     "name": "Starbucks",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1483,6 +1576,7 @@
   {
     "slug": "state-street",
     "name": "State Street",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1500,6 +1594,7 @@
   {
     "slug": "steelcase",
     "name": "Steelcase",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1515,6 +1610,7 @@
   {
     "slug": "symantec",
     "name": "Symantec",
+    "rank": 350,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1532,6 +1628,7 @@
   {
     "slug": "target",
     "name": "Target",
+    "rank": 0,
     "donationMatch": {
       "status": "none"
     },
@@ -1546,6 +1643,7 @@
   {
     "slug": "the-campbell-s-company",
     "name": "The Campbell's Company",
+    "rank": 1500,
     "donationMatch": {
       "status": "program",
       "annualMax": "$1,500"
@@ -1561,6 +1659,7 @@
     "slug": "the-hershey-company",
     "name": "The Hershey Company",
     "verified": "company",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1579,6 +1678,7 @@
   {
     "slug": "total-quality-logistics",
     "name": "Total Quality Logistics",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:2 (50% match)"
@@ -1594,6 +1694,7 @@
   {
     "slug": "twilio",
     "name": "Twilio",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1610,6 +1711,7 @@
   {
     "slug": "unum-group",
     "name": "Unum Group",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1"
@@ -1624,6 +1726,7 @@
   {
     "slug": "ups",
     "name": "UPS",
+    "rank": 2500,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1641,6 +1744,7 @@
     "slug": "usaa",
     "name": "USAA",
     "verified": "company",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1658,6 +1762,7 @@
   {
     "slug": "visa",
     "name": "Visa",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1675,6 +1780,7 @@
   {
     "slug": "vmware",
     "name": "VMware",
+    "rank": 5000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1690,6 +1796,7 @@
   {
     "slug": "waymo",
     "name": "Waymo",
+    "rank": 6000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1705,6 +1812,7 @@
   {
     "slug": "wells-fargo",
     "name": "Wells Fargo",
+    "rank": 4000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1722,6 +1830,7 @@
   {
     "slug": "workday",
     "name": "Workday",
+    "rank": 2000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1739,6 +1848,7 @@
   {
     "slug": "wynn-resorts",
     "name": "Wynn Resorts",
+    "rank": 0,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1"
@@ -1755,6 +1865,7 @@
   {
     "slug": "youtube",
     "name": "YouTube",
+    "rank": 10000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1772,6 +1883,7 @@
   {
     "slug": "zillow",
     "name": "Zillow",
+    "rank": 1000,
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",

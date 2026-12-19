@@ -23,3 +23,14 @@ export function getCompanySlugs(): string[] {
 export function getCompanyOptions(): CompanyOption[] {
   return companies.map(({ slug, name }) => ({ slug, name }));
 }
+
+/** Verified companies, highest rank first (ties by name), at most `limit`. */
+export function getTopVerifiedCompanies(limit: number): Company[] {
+  return companies
+    .filter((company) => company.verified)
+    .sort(
+      (a, b) =>
+        (b.rank ?? 0) - (a.rank ?? 0) || a.name.localeCompare(b.name),
+    )
+    .slice(0, limit);
+}
