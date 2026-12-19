@@ -1,4 +1,3 @@
-import { Logo } from "./Logo";
 import { AccentHearts } from "./AccentHearts";
 
 export function NavBar() {
