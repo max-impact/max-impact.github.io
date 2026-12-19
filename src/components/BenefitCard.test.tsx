@@ -17,6 +17,26 @@ describe("BenefitCard", () => {
   });
 
   it.each([
+    ["S", "offered, relatively low", true, "Nice"],
+    ["M", "offered, pretty good", true, "Pretty good"],
+    ["L", "offered, top tier", false, "Really great!"],
+  ] as const)(
+    "tier %s: labels the heart %s, fills it by rank and has a tooltip",
+    (tier, label, partial, tooltip) => {
+      render(<BenefitCard title="Donation matching" status="program" tier={tier} />);
+      const heart = screen.getByRole("img", { name: label });
+      // A partly filled heart draws a clipped fill path under its outline.
+      expect(heart.querySelectorAll("path")).toHaveLength(partial ? 2 : 1);
+      expect(screen.getByText(tooltip)).toBeInTheDocument();
+    },
+  );
+
+  it("ignores the tier when the benefit isn't offered", () => {
+    render(<BenefitCard title="Donation matching" status="none" tier="L" />);
+    expect(screen.getByRole("img", { name: "not found" })).toBeInTheDocument();
+  });
+
+  it.each([
     ["none", "not found", /didn’t find this benefit/],
     ["unknown", "unconfirmed", /couldn’t confirm/],
   ] as const)("%s: shows a heart labeled %s with a note and no details", (status, label, note) => {

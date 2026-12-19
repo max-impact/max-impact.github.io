@@ -1,11 +1,19 @@
-import type { BenefitStatus } from "@/lib/companies";
+import type { BenefitStatus, Tier } from "@/lib/companies";
 import { Card } from "./Card";
 import { DescriptionList, type DescriptionItem } from "./DescriptionList";
 import { HeartIcon } from "./HeartIcon";
+import { TIER_DISPLAY } from "./tierDisplay";
+import { Tooltip } from "./Tooltip";
 
 type BenefitCardProps = {
   title: string;
   status: BenefitStatus;
+  /**
+   * How the benefit ranks against other companies'. The heart of an offered
+   * benefit fills a third, two thirds or all the way by tier; fully without one.
+   * Hovering a tiered heart says how good the benefit is.
+   */
+  tier?: Tier;
   /** Shown only when the benefit is offered. Items with no value are skipped. */
   details?: { label: string; value?: string }[];
 };
@@ -35,8 +43,18 @@ const STATUS_DISPLAY = {
 >;
 
 /** One benefit (e.g. donation matching) and whether a company offers it. */
-export function BenefitCard({ title, status, details = [] }: BenefitCardProps) {
+export function BenefitCard({ title, status, tier, details = [] }: BenefitCardProps) {
   const display = STATUS_DISPLAY[status];
+  const tierDisplay = status === "program" && tier ? TIER_DISPLAY[tier] : undefined;
+  const label = [display.label, tierDisplay?.label].filter(Boolean).join(", ");
+  const heart = (
+    <HeartIcon
+      variant={display.heart}
+      fill={tierDisplay?.fill}
+      label={label}
+      className="h-6 w-auto"
+    />
+  );
   const items =
     status === "program"
       ? details.filter((item): item is DescriptionItem => !!item.value)
@@ -46,7 +64,11 @@ export function BenefitCard({ title, status, details = [] }: BenefitCardProps) {
     <Card size="md" tone={display.tone}>
       <div className="flex items-center justify-between gap-3">
         <h2 className="font-bold">{title}</h2>
-        <HeartIcon variant={display.heart} label={display.label} className="h-6 w-auto" />
+        {tierDisplay ? (
+          <Tooltip text={tierDisplay.tooltip}>{heart}</Tooltip>
+        ) : (
+          heart
+        )}
       </div>
       {items.length > 0 && <DescriptionList items={items} className="mt-2" />}
       {display.note && (
