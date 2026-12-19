@@ -1,4 +1,9 @@
-import { CompaniesSchema, type BenefitStatus, type Company } from "./schema";
+import {
+  CompaniesSchema,
+  type BenefitStatus,
+  type Company,
+  type Verification,
+} from "./schema";
 import { slugify } from "./slug";
 
 /** Sheet columns the app reads, by header text. Every other column is ignored. */
@@ -12,6 +17,8 @@ const COLUMNS = {
   volunteerMax: "Maximum Volunteer Match",
   vtoStatus: "Offers VTO?",
   vtoMax: "Maximum VTO",
+  officialVerified: "Official Verified",
+  employeeVerified: "Employee Verified",
 } as const;
 
 type Column = keyof typeof COLUMNS;
@@ -35,6 +42,15 @@ function toStatus(code: string, company: string, column: string): BenefitStatus 
 function toDetail(value: string): string | undefined {
   const text = value.trim();
   return text && text.toLowerCase() !== "unknown" ? text : undefined;
+}
+
+/** Only "Y" counts as verified; any other value (blank, S, U, N) does not. */
+function toVerification(official: string, employee: string): Verification | undefined {
+  const yes = (value: string) => value.trim().toUpperCase() === "Y";
+  if (yes(official) && yes(employee)) return "both";
+  if (yes(official)) return "company";
+  if (yes(employee)) return "employee";
+  return undefined;
 }
 
 /** Details are only kept for benefits the company offers. */
@@ -75,10 +91,15 @@ export function companiesFromSheet(rows: string[][]): Company[] {
       const donation = status("donationStatus");
       const volunteer = status("volunteerStatus");
       const vto = status("vtoStatus");
+      const verified = toVerification(
+        cell("officialVerified"),
+        cell("employeeVerified"),
+      );
 
       return {
         slug: slugify(name),
         name,
+        ...(verified && { verified }),
         donationMatch: {
           status: donation,
           ...detailsIf(donation, {

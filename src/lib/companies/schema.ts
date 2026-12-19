@@ -10,9 +10,17 @@ export type BenefitStatus = z.infer<typeof BenefitStatusSchema>;
 /** Free display text from the Sheet, e.g. "1:1" or "$10,000 (combined with donation match)". */
 const DetailText = z.string().min(1).optional();
 
+/**
+ * Who confirmed the company's benefits. Sheet columns "Official Verified" and
+ * "Employee Verified"; only a "Y" counts. Absent when neither is "Y".
+ */
+export const VerificationSchema = z.enum(["company", "employee", "both"]);
+export type Verification = z.infer<typeof VerificationSchema>;
+
 export const CompanySchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: z.string().min(1),
+  verified: VerificationSchema.optional(),
   donationMatch: z.object({
     status: BenefitStatusSchema,
     ratio: DetailText,

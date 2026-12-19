@@ -27,6 +27,22 @@ describe("CompanyPage", () => {
     }
   });
 
+  it("shows a verified badge only for verified companies", async () => {
+    const companies = getCompanies();
+    const verified = companies.find((c) => c.verified === "company")!;
+    const unverified = companies.find((c) => !c.verified)!;
+
+    const { unmount } = render(await CompanyPage(params(verified.slug)));
+    expect(screen.getByRole("img", { name: "Company verified" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 1, name: verified.name }),
+    ).toBeInTheDocument();
+    unmount();
+
+    render(await CompanyPage(params(unverified.slug)));
+    expect(screen.queryByRole("img", { name: /verified/i })).toBeNull();
+  });
+
   it("is a 404 for an unknown slug", async () => {
     await expect(CompanyPage(params("not-a-company"))).rejects.toThrow("NEXT_NOT_FOUND");
   });
