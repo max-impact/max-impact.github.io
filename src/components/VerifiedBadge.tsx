@@ -13,14 +13,21 @@ const SEAL = Array.from({ length: 24 }, (_, i) => {
   return `${(12 + r * Math.cos(angle)).toFixed(2)},${(12 + r * Math.sin(angle)).toFixed(2)}`;
 }).join(" ");
 
-type VerifiedBadgeProps = { verified: Verification; className?: string };
+const UNVERIFIED_LABEL = "Not yet verified";
+
+const CHECK = "M7.8 12.3l2.8 2.8 5.6-5.8";
+const QUESTION = "M9.7 9.6a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.4M12 16.6v.01";
+
+type VerifiedBadgeProps = { verified?: Verification; className?: string };
 
 /**
- * A filled verified seal. Hovering or focusing it shows who verified the
- * company's benefits; screen readers get the same text as its name.
+ * A seal: filled dark with a check when the company is verified, a grey
+ * outline with a question mark when it isn't yet. Hovering or focusing it
+ * shows who verified the company's benefits; screen readers get the same
+ * text as its name.
  */
 export function VerifiedBadge({ verified, className = "" }: VerifiedBadgeProps) {
-  const label = LABELS[verified];
+  const label = verified ? LABELS[verified] : UNVERIFIED_LABEL;
   return (
     <span
       tabIndex={0}
@@ -30,19 +37,19 @@ export function VerifiedBadge({ verified, className = "" }: VerifiedBadgeProps) 
         role="img"
         aria-label={label}
         viewBox="0 0 24 24"
-        className="size-7 text-ink"
+        className={`size-7 ${verified ? "text-ink" : "text-ink-secondary"}`}
       >
         <polygon
           points={SEAL}
-          fill="currentColor"
+          fill={verified ? "currentColor" : "none"}
           stroke="currentColor"
           strokeWidth="1.5"
           strokeLinejoin="round"
         />
         <path
-          d="M7.8 12.3l2.8 2.8 5.6-5.8"
+          d={verified ? CHECK : QUESTION}
           fill="none"
-          className="stroke-canvas"
+          className={verified ? "stroke-canvas" : "stroke-current"}
           strokeWidth="2.25"
           strokeLinecap="round"
           strokeLinejoin="round"

@@ -11,4 +11,10 @@ describe("VerifiedBadge", () => {
     expect(screen.getByRole("img", { name: label })).toBeInTheDocument();
     expect(screen.getByRole("tooltip", { hidden: true })).toHaveTextContent(label);
   });
+
+  it("says not yet verified when the company isn't verified", () => {
+    render(<VerifiedBadge />);
+    expect(screen.getByRole("img", { name: "Not yet verified" })).toBeInTheDocument();
+    expect(screen.getByRole("tooltip", { hidden: true })).toHaveTextContent("Not yet verified");
+  });
 });
