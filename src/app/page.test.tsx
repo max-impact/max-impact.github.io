@@ -1,5 +1,5 @@
 import { render, screen, within } from "@testing-library/react";
-import { getTopVerifiedCompanies } from "@/lib/companies";
+import { getTopCompanies } from "@/lib/companies";
 import Home from "./page";
 
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
@@ -25,22 +25,28 @@ describe("Home", () => {
     ).toBeInTheDocument();
   });
 
-  it("lists the top verified companies by rank, each linking to its page", () => {
+  it("lists the top companies by rank, each linking to its page", () => {
     render(<Home />);
-    const table = screen.getByRole("table", { name: "Top verified companies" });
+    const table = screen.getByRole("table", { name: "Top companies" });
     const card = screen.getByRole("heading", { level: 1 }).closest("section");
     expect(card).not.toContainElement(table);
     const rows = within(table).getAllByRole("row").slice(1);
-    const top = getTopVerifiedCompanies(10);
+    const top = getTopCompanies(10);
     expect(rows).toHaveLength(top.length);
     top.forEach((company, i) => {
       expect(within(rows[i]).getByRole("link", { name: company.name })).toHaveAttribute(
         "href",
         `/company/${company.slug}`,
       );
-      // A verified badge, then a heart per benefit.
-      expect(within(rows[i]).getAllByRole("img")).toHaveLength(4);
-      expect(within(rows[i]).getByRole("img", { name: /verified$/ })).toBeInTheDocument();
+      // A verified badge for verified companies only, then a heart per benefit.
+      const badge = within(rows[i]).queryByRole("img", { name: /verified$/ });
+      if (company.verified) {
+        expect(badge).toBeInTheDocument();
+        expect(within(rows[i]).getAllByRole("img")).toHaveLength(4);
+      } else {
+        expect(badge).not.toBeInTheDocument();
+        expect(within(rows[i]).getAllByRole("img")).toHaveLength(3);
+      }
     });
   });
 

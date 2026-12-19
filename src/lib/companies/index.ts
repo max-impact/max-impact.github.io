@@ -27,10 +27,7 @@ export function getCompanyOptions(): CompanyOption[] {
   return companies.map(({ slug, name }) => ({ slug, name }));
 }
 
-/** Verified companies, best first (see compareCompanies); all of them unless `limit` is given. */
-export function getTopVerifiedCompanies(limit?: number): Company[] {
-  return companies
-    .filter((company) => company.verified)
-    .sort(compareCompanies)
-    .slice(0, limit);
+/** Companies, verified or not, best first (see compareCompanies); all of them unless `limit` is given. */
+export function getTopCompanies(limit?: number): Company[] {
+  return [...companies].sort(compareCompanies).slice(0, limit);
 }

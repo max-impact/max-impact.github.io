@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import type { Company } from "@/lib/companies";
 import { detailText, TopCompaniesTable } from "./TopCompaniesTable";
 
@@ -18,6 +18,14 @@ describe("TopCompaniesTable", () => {
     expect(screen.getByRole("img", { name: "Donation matching offered" })).toHaveAttribute("fill", "currentColor");
     expect(screen.getByRole("img", { name: "Volunteer matching not offered" })).toHaveAttribute("fill", "none");
     expect(screen.getByRole("img", { name: "Volunteer time off not offered" })).toHaveAttribute("fill", "none");
+  });
+
+  it("numbers each row by rank in a Rank column", () => {
+    render(<TopCompaniesTable companies={[acme, { ...acme, slug: "beta", name: "Beta" }]} />);
+    expect(screen.getByRole("columnheader", { name: "Rank" })).toHaveTextContent("#");
+    const [, first, second] = screen.getAllByRole("row");
+    expect(within(first).getAllByRole("cell")[0]).toHaveTextContent("1");
+    expect(within(second).getAllByRole("cell")[0]).toHaveTextContent("2");
   });
 
   it("shows the verified badge by a verified company's name, without a tooltip", () => {
