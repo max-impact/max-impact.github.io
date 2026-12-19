@@ -41,4 +41,12 @@ describe("Home", () => {
       expect(within(rows[i]).getAllByRole("img")).toHaveLength(3);
     });
   });
+
+  it("links to the full rankings after the top companies", () => {
+    render(<Home />);
+    expect(screen.getByRole("link", { name: /see all/i })).toHaveAttribute(
+      "href",
+      "/rankings",
+    );
+  });
 });
