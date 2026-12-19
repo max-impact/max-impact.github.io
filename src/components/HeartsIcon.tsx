@@ -1,5 +1,5 @@
 // A wide, outlined heart (about 100 x 92) with a pointed base.
-const HEART =
+export const HEART =
   "M50 92 L9 50 C-3 36 0 14 19 8 C33 4 46 12 50 24 C54 12 67 4 81 8 C100 14 103 36 91 50 Z";
 
 type HeartsIconProps = {
