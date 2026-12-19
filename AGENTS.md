@@ -15,3 +15,21 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Engineering principles
+
+### Design system and theming
+
+- We care a lot about design systems. Always use the existing theme (colors, spacing, typography, and other tokens) wherever possible.
+- Don't hard-code values the theme already provides. If something is missing, add it to the theme instead of writing a one-off style.
+
+### UI component architecture
+
+- Keep UI components clean and reusable.
+- Before writing a new component, check whether an existing one already fits or can be extended.
+- Keep components small and focused. Pull shared patterns out into reusable components rather than duplicating markup or styles.
+
+### Simplicity, maintainability, scalability
+
+- Prefer the simple solution.
+- For every change, think about how easy it will be to maintain and how well it will scale.
