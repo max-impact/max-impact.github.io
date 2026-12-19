@@ -15,6 +15,12 @@
   /* The one accent color. Drives the logo, "Max" in titles, borders and the
      primary button. Swap this single value to re-theme the whole site. */
   --color-accent: var(--color-hot-pink);
+  /* A wash of the accent over the canvas, for highlighted surfaces. */
+  --color-accent-tint: color-mix(
+    in srgb,
+    var(--color-accent) 14%,
+    var(--color-canvas)
+  );
 
   /* Semantic tokens (swapped per color scheme below). */
   --color-canvas: var(--canvas);
@@ -26,7 +32,7 @@
     "Segoe UI Emoji";
   --shadow-float:
     0 20px 50px -12px rgb(0 0 0 / 0.35),
-    0 0 0 6px color-mix(in srgb, var(--color-accent) 14%, transparent);
+    0 0 0 6px var(--color-accent-tint);
   --radius-card: 1rem;
 }
 

@@ -7,8 +7,10 @@ type TextInputProps = Omit<
   ComponentPropsWithoutRef<"input">,
   "value" | "onChange" | "type"
 > & {
-  /** Visible label text. */
+  /** Label text. */
   label: string;
+  /** Keeps the label for screen readers but hides it visually. */
+  hideLabel?: boolean;
   value: string;
   onChange: (value: string) => void;
   /** Optional trailing icon, e.g. a magnifying glass. Decorative; swapped for the clear button once there is text. */
@@ -17,6 +19,7 @@ type TextInputProps = Omit<
 
 export function TextInput({
   label,
+  hideLabel = false,
   value,
   onChange,
   icon,
@@ -35,7 +38,12 @@ export function TextInput({
 
   return (
     <div className={className}>
-      <label htmlFor={inputId} className="mb-2 block text-sm font-bold text-ink-secondary">
+      <label
+        htmlFor={inputId}
+        className={
+          hideLabel ? "sr-only" : "mb-2 block text-sm font-bold text-ink-secondary"
+        }
+      >
         {label}
       </label>
       <div className="flex items-center gap-2 rounded-lg border-2 border-ink-secondary bg-transparent px-3 focus-within:border-accent">

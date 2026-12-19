@@ -1,0 +1,33 @@
+import { render, screen } from "@testing-library/react";
+import { getCompanies } from "@/lib/companies";
+import CompanyPage, { generateStaticParams } from "./page";
+
+vi.mock("next/navigation", () => ({
+  useRouter: () => ({ push: vi.fn() }),
+  notFound: () => {
+    throw new Error("NEXT_NOT_FOUND");
+  },
+}));
+
+const params = (slug: string) => ({ params: Promise.resolve({ slug }) });
+
+describe("CompanyPage", () => {
+  it("builds a page for every company", () => {
+    expect(generateStaticParams()).toHaveLength(getCompanies().length);
+  });
+
+  it("shows the company name and its three benefits", async () => {
+    const [company] = getCompanies();
+    render(await CompanyPage(params(company.slug)));
+    expect(
+      screen.getByRole("heading", { level: 1, name: company.name }),
+    ).toBeInTheDocument();
+    for (const name of ["Donation matching", "Volunteer matching", "Volunteer time off"]) {
+      expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
+    }
+  });
+
+  it("is a 404 for an unknown slug", async () => {
+    await expect(CompanyPage(params("not-a-company"))).rejects.toThrow("NEXT_NOT_FOUND");
+  });
+});

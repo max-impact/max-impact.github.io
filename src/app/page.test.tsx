@@ -1,6 +1,8 @@
 import { render, screen } from "@testing-library/react";
 import Home from "./page";
 
+vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
+
 describe("Home", () => {
   it("shows the headline and description", () => {
     render(<Home />);
