@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { ComponentPropsWithoutRef } from "react";
-import { daysText, type Company, type Tier } from "@/lib/companies";
+import { daysText, type Company } from "@/lib/companies";
 import { HeartIcon } from "./HeartIcon";
+import { TIER_DISPLAY } from "./tierDisplay";
 import { Tooltip } from "./Tooltip";
 
 type BenefitKey = "donationMatch" | "volunteerMatch" | "volunteerTimeOff";
@@ -48,13 +49,6 @@ export function detailText(value: string, label: string): string {
   const match = value.match(/^(\$[\d,.]+)( \(.*\))?$/);
   return match ? `${match[1]} ${label}${match[2] ?? ""}` : value;
 }
-
-/** How full an offered benefit's heart is for each tier, and how its label names it. */
-const TIER_DISPLAY = {
-  S: { fill: 1 / 3, label: "relatively low" },
-  M: { fill: 2 / 3, label: "pretty good" },
-  L: { fill: 1, label: "top tier" },
-} as const satisfies Record<Tier, { fill: number; label: string }>;
 
 type Benefit = Company[BenefitKey];
 
