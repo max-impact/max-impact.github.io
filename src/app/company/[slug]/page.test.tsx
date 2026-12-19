@@ -27,7 +27,7 @@ describe("CompanyPage", () => {
     }
   });
 
-  it("shows a verified badge only for verified companies", async () => {
+  it("shows a verified badge for verified companies and a not-yet-verified one otherwise", async () => {
     const companies = getCompanies();
     const verified = companies.find((c) => c.verified === "company")!;
     const unverified = companies.find((c) => !c.verified)!;
@@ -40,7 +40,7 @@ describe("CompanyPage", () => {
     unmount();
 
     render(await CompanyPage(params(unverified.slug)));
-    expect(screen.queryByRole("img", { name: /verified/i })).toBeNull();
+    expect(screen.getByRole("img", { name: "Not yet verified" })).toBeInTheDocument();
   });
 
   it("is a 404 for an unknown slug", async () => {

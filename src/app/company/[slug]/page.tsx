@@ -43,7 +43,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
         <h1 className="text-3xl font-bold italic tracking-tight">
           {company.name}
         </h1>
-        {company.verified && <VerifiedBadge verified={company.verified} />}
+        <VerifiedBadge verified={company.verified} />
       </div>
       <CompanyBenefits company={company} className="mt-4" />
     </PageCard>
