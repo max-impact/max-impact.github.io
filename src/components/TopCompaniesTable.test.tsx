@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import type { Company } from "@/lib/companies";
-import { TopCompaniesTable } from "./TopCompaniesTable";
+import { detailText, TopCompaniesTable } from "./TopCompaniesTable";
 
 const acme: Company = {
   slug: "acme",
@@ -18,5 +18,74 @@ describe("TopCompaniesTable", () => {
     expect(screen.getByRole("img", { name: "Donation matching offered" })).toHaveAttribute("fill", "currentColor");
     expect(screen.getByRole("img", { name: "Volunteer matching not offered" })).toHaveAttribute("fill", "none");
     expect(screen.getByRole("img", { name: "Volunteer time off not offered" })).toHaveAttribute("fill", "none");
+  });
+
+  it.each([
+    ["S", "relatively low"],
+    ["M", "pretty good"],
+    ["L", "top tier"],
+  ] as const)("names donation tier %s as %s", (tier, label) => {
+    render(<TopCompaniesTable companies={[{ ...acme, donationMatch: { status: "program", tier } }]} />);
+    expect(screen.getByRole("img", { name: `Donation matching offered, ${label}` })).toBeInTheDocument();
+  });
+
+  it("tiers volunteer time off and shows its days on hover", () => {
+    render(
+      <TopCompaniesTable
+        companies={[{ ...acme, volunteerTimeOff: { status: "program", paidTime: "2.5", tier: "M" } }]}
+      />,
+    );
+    expect(
+      screen.getByRole("img", { name: "Volunteer time off offered, pretty good, 2.5 days" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("2.5 days")).toHaveAttribute("aria-hidden");
+  });
+
+  it("tiers volunteer matching too", () => {
+    render(<TopCompaniesTable companies={[{ ...acme, volunteerMatch: { status: "program", tier: "M" } }]} />);
+    expect(screen.getByRole("img", { name: "Volunteer matching offered, pretty good" })).toBeInTheDocument();
+  });
+
+  it("shows the annual max on hover and names it for screen readers", () => {
+    render(
+      <TopCompaniesTable
+        companies={[{ ...acme, donationMatch: { status: "program", tier: "L", annualMax: "$20,000" } }]}
+      />,
+    );
+    const heart = screen.getByRole("img", {
+      name: "Donation matching offered, top tier, $20,000 annual max",
+    });
+    expect(heart.closest("a")).toHaveAttribute("href", "/company/acme");
+    expect(heart.closest("a")).toHaveAttribute("tabindex", "-1");
+    expect(screen.getByText("$20,000 annual max")).toHaveAttribute("aria-hidden");
+  });
+
+  it("shows the volunteer match's grant per hour on hover", () => {
+    render(
+      <TopCompaniesTable
+        companies={[
+          { ...acme, volunteerMatch: { status: "program", grantPerHour: "$25.00", annualMax: "$5,000" } },
+        ]}
+      />,
+    );
+    expect(
+      screen.getByRole("img", { name: "Volunteer matching offered, $25.00 per hour" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("$25.00 per hour")).toBeInTheDocument();
+    expect(screen.queryByText(/annual max/)).not.toBeInTheDocument();
+  });
+});
+
+describe("detailText", () => {
+  it.each([
+    ["$10,000", "$10,000 annual max"],
+    ["$10,000 (combined with donation match)", "$10,000 annual max (combined with donation match)"],
+    ["No upper limit stated", "No upper limit stated"],
+  ])("annual max %j reads %j", (value, text) => {
+    expect(detailText(value, "annual max")).toBe(text);
+  });
+
+  it("leaves a value that already says its rate", () => {
+    expect(detailText("$200 per 24 hrs", "per hour")).toBe("$200 per 24 hrs");
   });
 });

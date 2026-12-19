@@ -10,10 +10,13 @@ const HEADER = [
   "Hourly Grant",
   "Maximum Volunteer Match",
   "Offers VTO?",
-  "Maximum VTO",
+  "Maximum VTO Days",
   "Official Verified",
   "Employee Verified",
   "Rank",
+  "Relative Rank: Donation Match",
+  "Relative Rank: Volunteer Match",
+  "Relative Rank: VTO",
 ];
 
 const row = (...cells: string[]) => cells;
@@ -63,6 +66,7 @@ describe("companiesFromSheet", () => {
   it.each([
     ["10000", 10000],
     ["1,500", 1500],
+    ["1,502.5", 1502.5],
     ["0", 0],
     ["", undefined],
   ])("rank %j is %s", (cell, rank) => {
@@ -74,13 +78,45 @@ describe("companiesFromSheet", () => {
     if (rank === undefined) expect(company).not.toHaveProperty("rank");
   });
 
-  it("rejects a rank that is not a whole number", () => {
+  it("rejects a rank that is not a number", () => {
     expect(() =>
       companiesFromSheet([
         HEADER,
         row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "high"),
       ]),
     ).toThrow(/Rank" has unexpected value "high"/);
+  });
+
+  it.each([
+    ["Y", "L", "L"],
+    ["Y", " m ", "M"],
+    ["Y", "", undefined],
+    ["N", "S", undefined],
+  ])("donation %j with tier %j: tier is %s", (status, cell, tier) => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "", status, "", "", "Y", "", "", "N", "", "", "", "", cell),
+    ]);
+    expect(company.donationMatch.tier).toBe(tier);
+  });
+
+  it("reads each benefit's tier from its own column", () => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "", "Y", "", "", "Y", "", "", "Y", "2.5", "", "", "", "S", "L", "M"),
+    ]);
+    expect(company.donationMatch.tier).toBe("S");
+    expect(company.volunteerMatch.tier).toBe("L");
+    expect(company.volunteerTimeOff).toEqual({ status: "program", paidTime: "2.5", tier: "M" });
+  });
+
+  it("rejects a tier other than S, M or L", () => {
+    expect(() =>
+      companiesFromSheet([
+        HEADER,
+        row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "", "XL"),
+      ]),
+    ).toThrow(/Relative Rank: Donation Match" has unexpected value "XL"/);
   });
 
   it("rejects unexpected status codes and duplicate slugs", () => {

@@ -1,4 +1,4 @@
-import type { Company } from "@/lib/companies";
+import { daysText, type Company } from "@/lib/companies";
 import { BenefitCard } from "./BenefitCard";
 
 /** The three benefit cards for a company. */
@@ -27,7 +27,12 @@ export function CompanyBenefits({ company, className = "" }: CompanyBenefitsProp
       <BenefitCard
         title="Volunteer time off"
         status={volunteerTimeOff.status}
-        details={[{ label: "Paid time", value: volunteerTimeOff.paidTime }]}
+        details={[
+          {
+            label: "Paid time",
+            value: volunteerTimeOff.paidTime && daysText(volunteerTimeOff.paidTime),
+          },
+        ]}
       />
     </div>
   );

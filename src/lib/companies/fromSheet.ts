@@ -1,7 +1,9 @@
 import {
   CompaniesSchema,
+  TierSchema,
   type BenefitStatus,
   type Company,
+  type Tier,
   type Verification,
 } from "./schema";
 import { slugify } from "./slug";
@@ -12,11 +14,14 @@ const COLUMNS = {
   donationStatus: "Offers Donation Matching?",
   donationRatio: "Match",
   donationMax: "Maximum Donation Match",
+  donationTier: "Relative Rank: Donation Match",
   volunteerStatus: "Offers Volunteer Match?",
   volunteerRate: "Hourly Grant",
   volunteerMax: "Maximum Volunteer Match",
+  volunteerTier: "Relative Rank: Volunteer Match",
   vtoStatus: "Offers VTO?",
-  vtoMax: "Maximum VTO",
+  vtoMax: "Maximum VTO Days",
+  vtoTier: "Relative Rank: VTO",
   officialVerified: "Official Verified",
   employeeVerified: "Employee Verified",
   rank: "Rank",
@@ -54,14 +59,25 @@ function toVerification(official: string, employee: string): Verification | unde
   return undefined;
 }
 
-/** A whole number, or undefined when the cell is empty. Higher ranks first. */
+/** A number (halves come from half days of VTO), or undefined when the cell is empty. Higher ranks first. */
 function toRank(value: string, company: string): number | undefined {
   const text = value.trim().replace(/,/g, "");
   if (!text) return undefined;
-  if (!/^\d+$/.test(text)) {
+  if (!/^\d+(\.\d+)?$/.test(text)) {
     throw new Error(`${company}: "${COLUMNS.rank}" has unexpected value "${value}"`);
   }
   return Number(text);
+}
+
+/** S, M or L (any case), or undefined when the cell is empty. */
+function toTier(value: string, company: string, column: string): Tier | undefined {
+  const text = value.trim().toUpperCase();
+  if (!text) return undefined;
+  const tier = TierSchema.safeParse(text);
+  if (!tier.success) {
+    throw new Error(`${company}: "${column}" has unexpected value "${value}"`);
+  }
+  return tier.data;
 }
 
 /** Details are only kept for benefits the company offers. */
@@ -98,6 +114,7 @@ export function companiesFromSheet(rows: string[][]): Company[] {
       if (!name) return undefined;
       const status = (column: Column) =>
         toStatus(cell(column), name, COLUMNS[column]);
+      const tier = (column: Column) => toTier(cell(column), name, COLUMNS[column]);
 
       const donation = status("donationStatus");
       const volunteer = status("volunteerStatus");
@@ -118,6 +135,7 @@ export function companiesFromSheet(rows: string[][]): Company[] {
           ...detailsIf(donation, {
             ratio: toDetail(cell("donationRatio")),
             annualMax: toDetail(cell("donationMax")),
+            tier: tier("donationTier"),
           }),
         },
         volunteerMatch: {
@@ -125,11 +143,15 @@ export function companiesFromSheet(rows: string[][]): Company[] {
           ...detailsIf(volunteer, {
             grantPerHour: toDetail(cell("volunteerRate")),
             annualMax: toDetail(cell("volunteerMax")),
+            tier: tier("volunteerTier"),
           }),
         },
         volunteerTimeOff: {
           status: vto,
-          ...detailsIf(vto, { paidTime: toDetail(cell("vtoMax")) }),
+          ...detailsIf(vto, {
+            paidTime: toDetail(cell("vtoMax")),
+            tier: tier("vtoTier"),
+          }),
         },
       } satisfies Company;
     })
