@@ -38,7 +38,9 @@ describe("Home", () => {
         "href",
         `/company/${company.slug}`,
       );
-      expect(within(rows[i]).getAllByRole("img")).toHaveLength(3);
+      // A verified badge, then a heart per benefit.
+      expect(within(rows[i]).getAllByRole("img")).toHaveLength(4);
+      expect(within(rows[i]).getByRole("img", { name: /verified$/ })).toBeInTheDocument();
     });
   });
 
