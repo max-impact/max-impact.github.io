@@ -1,7 +1,7 @@
 import type { BenefitStatus } from "@/lib/companies";
-import { Badge } from "./Badge";
 import { Card } from "./Card";
 import { DescriptionList, type DescriptionItem } from "./DescriptionList";
+import { HeartIcon } from "./HeartIcon";
 
 type BenefitCardProps = {
   title: string;
@@ -11,17 +11,17 @@ type BenefitCardProps = {
 };
 
 const STATUS_DISPLAY = {
-  program: { label: "offered", tone: "highlight", badge: "solid", note: undefined },
+  program: { label: "offered", tone: "highlight", heart: "filled", note: undefined },
   none: {
     label: "not found",
     tone: "subtle",
-    badge: "outline",
+    heart: "outline",
     note: "We didn’t find this benefit for this company.",
   },
   unknown: {
     label: "unconfirmed",
     tone: "dashed",
-    badge: "outline",
+    heart: "outline",
     note: "We couldn’t confirm whether this is offered.",
   },
 } as const satisfies Record<
@@ -29,7 +29,7 @@ const STATUS_DISPLAY = {
   {
     label: string;
     tone: "highlight" | "subtle" | "dashed";
-    badge: "solid" | "outline";
+    heart: "filled" | "outline";
     note?: string;
   }
 >;
@@ -46,7 +46,7 @@ export function BenefitCard({ title, status, details = [] }: BenefitCardProps) {
     <Card size="md" tone={display.tone}>
       <div className="flex items-center justify-between gap-3">
         <h2 className="font-bold">{title}</h2>
-        <Badge variant={display.badge}>{display.label}</Badge>
+        <HeartIcon variant={display.heart} label={display.label} className="h-6 w-auto" />
       </div>
       {items.length > 0 && <DescriptionList items={items} className="mt-2" />}
       {display.note && (
