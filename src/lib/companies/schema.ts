@@ -21,6 +21,8 @@ export const CompanySchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: z.string().min(1),
   verified: VerificationSchema.optional(),
+  /** Sheet column "Rank": a score where higher ranks first. Absent when blank. */
+  rank: z.number().int().nonnegative().optional(),
   donationMatch: z.object({
     status: BenefitStatusSchema,
     ratio: DetailText,

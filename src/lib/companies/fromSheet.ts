@@ -19,6 +19,7 @@ const COLUMNS = {
   vtoMax: "Maximum VTO",
   officialVerified: "Official Verified",
   employeeVerified: "Employee Verified",
+  rank: "Rank",
 } as const;
 
 type Column = keyof typeof COLUMNS;
@@ -51,6 +52,16 @@ function toVerification(official: string, employee: string): Verification | unde
   if (yes(official)) return "company";
   if (yes(employee)) return "employee";
   return undefined;
+}
+
+/** A whole number, or undefined when the cell is empty. Higher ranks first. */
+function toRank(value: string, company: string): number | undefined {
+  const text = value.trim().replace(/,/g, "");
+  if (!text) return undefined;
+  if (!/^\d+$/.test(text)) {
+    throw new Error(`${company}: "${COLUMNS.rank}" has unexpected value "${value}"`);
+  }
+  return Number(text);
 }
 
 /** Details are only kept for benefits the company offers. */
@@ -95,11 +106,13 @@ export function companiesFromSheet(rows: string[][]): Company[] {
         cell("officialVerified"),
         cell("employeeVerified"),
       );
+      const rank = toRank(cell("rank"), name);
 
       return {
         slug: slugify(name),
         name,
         ...(verified && { verified }),
+        ...(rank !== undefined && { rank }),
         donationMatch: {
           status: donation,
           ...detailsIf(donation, {

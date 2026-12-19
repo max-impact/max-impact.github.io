@@ -1,4 +1,5 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
+import { getTopVerifiedCompanies } from "@/lib/companies";
 import Home from "./page";
 
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
@@ -22,5 +23,22 @@ describe("Home", () => {
     expect(
       screen.getByRole("button", { name: "Check my benefits" }),
     ).toBeInTheDocument();
+  });
+
+  it("lists the top verified companies by rank, each linking to its page", () => {
+    render(<Home />);
+    const table = screen.getByRole("table", { name: "Top verified companies" });
+    const card = screen.getByRole("heading", { level: 1 }).closest("section");
+    expect(card).not.toContainElement(table);
+    const rows = within(table).getAllByRole("row").slice(1);
+    const top = getTopVerifiedCompanies(10);
+    expect(rows).toHaveLength(top.length);
+    top.forEach((company, i) => {
+      expect(within(rows[i]).getByRole("link", { name: company.name })).toHaveAttribute(
+        "href",
+        `/company/${company.slug}`,
+      );
+      expect(within(rows[i]).getAllByRole("img")).toHaveLength(3);
+    });
   });
 });
