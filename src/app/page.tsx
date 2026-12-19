@@ -1,4 +1,5 @@
 import { Card } from "@/components/Card";
+import { CompanySearchForm } from "@/components/CompanySearchForm";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
           Find out if your employer matches donations, matches volunteer hours,
           or gives you paid time off to volunteer.
         </p>
+        <CompanySearchForm />
       </Card>
     </main>
   );

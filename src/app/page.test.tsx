@@ -11,4 +11,14 @@ describe("Home", () => {
       screen.getByText(/matches donations, matches volunteer hours/i),
     ).toBeInTheDocument();
   });
+
+  it("has a company search input and a benefits button", () => {
+    render(<Home />);
+    expect(
+      screen.getByPlaceholderText("Search for a company"),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Check my benefits" }),
+    ).toBeInTheDocument();
+  });
 });
