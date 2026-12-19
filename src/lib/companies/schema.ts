@@ -1,0 +1,44 @@
+import { z } from "zod";
+
+/**
+ * Three-state benefit status, so "we don't know" never reads as "no program".
+ * Sheet codes: Y -> program, N -> none, U (or blank) -> unknown.
+ */
+export const BenefitStatusSchema = z.enum(["program", "none", "unknown"]);
+export type BenefitStatus = z.infer<typeof BenefitStatusSchema>;
+
+/** Free display text from the Sheet, e.g. "1:1" or "$10,000 (combined with donation match)". */
+const DetailText = z.string().min(1).optional();
+
+export const CompanySchema = z.object({
+  slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+  name: z.string().min(1),
+  donationMatch: z.object({
+    status: BenefitStatusSchema,
+    ratio: DetailText,
+    annualMax: DetailText,
+  }),
+  volunteerMatch: z.object({
+    status: BenefitStatusSchema,
+    grantPerHour: DetailText,
+    annualMax: DetailText,
+  }),
+  volunteerTimeOff: z.object({
+    status: BenefitStatusSchema,
+    paidTime: DetailText,
+  }),
+});
+export type Company = z.infer<typeof CompanySchema>;
+
+/** The committed data file: companies sorted by name, slugs unique. */
+export const CompaniesSchema = z
+  .array(CompanySchema)
+  .superRefine((companies, ctx) => {
+    const seen = new Set<string>();
+    for (const { slug } of companies) {
+      if (seen.has(slug)) {
+        ctx.addIssue({ code: "custom", message: `Duplicate slug "${slug}"` });
+      }
+      seen.add(slug);
+    }
+  });

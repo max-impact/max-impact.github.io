@@ -1,0 +1,1775 @@
+[
+  {
+    "slug": "accenture",
+    "name": "Accenture",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "adobe",
+    "name": "Adobe",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "airbnb",
+    "name": "Airbnb",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$20.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "alliancebernstein",
+    "name": "AllianceBernstein",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "allianz-life",
+    "name": "Allianz Life",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25 to $500 donation per individual volunteer, tiered by hours logged",
+      "annualMax": "$500 per individual; team: $100 per person up to $10,000"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours"
+    }
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "amgen",
+    "name": "Amgen",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "$2,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "apple",
+    "name": "Apple",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "ares-management",
+    "name": "Ares Management",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "associated-bank",
+    "name": "Associated Bank",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$250 grant to nonprofit after 50+ volunteer hours in a year",
+      "annualMax": "$250"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours (plus 4 hours for Day of Service)"
+    }
+  },
+  {
+    "slug": "atlassian",
+    "name": "Atlassian",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours (5 days)"
+    }
+  },
+  {
+    "slug": "autodesk",
+    "name": "Autodesk",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00 ($100 per 10 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "48 hours (full-time); 24 hours (20-29 hrs/week)"
+    }
+  },
+  {
+    "slug": "bdo-usa",
+    "name": "BDO USA",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$300 (secondary source; min $25; period unclear)"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "blackrock",
+    "name": "BlackRock",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "Up to 2:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours (2 days)"
+    }
+  },
+  {
+    "slug": "blue-cross-and-blue-shield-of-rhode-island",
+    "name": "Blue Cross & Blue Shield of Rhode Island",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "12 hours"
+    }
+  },
+  {
+    "slug": "blue-cross-blue-shield-of-massachusetts",
+    "name": "Blue Cross Blue Shield of Massachusetts",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "15 hours (minimum)"
+    }
+  },
+  {
+    "slug": "broadcom",
+    "name": "Broadcom",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "cadence-design-systems",
+    "name": "Cadence Design Systems",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,500"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours"
+    }
+  },
+  {
+    "slug": "carmax",
+    "name": "CarMax",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000 (combined with volunteer hours)"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$15.00",
+      "annualMax": "$5,000 combined with donation match"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "charles-schwab",
+    "name": "Charles Schwab",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "program"
+    }
+  },
+  {
+    "slug": "chevron-corporation",
+    "name": "Chevron Corporation",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "cisco-systems",
+    "name": "Cisco Systems",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "80 hours"
+    }
+  },
+  {
+    "slug": "constellation",
+    "name": "Constellation",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "criteo",
+    "name": "Criteo",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours (2 days)"
+    }
+  },
+  {
+    "slug": "csaa-insurance-group",
+    "name": "CSAA Insurance Group",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program"
+    }
+  },
+  {
+    "slug": "dell-technologies",
+    "name": "Dell Technologies",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$15.00 ($150 per 10 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "delta-air-lines",
+    "name": "Delta Air Lines",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000 (education only)"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "1 day (Great Delta Give-Back, 2019)"
+    }
+  },
+  {
+    "slug": "doordash",
+    "name": "DoorDash",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,500"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "dow",
+    "name": "Dow",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "12 hours"
+    }
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "32 hours (4 days)"
+    }
+  },
+  {
+    "slug": "elevance-health",
+    "name": "Elevance Health",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000 per year"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program"
+    }
+  },
+  {
+    "slug": "entergy",
+    "name": "Entergy",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$3,000 (education only)"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$12.50 ($250 per 20 hrs)",
+      "annualMax": "$750 per year"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "experian",
+    "name": "Experian",
+    "donationMatch": {
+      "status": "program",
+      "annualMax": "$500 per fiscal year"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25 up to $1,500 per year to nonprofit for tracked volunteer hours (exact per-hour basis unclear)",
+      "annualMax": "$1,500 per year"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "federal-reserve-bank-of-san-francisco",
+    "name": "Federal Reserve Bank of San Francisco",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "freeport-mcmoran",
+    "name": "Freeport-McMoRan",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "2:1 on first $1,000 per nonprofit, then 1:1",
+      "annualMax": "$40,000 per year"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$250 per 25-49 hrs; $500 per 50+ hrs",
+      "annualMax": "$500 per grant (annual cap not stated)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "ge",
+    "name": "Ge",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "genentech",
+    "name": "Genentech",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$300"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "general-motors",
+    "name": "General Motors",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$500 per 50 hrs",
+      "annualMax": "$500 per organization"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "godaddy",
+    "name": "GoDaddy",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,500"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$35.00",
+      "annualMax": "$1,500 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "20 hours"
+    }
+  },
+  {
+    "slug": "goldman-sachs",
+    "name": "Goldman Sachs",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$20,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours (1 day)"
+    }
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "20 hours"
+    }
+  },
+  {
+    "slug": "hasbro",
+    "name": "Hasbro",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "48 hours (4 hours per month)"
+    }
+  },
+  {
+    "slug": "hewlett-packard-enterprise",
+    "name": "Hewlett Packard Enterprise",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$5,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "60 hours"
+    }
+  },
+  {
+    "slug": "hitachi-vantara",
+    "name": "Hitachi Vantara",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours (full-time); 4 hours (part-time)"
+    }
+  },
+  {
+    "slug": "horizon-healthcare-services",
+    "name": "Horizon Healthcare Services",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program"
+    }
+  },
+  {
+    "slug": "hp-inc",
+    "name": "HP Inc",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$5.00 ($50 per 10 hrs, per quarter)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "48 hours (4 hrs/month)"
+    }
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$1,000 (100 hrs/yr)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "intel",
+    "name": "Intel",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "intuit",
+    "name": "Intuit",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours"
+    }
+  },
+  {
+    "slug": "janus-henderson-investors",
+    "name": "Janus Henderson Investors",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "johnson-and-johnson",
+    "name": "Johnson & Johnson",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "2:1",
+      "annualMax": "$20,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "jpmorgan-chase",
+    "name": "JPMorgan Chase",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00 ($150 per 15 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "juniper-networks",
+    "name": "Juniper Networks",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours (1 week)"
+    }
+  },
+  {
+    "slug": "keybank",
+    "name": "KeyBank",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,000"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "1 day (Neighbors Make the Difference Day)"
+    }
+  },
+  {
+    "slug": "kpmg",
+    "name": "KPMG",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1 (2:1 for some schools/mental health/relief fund)",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "Unknown (grant after 12+ volunteer hours; amount not stated)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "kraftheinz",
+    "name": "KraftHeinz",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "lam-research",
+    "name": "Lam Research",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "liberty-mutual",
+    "name": "Liberty Mutual",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1 (100%)",
+      "annualMax": "No upper limit stated"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$500 grant per quarterly drawing (not per hour)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$15,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$15,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "louisiana-blue",
+    "name": "Louisiana Blue",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "lumen-technologies",
+    "name": "Lumen Technologies",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "mastercard",
+    "name": "Mastercard",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$12.50 ($500 per 40 hrs)",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours (5 days)"
+    }
+  },
+  {
+    "slug": "mercedes-benz",
+    "name": "Mercedes-Benz",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$200"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$2.50 ($200 per 80 hrs)",
+      "annualMax": "$200"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "merck",
+    "name": "Merck",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$30,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$12.50 ($500 per 40 hrs)",
+      "annualMax": "$1,000 (80 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "metlife",
+    "name": "MetLife",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$35.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "1 day"
+    }
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$15,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "$15,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "millerknoll",
+    "name": "MillerKnoll",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "1 day (company closed Global Day of Purpose)"
+    }
+  },
+  {
+    "slug": "netflix",
+    "name": "Netflix",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "2:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$50.00",
+      "annualMax": "$20,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "nike",
+    "name": "Nike",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$25,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$2,500"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "northern-trust",
+    "name": "Northern Trust",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours (2 paid days)"
+    }
+  },
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$30.00",
+      "annualMax": "$10,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "okta",
+    "name": "Okta",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$500"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "32 hours (4 days)"
+    }
+  },
+  {
+    "slug": "old-national-bank",
+    "name": "Old National Bank",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "24 hours"
+    }
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours"
+    }
+  },
+  {
+    "slug": "pacific-life",
+    "name": "Pacific Life",
+    "donationMatch": {
+      "status": "program",
+      "annualMax": "$15,500"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "palo-alto-networks",
+    "name": "Palo Alto Networks",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "pds-health",
+    "name": "PDS Health",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program"
+    }
+  },
+  {
+    "slug": "pfizer",
+    "name": "Pfizer",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$20.00",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "phillips-66",
+    "name": "Phillips 66",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$15,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$25.00",
+      "annualMax": "Unknown (third-party: up to 160 hrs/yr)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "pimco",
+    "name": "PIMCO",
+    "donationMatch": {
+      "status": "program"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "pinterest",
+    "name": "Pinterest",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$30.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours"
+    }
+  },
+  {
+    "slug": "playstation",
+    "name": "PlayStation",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "point32health",
+    "name": "Point32Health",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "24 hours"
+    }
+  },
+  {
+    "slug": "prudential-financial",
+    "name": "Prudential Financial",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "Unknown (ratio not stated)",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$500"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "1 day (personal volunteer day)"
+    }
+  },
+  {
+    "slug": "qualcomm",
+    "name": "Qualcomm",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,500"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$16.67 ($250 per 15 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "96 hours (12 days, 1x/month)"
+    }
+  },
+  {
+    "slug": "regeneron",
+    "name": "Regeneron",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "rtx",
+    "name": "RTX",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "Tiered grants (not hourly)",
+      "annualMax": "$5,000 per grant"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "56 hours (7 days)"
+    }
+  },
+  {
+    "slug": "servicenow",
+    "name": "ServiceNow",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "20 hours"
+    }
+  },
+  {
+    "slug": "splunk",
+    "name": "Splunk",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "40 hours (5 days)"
+    }
+  },
+  {
+    "slug": "standard-chartered-bank",
+    "name": "Standard Chartered Bank",
+    "donationMatch": {
+      "status": "unknown"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "3 days"
+    }
+  },
+  {
+    "slug": "starbucks",
+    "name": "Starbucks",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$5.00",
+      "annualMax": "$1,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "state-street",
+    "name": "State Street",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$31.25 ($250 per 8 hrs)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "32 hours (4 days)"
+    }
+  },
+  {
+    "slug": "steelcase",
+    "name": "Steelcase",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "symantec",
+    "name": "Symantec",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$350"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$20.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "Not stated"
+    }
+  },
+  {
+    "slug": "target",
+    "name": "Target",
+    "donationMatch": {
+      "status": "none"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "the-campbell-s-company",
+    "name": "The Campbell's Company",
+    "donationMatch": {
+      "status": "program",
+      "annualMax": "$1,500"
+    },
+    "volunteerMatch": {
+      "status": "program"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "the-hershey-company",
+    "name": "The Hershey Company",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000 (annual matching gifts); $10,000 (Season of Giving payroll giving)"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$500 per 50 hrs (Dollars for Doers)",
+      "annualMax": "$500 per calendar year"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "2 days"
+    }
+  },
+  {
+    "slug": "total-quality-logistics",
+    "name": "Total Quality Logistics",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:2 (50% match)"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours"
+    }
+  },
+  {
+    "slug": "twilio",
+    "name": "Twilio",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "20 hours"
+    }
+  },
+  {
+    "slug": "unum-group",
+    "name": "Unum Group",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1"
+    },
+    "volunteerMatch": {
+      "status": "unknown"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "ups",
+    "name": "UPS",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,500"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "Unknown (50 hr minimum)"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "usaa",
+    "name": "USAA",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$200 per 24 hrs"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "visa",
+    "name": "Visa",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "vmware",
+    "name": "VMware",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$5,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "waymo",
+    "name": "Waymo",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$6,000"
+    },
+    "volunteerMatch": {
+      "status": "none"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "wells-fargo",
+    "name": "Wells Fargo",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$2,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "annualMax": "$2,000"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "16 hours"
+    }
+  },
+  {
+    "slug": "workday",
+    "name": "Workday",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$40.00 ($1,000 per 25 hrs)",
+      "annualMax": "$1,000"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "wynn-resorts",
+    "name": "Wynn Resorts",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$20.00 ($500 per 25 hrs)",
+      "annualMax": "$2,000 per year (100 hrs); up to 4 requests/yr; $10,000 max per nonprofit"
+    },
+    "volunteerTimeOff": {
+      "status": "unknown"
+    }
+  },
+  {
+    "slug": "youtube",
+    "name": "YouTube",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$10,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "20 hours"
+    }
+  },
+  {
+    "slug": "zillow",
+    "name": "Zillow",
+    "donationMatch": {
+      "status": "program",
+      "ratio": "1:1",
+      "annualMax": "$1,000"
+    },
+    "volunteerMatch": {
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$1,000 (combined with donation match)"
+    },
+    "volunteerTimeOff": {
+      "status": "program",
+      "paidTime": "8 hours"
+    }
+  }
+]

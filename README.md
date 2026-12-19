@@ -8,6 +8,7 @@ Next.js (App Router) + Tailwind CSS v4 + Vitest. Requires Node >= 22.12 (see `.n
 | `npm test` | Run Vitest once (`npm run test:watch` to watch) |
 | `npm run build` | Static export to `out/` (what GitHub Pages serves) |
 | `npm run preview` | Build, then serve `out/` locally. Static, so no hot reloading |
+| `npm run sync` | Pull the Google Sheet into `data/companies.json` (commit the result) |
 
 ## Deployment
 
