@@ -11,6 +11,8 @@ const HEADER = [
   "Maximum Volunteer Match",
   "Offers VTO?",
   "Maximum VTO",
+  "Official Verified",
+  "Employee Verified",
 ];
 
 const row = (...cells: string[]) => cells;
@@ -40,6 +42,21 @@ describe("companiesFromSheet", () => {
       row(""),
     ]);
     expect(companies.map((c) => c.name)).toEqual(["Acme", "Zillow"]);
+  });
+
+  it.each([
+    ["Y", "", "company"],
+    ["", "y", "employee"],
+    ["Y", "Y", "both"],
+    ["S", "N", undefined],
+    ["", "", undefined],
+  ])("official %j, employee %j: verified is %s", (official, employee, verified) => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "", "Y", "", "", "N", "", "", "N", "", official, employee),
+    ]);
+    expect(company.verified).toBe(verified);
+    if (!verified) expect(company).not.toHaveProperty("verified");
   });
 
   it("rejects unexpected status codes and duplicate slugs", () => {

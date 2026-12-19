@@ -4,6 +4,7 @@ import { BrandTitle } from "@/components/BrandTitle";
 import { CompanyBenefits } from "@/components/CompanyBenefits";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { PageCard } from "@/components/PageCard";
+import { VerifiedBadge } from "@/components/VerifiedBadge";
 import { getCompany, getCompanyOptions, getCompanySlugs } from "@/lib/companies";
 
 type CompanyPageProps = { params: Promise<{ slug: string }> };
@@ -38,9 +39,12 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
         compact
         className="mt-6"
       />
-      <h1 className="mt-10 text-3xl font-bold italic tracking-tight">
-        {company.name}
-      </h1>
+      <div className="mt-10 flex items-center gap-2">
+        <h1 className="text-3xl font-bold italic tracking-tight">
+          {company.name}
+        </h1>
+        {company.verified && <VerifiedBadge verified={company.verified} />}
+      </div>
       <CompanyBenefits company={company} className="mt-4" />
     </PageCard>
   );
