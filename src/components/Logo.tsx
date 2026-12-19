@@ -5,7 +5,7 @@ export function Logo() {
     <Link
       href="/"
       aria-label="max, home"
-      className="text-2xl font-bold italic tracking-tight text-ink"
+      className="flex items-center gap-1 text-3xl font-bold italic tracking-tight text-accent"
     >
       Max
     </Link>

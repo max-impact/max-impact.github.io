@@ -7,7 +7,7 @@ type ButtonProps = ComponentPropsWithoutRef<"button"> & {
 };
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-accent text-dark hover:brightness-110",
+  primary: "bg-accent hover:brightness-110",
 };
 
 export function Button({
@@ -17,7 +17,7 @@ export function Button({
   ...props
 }: ButtonProps) {
   const base =
-    "w-full cursor-pointer [text-transform:inherit] rounded-lg px-4 py-3 font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light disabled:cursor-not-allowed disabled:opacity-50";
+    "w-full cursor-pointer [text-transform:inherit] text-ink-on-dark rounded-lg px-4 py-3 font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-50";
   return (
     <button
       type={type}
