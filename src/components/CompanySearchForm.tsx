@@ -18,6 +18,12 @@ type CompanySearchFormProps = {
   companies: readonly CompanyOption[];
   /** Input only: hides the label and submit button (Enter still submits). */
   compact?: boolean;
+  /** Called with the company picked, in place of going to its page. */
+  onSelect?: (company: CompanyOption) => void;
+  /** Text the input starts with, e.g. a company picked elsewhere. */
+  defaultQuery?: string;
+  /** Called when the input is emptied, by the clear button or by deleting. */
+  onClear?: () => void;
   className?: string;
 };
 
@@ -29,11 +35,14 @@ type CompanySearchFormProps = {
 export function CompanySearchForm({
   companies,
   compact = false,
+  onSelect,
+  defaultQuery = "",
+  onClear,
   className = "",
 }: CompanySearchFormProps) {
   const router = useRouter();
   const listId = useId();
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(defaultQuery);
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   /** The name the visitor searched for, when we don't have it. */
@@ -51,7 +60,8 @@ export function CompanySearchForm({
     setQuery(company.name);
     setOpen(false);
     setNotFound(null);
-    router.push(`/company/${company.slug}/`);
+    if (onSelect) onSelect(company);
+    else router.push(`/company/${company.slug}/`);
   }
 
   function onKeyDown(e: KeyboardEvent<HTMLInputElement>) {
@@ -114,6 +124,7 @@ export function CompanySearchForm({
             setOpen(true);
             setActiveIndex(-1);
             setNotFound(null);
+            if (!value.trim()) onClear?.();
           }}
           onKeyDown={onKeyDown}
           onFocus={() => setOpen(true)}
