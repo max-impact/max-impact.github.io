@@ -1,9 +1,9 @@
 import type { Verification } from "@/lib/companies";
 
 const LABELS: Record<Verification, string> = {
-  company: "Company verified",
-  employee: "Employee verified",
-  both: "Company and employee verified",
+  company: "Verified by company sources",
+  employee: "Verified by employee",
+  both: "Verified by company and employee",
 };
 
 /** A 12-point seal around (12, 12); its corners are softened by a round stroke. */

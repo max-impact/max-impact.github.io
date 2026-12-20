@@ -3,9 +3,9 @@ import { VerifiedBadge } from "./VerifiedBadge";
 
 describe("VerifiedBadge", () => {
   it.each([
-    ["company", "Company verified"],
-    ["employee", "Employee verified"],
-    ["both", "Company and employee verified"],
+    ["company", "Verified by company sources"],
+    ["employee", "Verified by employee"],
+    ["both", "Verified by company and employee"],
   ] as const)("%s: is labeled and has a tooltip saying %s", (verified, label) => {
     render(<VerifiedBadge verified={verified} />);
     expect(screen.getByRole("img", { name: label })).toBeInTheDocument();
@@ -20,7 +20,7 @@ describe("VerifiedBadge", () => {
 
   it("can go without its tooltip, leaving the tab order too", () => {
     const { container } = render(<VerifiedBadge verified="company" tooltip={false} />);
-    expect(screen.getByRole("img", { name: "Company verified" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Verified by company sources" })).toBeInTheDocument();
     expect(screen.queryByRole("tooltip", { hidden: true })).not.toBeInTheDocument();
     expect(container.firstChild).not.toHaveAttribute("tabindex");
   });

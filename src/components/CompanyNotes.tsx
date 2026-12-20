@@ -17,7 +17,7 @@ export function CompanyNotes({ company, className = "" }: CompanyNotesProps) {
   if (notes.length === 0 && sources.length === 0) return null;
 
   return (
-    <Disclosure summary="Notes" className={className}>
+    <Disclosure summary="Full details" className={className}>
       <div className="flex flex-col gap-3 text-sm text-ink-secondary">
         {notes.map((note, i) => (
           <p key={i} className="whitespace-pre-line break-words">

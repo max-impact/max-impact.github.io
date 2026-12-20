@@ -11,7 +11,7 @@ describe("FeaturedPrograms", () => {
 
   it("shows a card per featured program with its promo photo, linking to its page", () => {
     render(<FeaturedPrograms />);
-    const section = screen.getByRole("region", { name: "Featured program" });
+    const section = screen.getByRole("region", { name: "Featured programs" });
     const links = within(section).getAllByRole("link");
     expect(links).toHaveLength(programs.length);
     programs.forEach((program, i) => {
@@ -35,7 +35,7 @@ describe("FeaturedPrograms", () => {
   it("describes the section, with a default description", () => {
     const { unmount } = render(<FeaturedPrograms />);
     expect(screen.getByRole("region")).toHaveTextContent(
-      "How to make the most of your company benefits",
+      "Make the most of your company benefits",
     );
     unmount();
     render(<FeaturedPrograms title="Ideas" description="Some ideas." />);

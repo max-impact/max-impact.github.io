@@ -24,6 +24,7 @@ export default function ProgramsPage() {
           </li>
         ))}
       </ul>
+      <p className="mt-6 text-center text-ink-secondary">More coming soon!</p>
     </PageColumn>
   );
 }

@@ -15,13 +15,13 @@ type FeaturedProgramsProps = {
 export function FeaturedPrograms({
   company,
   title,
-  description = "How to make the most of your company benefits",
+  description = "Make the most of your company benefits",
   className = "",
 }: FeaturedProgramsProps) {
   const programs = getFeaturedPrograms();
   if (programs.length === 0) return null;
   const heading =
-    title ?? (programs.length === 1 ? "Featured program" : "Featured programs");
+    title ?? "Featured programs";
   return (
     <section aria-labelledby="featured-programs" className={className}>
       <h2
