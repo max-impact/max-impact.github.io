@@ -16,8 +16,6 @@ type BenefitCardProps = {
   tier?: Tier;
   /** Shown only when the benefit is offered. Items with no value are skipped. */
   details?: { label: string; value?: string }[];
-  /** Details and quotes about the benefit, shown only when it is offered. Line breaks are kept. */
-  notes?: string;
 };
 
 const STATUS_DISPLAY = {
@@ -45,7 +43,7 @@ const STATUS_DISPLAY = {
 >;
 
 /** One benefit (e.g. donation matching) and whether a company offers it. */
-export function BenefitCard({ title, status, tier, details = [], notes }: BenefitCardProps) {
+export function BenefitCard({ title, status, tier, details = [] }: BenefitCardProps) {
   const display = STATUS_DISPLAY[status];
   const tierDisplay = status === "program" && tier ? TIER_DISPLAY[tier] : undefined;
   const label = [display.label, tierDisplay?.label].filter(Boolean).join(", ");
@@ -73,11 +71,6 @@ export function BenefitCard({ title, status, tier, details = [], notes }: Benefi
         )}
       </div>
       {items.length > 0 && <DescriptionList items={items} className="mt-2" />}
-      {status === "program" && notes && (
-        <p className="mt-2 whitespace-pre-line break-words text-sm text-ink-secondary">
-          {notes}
-        </p>
-      )}
       {display.note && (
         <p className="mt-2 text-sm italic text-ink-secondary">{display.note}</p>
       )}

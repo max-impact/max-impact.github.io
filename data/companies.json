@@ -18,6 +18,9 @@
     "slug": "adobe",
     "name": "Adobe",
     "verified": "company",
+    "sources": [
+      "https://benefits.adobe.com/us/work-and-life/discounts-social-impact-and-awards"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -40,6 +43,9 @@
     "slug": "airbnb",
     "name": "Airbnb",
     "verified": "company",
+    "sources": [
+      "https://news.airbnb.com/pledge-1-serving-our-stakeholders/"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"To promote generosity among employees, Airbnb matches employee donations and volunteer time to eligible charities of their choice.\" (2021 post) Ratio and cap not stated."
@@ -56,6 +62,9 @@
     "slug": "alliancebernstein",
     "name": "AllianceBernstein",
     "verified": "company",
+    "sources": [
+      "https://www.alliancebernstein.com/corporate/en/careers/benefits-and-beyond.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$5,000",
@@ -74,6 +83,9 @@
     "slug": "allianz-life",
     "name": "Allianz Life",
     "verified": "company",
+    "sources": [
+      "https://www.allianzlife.com/-/media/Files/Allianz/PDFs/Employee-onboarding/2026-Benefits-Summary.pdf"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -104,6 +116,9 @@
     "slug": "amgen",
     "name": "Amgen",
     "verified": "company",
+    "sources": [
+      "https://www.amgen.com/responsibility/healthy-people/community-investment/staff-engagement-programs"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -125,6 +140,9 @@
     "slug": "apple",
     "name": "Apple",
     "verified": "company",
+    "sources": [
+      "https://www.apple.com/careers/us/life-at-apple/benefits.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -146,6 +164,9 @@
     "slug": "ares-management",
     "name": "Ares Management",
     "verified": "company",
+    "sources": [
+      "https://www.ares.com/us/who-we-are/our-impact/philanthropy"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"$2.47 million donated via employee matching, charitable giving programs, and corporate contributions\" (2024). Ratio and cap not stated."
@@ -161,6 +182,9 @@
     "slug": "associated-bank",
     "name": "Associated Bank",
     "verified": "company",
+    "sources": [
+      "https://www.associatedbank.com/about-associated-bank/in-the-community/volunteerism"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -180,6 +204,9 @@
     "slug": "atlassian",
     "name": "Atlassian",
     "verified": "company",
+    "sources": [
+      "https://www.atlassian.com/company/careers/resources/perk-and-benefits/global/united-states"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"You can also donate to eligible charities and Atlassian will match your contributions up to a certain limit every financial year.\""
@@ -198,6 +225,9 @@
     "slug": "autodesk",
     "name": "Autodesk",
     "verified": "company",
+    "sources": [
+      "https://benefits.autodesk.com/everyday-living/employee-impact"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -220,6 +250,9 @@
     "slug": "bdo-usa",
     "name": "BDO USA",
     "verified": "company",
+    "sources": [
+      "https://www.bdo.com/insights/bdo-professional-amplifies-impact-with-matching-gifts-and-dollars-for-doers"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -237,6 +270,9 @@
     "slug": "blackrock",
     "name": "BlackRock",
     "verified": "company",
+    "sources": [
+      "https://careers.blackrock.com/our-culture"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -276,6 +312,9 @@
     "slug": "blue-cross-blue-shield-of-massachusetts",
     "name": "Blue Cross Blue Shield of Massachusetts",
     "verified": "company",
+    "sources": [
+      "https://www.bluecrossma.org/aboutus/corporate-citizenship/supporting-our-communities"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Blue Cross matches employee donations to eligible 501(c)(3) organizations through our annual YouGiveBlue giving campaign.\" Ratio and cap not stated."
@@ -298,6 +337,9 @@
     "slug": "broadcom",
     "name": "Broadcom",
     "verified": "company",
+    "sources": [
+      "https://api.broadcomfoundation.org/wp-content/uploads/2023/09/ESG-Report-2022.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Through our employee charitable donation matching program, in 2022, we matched over $1 million in donations made by our employees to charities and non-profit organizations around the world...\" (2022 ESG report) Ratio and cap not stated."
@@ -313,6 +355,9 @@
     "slug": "cadence-design-systems",
     "name": "Cadence Design Systems",
     "verified": "company",
+    "sources": [
+      "https://www.cadence.com/en_US/home/company/foundation.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -332,6 +377,9 @@
     "slug": "carmax",
     "name": "CarMax",
     "verified": "company",
+    "sources": [
+      "https://foundation.carmax.com/matching-gifts.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -354,6 +402,9 @@
     "slug": "charles-schwab",
     "name": "Charles Schwab",
     "verified": "company",
+    "sources": [
+      "https://pressroom.aboutschwab.com/news-details/2026/Charles-Schwab-Employees-Mobilize-to-Support-Local-Communities-During-Volunteer-Week/default.aspx"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Through benefits such as paid volunteer time off, charitable donation matching, and volunteer donation credits, Schwab continues to invest in creating opportunities for employees to give back...\" (2026 release) Ratio and cap not stated."
@@ -371,6 +422,9 @@
     "slug": "chevron-corporation",
     "name": "Chevron Corporation",
     "verified": "company",
+    "sources": [
+      "https://www.chevron.com/who-we-are/contact"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Through Chevron Humankind, we also offer matching and volunteer grants for employees and retirees.\" Ratio and cap not stated."
@@ -387,6 +441,9 @@
     "slug": "cisco-systems",
     "name": "Cisco Systems",
     "verified": "company",
+    "sources": [
+      "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/people/employee-giving.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -410,6 +467,9 @@
     "slug": "constellation",
     "name": "Constellation",
     "verified": "company",
+    "sources": [
+      "https://www.constellation.com/content/dam/constellation/Misc.%20Documents/Constellation%20Giving%20Guidelines.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Employee Giving - Goal: Support our employees in their passions, through giving back through our United Way campaign, Matching Gifts program, and employee Volunteer Rewards.\" Ratio and cap not stated."
@@ -426,6 +486,9 @@
     "slug": "criteo",
     "name": "Criteo",
     "verified": "company",
+    "sources": [
+      "https://careers.criteo.com/en/criteo-life-blog/what-we-stand-for/time-of-your-life-with-hind-regional-hr-director/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -442,6 +505,9 @@
     "slug": "csaa-insurance-group",
     "name": "CSAA Insurance Group",
     "verified": "company",
+    "sources": [
+      "https://careers.csaa-insurance.aaa.com/us/en/life-at-csaa-ig"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"We're proud to invest in and support resilient, inclusive communities... through long-term nonprofit partnerships, paid employee volunteer time and matching donations.\" Ratio and cap not stated."
@@ -458,6 +524,9 @@
     "slug": "dell-technologies",
     "name": "Dell Technologies",
     "verified": "company",
+    "sources": [
+      "https://www.dell.com/en-us/learn/corporate-impact/lp/community-impact"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"We support and recognize those efforts with our team member giving programs, which include volunteering initiatives, matching donations our team members make, and supporting places and people affected by disasters around the globe.\" Ratio and cap not stated."
@@ -473,6 +542,9 @@
     "slug": "delta-air-lines",
     "name": "Delta Air Lines",
     "verified": "company",
+    "sources": [
+      "https://esghub.delta.com/content/esg/en/2024/employee-fundraising-volunteerism.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$5,000",
@@ -490,6 +562,9 @@
     "slug": "doordash",
     "name": "DoorDash",
     "verified": "company",
+    "sources": [
+      "https://careersatdoordash.com/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -505,6 +580,10 @@
     "slug": "dow",
     "name": "Dow",
     "verified": "company",
+    "sources": [
+      "https://corporate.dow.com/en-us/news/seek-together/improving-employee-engagement-for-community-impact.html",
+      "https://corporate.dow.com/en-us/purpose-in-action/global-citizenship/employee-engagement-volunteer.html"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -522,6 +601,9 @@
     "slug": "dropbox",
     "name": "Dropbox",
     "verified": "company",
+    "sources": [
+      "https://aem.dropbox.com/cms/content/dam/dropbox/warp/en-us/esg/Dropbox-2025-Corporate-Responsibility-Fact-Sheet.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$2,000",
@@ -542,6 +624,10 @@
     "slug": "elevance-health",
     "name": "Elevance Health",
     "verified": "company",
+    "sources": [
+      "https://www.elevancehealth.com/content/dam/elevance-health/documents/ELV_2024_Impact_Report.pdf",
+      "https://www.elevancehealth.com/our-approach-to-health/community-health/benefits-of-volunteering-for-communities-businesses-employees"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -562,6 +648,9 @@
     "slug": "experian",
     "name": "Experian",
     "verified": "company",
+    "sources": [
+      "https://www.experian.com/corporate/experian-corporate-social-responsibility/our-initiatives"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$500",
@@ -599,6 +688,9 @@
     "slug": "freeport-mcmoran",
     "name": "Freeport-McMoRan",
     "verified": "company",
+    "sources": [
+      "https://www.freeportinmycommunity.com/employee-engagement"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
@@ -619,6 +711,9 @@
     "slug": "ge",
     "name": "Ge",
     "verified": "company",
+    "sources": [
+      "https://www.ge.com/sites/default/files/mg_guidelines.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -636,6 +731,9 @@
     "slug": "genentech",
     "name": "Genentech",
     "verified": "company",
+    "sources": [
+      "https://www.gene.com/good/giving/programs-volunteerism"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$2,000",
@@ -674,6 +772,9 @@
     "slug": "godaddy",
     "name": "GoDaddy",
     "verified": "company",
+    "sources": [
+      "https://www.godaddy.com/godaddy-for-good/volunteerism"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -716,6 +817,9 @@
     "slug": "google",
     "name": "Google",
     "verified": "company",
+    "sources": [
+      "https://blog.google/company-news/outreach-and-initiatives/google-org/wrapping-year-impact-holiday-giving/"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$6,000",
@@ -733,6 +837,9 @@
     "slug": "hasbro",
     "name": "Hasbro",
     "verified": "company",
+    "sources": [
+      "https://csr.hasbro.com/en-us/people"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -749,6 +856,9 @@
   {
     "slug": "hewlett-packard-enterprise",
     "name": "Hewlett Packard Enterprise",
+    "sources": [
+      "https://community.hpe.com/t5/advancing-life-work/working-for-hpe-and-working-for-the-community-go-hand-in-hand/ba-p/7012002"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -772,6 +882,9 @@
     "slug": "hitachi-vantara",
     "name": "Hitachi Vantara",
     "verified": "company",
+    "sources": [
+      "https://www.hitachivantara.com/en-hk/company/business-sustainability/social-esg"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -789,6 +902,9 @@
     "slug": "horizon-healthcare-services",
     "name": "Horizon Healthcare Services",
     "verified": "company",
+    "sources": [
+      "https://www.horizonblue.com/foundation/securecms-documents/2847/horizon-csr-2023-report.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -810,6 +926,9 @@
   {
     "slug": "hp-inc",
     "name": "HP Inc",
+    "sources": [
+      "https://www.hp.com/us-en/hp-information/hp-foundation.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -831,6 +950,10 @@
     "slug": "ibm",
     "name": "IBM",
     "verified": "company",
+    "sources": [
+      "https://www.ibm.com/responsibility/programs/volunteerism-giving",
+      "https://www.ibm.com/responsibility/data-and-policies"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Matching Grants, a program through which IBM matches employee grants to schools and nonprofit organizations.\" Ratio and cap not stated."
@@ -848,6 +971,9 @@
     "slug": "iheartmedia",
     "name": "iHeartMedia",
     "verified": "company",
+    "sources": [
+      "https://www.iheartmedia.com/documents/ESG/iHeartMedia.pdf"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -883,6 +1009,9 @@
     "slug": "intuit",
     "name": "Intuit",
     "verified": "company",
+    "sources": [
+      "https://www.intuit.com/company/corporate-responsibility/we-care-and-give-back/"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -902,6 +1031,9 @@
     "slug": "janus-henderson-investors",
     "name": "Janus Henderson Investors",
     "verified": "company",
+    "sources": [
+      "https://www.janushenderson.com/corporate/careers/foundation/"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Our people are empowered to give through our Foundation's Matching Gift and Donations for Doers Programmes...\" \"$306,000+ Employee donations matched in 2025.\" Ratio and cap not stated."
@@ -918,6 +1050,9 @@
     "slug": "johnson-and-johnson",
     "name": "Johnson & Johnson",
     "verified": "company",
+    "sources": [
+      "https://www.jnj.com/sites/default/files/pdf/JnJ-Volunteerism-Approach.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "2:1",
@@ -937,6 +1072,9 @@
     "slug": "jpmorgan-chase",
     "name": "JPMorgan Chase",
     "verified": "company",
+    "sources": [
+      "https://myhealth.jpmorganchase.com/api/office365/1.0/downloadFile/2026_Benefits_at_a_Glance.pdf?appType=MH"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$1,000",
@@ -957,6 +1095,9 @@
     "slug": "juniper-networks",
     "name": "Juniper Networks",
     "verified": "company",
+    "sources": [
+      "https://careers.hpe.com/us/en/global-workplace-early-career"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$5,000",
@@ -977,6 +1118,10 @@
     "slug": "kpmg",
     "name": "KPMG",
     "verified": "company",
+    "sources": [
+      "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/kpmg-us-code-of-conduct.pdf",
+      "https://kpmg.com/us/en/articles/2023/health-and-well-being-providing-for-the-needs-of-our-people.html"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Engage in your local office's volunteer activities, participate in the firm's Season of Giving, or donate to the KPMG Foundation's Matching Gifts program.\" (Code of Conduct, Jan 2026) Ratio and cap not stated."
@@ -1026,6 +1171,9 @@
     "slug": "liberty-mutual",
     "name": "Liberty Mutual",
     "verified": "company",
+    "sources": [
+      "https://www.libertymutualgroup.com/about-lm/giving-back/liberty-torchbearers"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1042,6 +1190,9 @@
     "slug": "linkedin",
     "name": "LinkedIn",
     "verified": "company",
+    "sources": [
+      "https://socialimpact.linkedin.com/linkedin-employees"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1064,6 +1215,9 @@
     "slug": "louisiana-blue",
     "name": "Louisiana Blue",
     "verified": "company",
+    "sources": [
+      "https://careers.lablue.com/total-rewards/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1081,6 +1235,9 @@
     "slug": "lumen-technologies",
     "name": "Lumen Technologies",
     "verified": "company",
+    "sources": [
+      "https://www.lumen.com/en-us/about/corporate-responsibility/social-responsibility.html"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Employees can donate to charities of their choice through payroll deductions with a corporate match.\" Ratio and cap not stated."
@@ -1097,6 +1254,9 @@
     "slug": "mastercard",
     "name": "Mastercard",
     "verified": "company",
+    "sources": [
+      "https://www.mastercard.com/us/en/for-the-world/people/community-impact.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$10,000",
@@ -1137,6 +1297,9 @@
     "slug": "merck",
     "name": "Merck",
     "verified": "company",
+    "sources": [
+      "https://www.msd.com/company-overview/sustainability/philanthropy/strengthening-our-communities/"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1153,6 +1316,9 @@
     "slug": "metlife",
     "name": "MetLife",
     "verified": "company",
+    "sources": [
+      "https://www.metlife.com/global/impact/metlife-foundation/volunteer/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1168,6 +1334,9 @@
     "slug": "microsoft",
     "name": "Microsoft",
     "verified": "company",
+    "sources": [
+      "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/CY26-Max-the-Match.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1189,6 +1358,9 @@
     "slug": "millerknoll",
     "name": "MillerKnoll",
     "verified": "company",
+    "sources": [
+      "https://www.millerknoll.com/environmental-social-impact/community-impact"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"MillerKnoll Foundation matches funds raised through team fundraising as well as individual donations to qualifying nonprofit organizations.\" Ratio and cap not stated."
@@ -1204,6 +1376,9 @@
     "slug": "netflix",
     "name": "Netflix",
     "verified": "company",
+    "sources": [
+      "https://jobs.netflix.com/work-life-philosophy"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"We want to do our part to support you and the organizations important to you by matching your monetary donations and volunteer time through our Employee Giving Program.\" Ratio and cap not stated."
@@ -1220,6 +1395,9 @@
     "slug": "nike",
     "name": "Nike",
     "verified": "company",
+    "sources": [
+      "https://about.nike.com/en/mission/initiatives/employee-community-engagement"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"...the Nike Foundation to amplify giving efforts by matching donations to schools and charitable organizations.\" Ratio and cap not stated."
@@ -1236,6 +1414,9 @@
     "slug": "northern-trust",
     "name": "Northern Trust",
     "verified": "company",
+    "sources": [
+      "https://www.northerntrust.com/united-states/about-us/corporate-social-responsibility/corporate-philanthropy/volunteerism"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1254,6 +1435,9 @@
     "slug": "nvidia",
     "name": "NVIDIA",
     "verified": "company",
+    "sources": [
+      "https://www.nvidia.com/en-us/foundation/"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$10,000",
@@ -1274,6 +1458,9 @@
     "slug": "okta",
     "name": "Okta",
     "verified": "company",
+    "sources": [
+      "https://rewards.okta.com/document/433"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$500",
@@ -1294,6 +1481,9 @@
     "slug": "old-national-bank",
     "name": "Old National Bank",
     "verified": "company",
+    "sources": [
+      "https://www.oldnational.com/about-us/community/our-commitment-to-community/volunteering-in-the-community/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1311,6 +1501,9 @@
     "slug": "oracle",
     "name": "Oracle",
     "verified": "company",
+    "sources": [
+      "https://www.oracle.com/careers/life-at-oracle/benefits/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1327,6 +1520,10 @@
     "slug": "pacific-life",
     "name": "Pacific Life",
     "verified": "company",
+    "sources": [
+      "https://www.pacificlife.com/home/corporate-social-responsibility/people/supporting-employees.html",
+      "https://www.pacificlife.com/home/corporate-social-responsibility/communities/volunteerism.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$15,500",
@@ -1346,6 +1543,9 @@
     "slug": "palo-alto-networks",
     "name": "Palo Alto Networks",
     "verified": "company",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Additionally, through our Giving+ program, employees can request monetary matching of their charitable donations and volunteer time.\" (FY2026 10-K) Ratio and cap not stated."
@@ -1362,6 +1562,9 @@
     "slug": "pds-health",
     "name": "PDS Health",
     "verified": "company",
+    "sources": [
+      "https://www.pdshealth.com/news/press-releases/pds-health-named-among-the-civic-50-national-honorees-by-points-of-light/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1377,6 +1580,9 @@
     "slug": "pfizer",
     "name": "Pfizer",
     "verified": "company",
+    "sources": [
+      "https://www.pfizer.com/about/responsibility/global-impact/give-forward"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1394,6 +1600,9 @@
     "slug": "phillips-66",
     "name": "Phillips 66",
     "verified": "company",
+    "sources": [
+      "https://hr.phillips66.com/Employee-Programs-Policies/Employee-Programs.aspx"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1449,6 +1658,9 @@
     "slug": "playstation",
     "name": "PlayStation",
     "verified": "company",
+    "sources": [
+      "https://sonyinteractive.com/en/news/blog/sony-interactive-entertainment-community-engagement-in-fy24/"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Through PlayStation Cares, the company's corporate giving and volunteer platform, in FY24, Sony Interactive Entertainment and its employees collectively donated $6 million to 1,981 causes in 32 countries, including employee contributions matched by the company.\" Ratio and cap not stated."
@@ -1464,6 +1676,9 @@
     "slug": "point32health",
     "name": "Point32Health",
     "verified": "company",
+    "sources": [
+      "https://www.point32health.org/careers/benefits"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1479,6 +1694,9 @@
     "slug": "prudential-financial",
     "name": "Prudential Financial",
     "verified": "company",
+    "sources": [
+      "https://www.prudential.com/media/managed/Matching-Gift-Guidelines.FINAL.2015.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1497,6 +1715,9 @@
     "slug": "qualcomm",
     "name": "Qualcomm",
     "verified": "company",
+    "sources": [
+      "https://www.qualcomm.com/company/corporate-responsibility/our-people/employee-engagement"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"We engage our people in supporting and enriching our communities through volunteering, matching grants, community and board service grants, and other giving and community outreach efforts.\" Ratio and cap not stated."
@@ -1513,6 +1734,9 @@
     "slug": "reddit",
     "name": "Reddit",
     "verified": "employee",
+    "sources": [
+      "https://redditinc.com/careers"
+    ],
     "donationMatch": {
       "status": "none"
     },
@@ -1529,6 +1753,9 @@
     "slug": "regeneron",
     "name": "Regeneron",
     "verified": "company",
+    "sources": [
+      "https://www.regeneron.com/responsibility/community-impact"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1545,6 +1772,10 @@
     "slug": "rtx",
     "name": "RTX",
     "verified": "company",
+    "sources": [
+      "https://www.rtx.com/our-responsibility/corporate-citizenship",
+      "https://prd-sc102-cdn.rtx.com/-/media/rtx/v/volunteer-grant-one-pager.pdf?rev=-1"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"RTX and its employees give over $20 million annually in employee donations and matching gifts.\" Ratio and cap not stated."
@@ -1561,6 +1792,9 @@
     "slug": "salesforce",
     "name": "Salesforce",
     "verified": "company",
+    "sources": [
+      "https://www.salesforce.com/company/philanthropy/employee-volunteering-giving/"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1581,12 +1815,15 @@
     "slug": "servicenow",
     "name": "ServiceNow",
     "verified": "company",
+    "sources": [
+      "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/people-pact-one.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$1,000",
       "tier": "S",
-      "notes": "New hires also receive a monetary reward to donate to eligible charity of\ntheir choices"
+      "notes": "New hires also receive a monetary reward to donate to eligible charity of their choice"
     },
     "volunteerMatch": {
       "status": "program",
@@ -1603,6 +1840,9 @@
     "slug": "splunk",
     "name": "Splunk",
     "verified": "company",
+    "sources": [
+      "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/people/employee-giving.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$10,000",
@@ -1626,6 +1866,10 @@
     "slug": "standard-chartered-bank",
     "name": "Standard Chartered Bank",
     "verified": "company",
+    "sources": [
+      "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-2025-annual-report.pdf",
+      "https://www.sc.com/en/about/investing-in-communities/employee-volunteering/"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1643,6 +1887,9 @@
     "slug": "starbucks",
     "name": "Starbucks",
     "verified": "company",
+    "sources": [
+      "https://www.starbucksbenefits.com/en-us/home/company-perks/partner-matching-gifts/"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$1,000",
@@ -1662,6 +1909,9 @@
     "slug": "state-street",
     "name": "State Street",
     "verified": "company",
+    "sources": [
+      "https://www.statestreet.com/us/en/about/sustainability/strengthening-our-communities"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "\"Our matching gifts program monetizes employee volunteer time, matches their personal donations and supports their charitable fundraising efforts that help us to further support our local communities.\""
@@ -1681,6 +1931,9 @@
     "slug": "steelcase",
     "name": "Steelcase",
     "verified": "company",
+    "sources": [
+      "https://www.steelcase.com/content/uploads/2026/12/Steelcase-Matching-Gifts-Program-Overview.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1699,6 +1952,9 @@
     "slug": "symantec",
     "name": "Symantec",
     "verified": "company",
+    "sources": [
+      "https://www.gendigital.com/us/en/social-impact/volunteering-and-giving/"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1730,6 +1986,9 @@
     "slug": "the-campbell-s-company",
     "name": "The Campbell's Company",
     "verified": "company",
+    "sources": [
+      "https://www.thecampbellscompany.com/our-impact/community/employee-giving/"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$1,500",
@@ -1748,6 +2007,9 @@
     "slug": "the-hershey-company",
     "name": "The Hershey Company",
     "verified": "company",
+    "sources": [
+      "https://www.thehersheycompany.com/en_us/home/about-us/corporate-philanthropy/employee-impact.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1770,6 +2032,9 @@
     "slug": "total-quality-logistics",
     "name": "Total Quality Logistics",
     "verified": "company",
+    "sources": [
+      "https://careers.tql.com/en_US/TQLexternalcareers/benefits"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1787,6 +2052,9 @@
     "slug": "twilio",
     "name": "Twilio",
     "verified": "company",
+    "sources": [
+      "https://www.twilio.org/en-us/our-approach/wepledge"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1804,6 +2072,9 @@
     "slug": "unum-group",
     "name": "Unum Group",
     "verified": "company",
+    "sources": [
+      "https://www.unum.com/about/unum-group/charitable-giving"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1820,6 +2091,9 @@
     "slug": "ups",
     "name": "UPS",
     "verified": "company",
+    "sources": [
+      "https://about.ups.com/us/en/our-impact/community/local-community-engagement/purpose-and-expertise-drive-ups-s-response-in-times-of-need.html"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$1,000",
@@ -1837,6 +2111,9 @@
     "slug": "usaa",
     "name": "USAA",
     "verified": "company",
+    "sources": [
+      "https://www.usaa.com/about/responsibility/"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1856,6 +2133,9 @@
     "slug": "visa",
     "name": "Visa",
     "verified": "company",
+    "sources": [
+      "https://corporate.visa.com/en/sites/visa-foundation/employee-matching.html"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1888,6 +2168,10 @@
     "slug": "walmart",
     "name": "Walmart",
     "verified": "company",
+    "sources": [
+      "https://www.walmart.org/content/dam/walmart-org/documents/what-we-do/strengthening-community/spark-good/spark-good-getting-started/Spark-Good-Associate-Volunteerism.pdf",
+      "https://www.walmart.org/content/walmart-org/en_us/sparkgood/associate.html"
+    ],
     "donationMatch": {
       "status": "unknown"
     },
@@ -1906,6 +2190,9 @@
     "slug": "waymo",
     "name": "Waymo",
     "verified": "company",
+    "sources": [
+      "https://careers.withwaymo.com/benefits"
+    ],
     "donationMatch": {
       "status": "program",
       "notes": "Benefits list includes \"Donation matching programs\". Ratio and cap not stated."
@@ -1922,6 +2209,9 @@
     "slug": "wells-fargo",
     "name": "Wells Fargo",
     "verified": "company",
+    "sources": [
+      "https://www.wellsfargojobs.com/media/ijwfjwuj/2026-employee-benefits-summary-final-tagged.pdf"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$2,000",
@@ -1944,6 +2234,9 @@
     "slug": "workday",
     "name": "Workday",
     "verified": "company",
+    "sources": [
+      "https://benefits.workday.com/api/1.0/download/262"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -1963,6 +2256,10 @@
     "slug": "wynn-resorts",
     "name": "Wynn Resorts",
     "verified": "company",
+    "sources": [
+      "https://wrf.wynnresorts.com/employee-programs",
+      "https://wrf.wynnresorts.com/dollars-for-doers-policy"
+    ],
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
@@ -2001,6 +2298,9 @@
     "slug": "zillow",
     "name": "Zillow",
     "verified": "company",
+    "sources": [
+      "https://www.zillow.com/careers/engagement-and-belonging/"
+    ],
     "donationMatch": {
       "status": "program",
       "annualMax": "$500",

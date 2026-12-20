@@ -30,6 +30,7 @@ const COLUMNS = {
   vtoNotes: "VTO: Notes",
   officialVerified: "Verified: Company",
   employeeVerified: "Verified: Employee",
+  sources: "Verified: Company Source",
 } as const;
 
 type Column = keyof typeof COLUMNS;
@@ -62,6 +63,15 @@ function toVerification(official: string, employee: string): Verification | unde
   if (yes(official)) return "company";
   if (yes(employee)) return "employee";
   return undefined;
+}
+
+/**
+ * The web links in a cell, one or more separated by whitespace. Anything else,
+ * such as linked text whose link the CSV export drops ("Source"), is skipped.
+ */
+function toUrls(value: string): string[] | undefined {
+  const urls = value.split(/\s+/).filter((word) => /^https?:\/\/\S+$/i.test(word));
+  return urls.length > 0 ? urls : undefined;
 }
 
 /** S, M or L (any case), or undefined when the cell is empty. */
@@ -118,11 +128,13 @@ export function companiesFromSheet(rows: string[][]): Company[] {
         cell("officialVerified"),
         cell("employeeVerified"),
       );
+      const sources = toUrls(cell("sources"));
 
       return {
         slug: slugify(name),
         name,
         ...(verified && { verified }),
+        ...(sources && { sources }),
         donationMatch: {
           status: donation,
           ...detailsIf(donation, {
