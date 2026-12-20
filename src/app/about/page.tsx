@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const STATS = [
-  { value: "$43.7B", label: "given to charity by U.S. companies in 2025" },
+  { value: "$2.86B", label: "given to charity by U.S. company match in 2026" },
   { value: "94%", label: "of large companies match employee donations" },
   { value: "21%", label: "of employees, on average, use their match" },
 ];
