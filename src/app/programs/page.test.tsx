@@ -12,6 +12,8 @@ describe("ProgramsPage", () => {
         "href",
         `/programs/${program.slug}`,
       );
+      expect(screen.getByRole("img", { name: program.photos[0].alt })).toBeInTheDocument();
+      expect(screen.getByText(program.category)).toBeInTheDocument();
     }
   });
 });

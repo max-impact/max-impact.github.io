@@ -62,6 +62,8 @@ const programs: Program[] = [
         alt: "Advisors applauding a Tech2Empower participant",
       },
     ],
+    category: "Global travel",
+    featured: true,
     summary: "One week, international",
     website: "https://www.wakeinternational.org/volunteers-international-programs",
     applyUrl: "https://survey.alchemer.com/s3/8751558/2027tarin",
@@ -77,6 +79,10 @@ const programs: Program[] = [
 
 export function getPrograms(): Program[] {
   return programs;
+}
+
+export function getFeaturedPrograms(): Program[] {
+  return programs.filter((program) => program.featured);
 }
 
 export function getProgram(slug: string): Program | undefined {

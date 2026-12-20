@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { getCompanies } from "@/lib/companies";
 import CompanyPage, { generateStaticParams } from "./page";
 
@@ -64,5 +64,21 @@ describe("CompanyPage", () => {
 
   it("is a 404 for an unknown slug", async () => {
     await expect(CompanyPage(params("not-a-company"))).rejects.toThrow("NEXT_NOT_FOUND");
+  });
+
+  it("features a program below the company card, opened for this company", async () => {
+    const [company] = getCompanies();
+    render(await CompanyPage(params(company.slug)));
+    const heading = screen.getByRole("heading", { level: 1, name: company.name });
+    const featured = screen.getByRole("region", { name: "Featured program" });
+    expect(heading.closest("section")?.contains(featured)).toBe(false);
+    expect(featured).toHaveTextContent("How to make the most of your company benefits");
+    expect(
+      heading.compareDocumentPosition(featured) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(within(featured).getByRole("link")).toHaveAttribute(
+      "href",
+      `/programs/wake?company=${company.slug}`,
+    );
   });
 });
