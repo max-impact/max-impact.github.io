@@ -8,23 +8,28 @@ import {
 } from "./schema";
 import { slugify } from "./slug";
 
-/** Sheet columns the app reads, by header text. Every other column is ignored. */
+/**
+ * Sheet columns the app reads, by exact header text. Every other column,
+ * including the "[DEPRECATED] ..." ones, is ignored.
+ */
 const COLUMNS = {
   name: "Company",
-  donationStatus: "Offers Donation Matching?",
-  donationRatio: "Match",
-  donationMax: "Maximum Donation Match",
-  donationTier: "Relative Rank: Donation Match",
-  volunteerStatus: "Offers Volunteer Match?",
-  volunteerRate: "Hourly Grant",
-  volunteerMax: "Maximum Volunteer Match",
-  volunteerTier: "Relative Rank: Volunteer Match",
-  vtoStatus: "Offers VTO?",
-  vtoMax: "Maximum VTO Days",
-  vtoTier: "Relative Rank: VTO",
-  officialVerified: "Official Verified",
-  employeeVerified: "Employee Verified",
-  rank: "Rank",
+  donationStatus: "Donation Match",
+  donationRatio: "Donation Match: Ratio",
+  donationMax: "Donation Match: Max",
+  donationTier: "Donation Match: Rank",
+  donationNotes: "Donation Match: Notes",
+  volunteerStatus: "Volunteer Match",
+  volunteerRate: "Volunteer Match: Hourly Grant",
+  volunteerMax: "Volunteer Match: Max",
+  volunteerTier: "Volunteer Match: Rank",
+  volunteerNotes: "Volunteer Match: Notes",
+  vtoStatus: "VTO",
+  vtoMax: "VTO: Paid Days",
+  vtoTier: "VTO: Rank",
+  vtoNotes: "VTO: Notes",
+  officialVerified: "Verified: Company",
+  employeeVerified: "Verified: Employee",
 } as const;
 
 type Column = keyof typeof COLUMNS;
@@ -57,16 +62,6 @@ function toVerification(official: string, employee: string): Verification | unde
   if (yes(official)) return "company";
   if (yes(employee)) return "employee";
   return undefined;
-}
-
-/** A number (halves come from half days of VTO), or undefined when the cell is empty. Higher ranks first. */
-function toRank(value: string, company: string): number | undefined {
-  const text = value.trim().replace(/,/g, "");
-  if (!text) return undefined;
-  if (!/^\d+(\.\d+)?$/.test(text)) {
-    throw new Error(`${company}: "${COLUMNS.rank}" has unexpected value "${value}"`);
-  }
-  return Number(text);
 }
 
 /** S, M or L (any case), or undefined when the cell is empty. */
@@ -123,19 +118,18 @@ export function companiesFromSheet(rows: string[][]): Company[] {
         cell("officialVerified"),
         cell("employeeVerified"),
       );
-      const rank = toRank(cell("rank"), name);
 
       return {
         slug: slugify(name),
         name,
         ...(verified && { verified }),
-        ...(rank !== undefined && { rank }),
         donationMatch: {
           status: donation,
           ...detailsIf(donation, {
             ratio: toDetail(cell("donationRatio")),
             annualMax: toDetail(cell("donationMax")),
             tier: tier("donationTier"),
+            notes: toDetail(cell("donationNotes")),
           }),
         },
         volunteerMatch: {
@@ -144,6 +138,7 @@ export function companiesFromSheet(rows: string[][]): Company[] {
             grantPerHour: toDetail(cell("volunteerRate")),
             annualMax: toDetail(cell("volunteerMax")),
             tier: tier("volunteerTier"),
+            notes: toDetail(cell("volunteerNotes")),
           }),
         },
         volunteerTimeOff: {
@@ -151,6 +146,7 @@ export function companiesFromSheet(rows: string[][]): Company[] {
           ...detailsIf(vto, {
             paidTime: toDetail(cell("vtoMax")),
             tier: tier("vtoTier"),
+            notes: toDetail(cell("vtoNotes")),
           }),
         },
       } satisfies Company;
