@@ -18,8 +18,18 @@ export type Program = {
   /** A sentence or two under the title, and on the programs list. */
   intro: string;
   promo: ProgramPromo;
-  /** Photos for the slideshow: paths under public/, at a 3:2 ratio. */
+  /**
+   * Photos for the slideshow: paths under public/, at a 3:2 ratio. The first
+   * is the program's promo image.
+   */
   photos: { src: string; alt: string }[];
+  /**
+   * The kind of match idea, e.g. "Global travel", "Membership" or
+   * "Certification". Labels the program's promo card.
+   */
+  category: string;
+  /** Promoted below the top companies and on every company page. */
+  featured?: boolean;
   /** Where the program is, or how long it runs, for the programs list. */
   summary: string;
   /** The organizer's page about the program, for details. */

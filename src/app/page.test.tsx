@@ -57,4 +57,14 @@ describe("Home", () => {
       "/rankings",
     );
   });
+
+  it("features a program below the top companies", () => {
+    render(<Home />);
+    const table = screen.getByRole("table", { name: "Top companies" });
+    const featured = screen.getByRole("region", { name: "Featured program" });
+    expect(
+      table.compareDocumentPosition(featured) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(within(featured).getByRole("link")).toHaveAttribute("href", "/programs/wake");
+  });
 });

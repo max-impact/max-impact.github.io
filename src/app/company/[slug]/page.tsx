@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { CompanyBenefits } from "@/components/CompanyBenefits";
 import { CompanyNotes } from "@/components/CompanyNotes";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
+import { FeaturedPrograms } from "@/components/FeaturedPrograms";
 import { PageCard } from "@/components/PageCard";
 import { VerifiedBadge } from "@/components/VerifiedBadge";
 import { getCompany, getCompanyOptions, getCompanySlugs } from "@/lib/companies";
@@ -41,6 +42,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
           compact
         />
       }
+      after={<FeaturedPrograms company={company} />}
     >
       <div className="flex items-center gap-2">
         <h1 className="text-3xl font-bold italic tracking-tight">
