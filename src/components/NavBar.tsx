@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { AccentHearts } from "./AccentHearts";
+import { NavLogo } from "./NavLogo";
 
 const LINKS = [
   { href: "/about", label: "about" },
   { href: "/rankings", label: "rankings" },
+  { href: "/programs", label: "programs" },
 ];
 
 function NavRule({ className = "" }: { className?: string }) {
@@ -15,6 +17,7 @@ function NavRule({ className = "" }: { className?: string }) {
 export function NavBar() {
   return (
     <header className="flex items-center gap-4 px-6 pt-5 sm:px-10">
+      <NavLogo />
       <NavRule className="flex-1" />
       {/* Desktop only for now; the phone nav will need its own design. */}
       <nav aria-label="Main" className="hidden gap-6 sm:flex">

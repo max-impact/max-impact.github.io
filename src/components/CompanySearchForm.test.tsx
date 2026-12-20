@@ -93,6 +93,27 @@ describe("CompanySearchForm", () => {
     expect(input()).toHaveAttribute("aria-expanded", "false");
   });
 
+  it("hands the company to onSelect instead of going to its page", () => {
+    const onSelect = vi.fn();
+    render(<CompanySearchForm companies={companies} onSelect={onSelect} />);
+    search("adobe");
+    expect(onSelect).toHaveBeenCalledWith({ slug: "adobe", name: "Adobe" });
+    expect(push).not.toHaveBeenCalled();
+    expect(input()).toHaveValue("Adobe");
+  });
+
+  it("calls onClear when the input is emptied, by the clear button or by deleting", () => {
+    const onClear = vi.fn();
+    render(<CompanySearchForm companies={companies} onClear={onClear} />);
+    type("ad");
+    expect(onClear).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole("button", { name: "Clear" }));
+    expect(onClear).toHaveBeenCalledTimes(1);
+    type("ad");
+    type("");
+    expect(onClear).toHaveBeenCalledTimes(2);
+  });
+
   it("compact mode hides the button but keeps an accessible label", () => {
     render(<CompanySearchForm companies={[]} compact />);
     expect(input()).toBeInTheDocument();
