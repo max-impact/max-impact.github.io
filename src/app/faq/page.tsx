@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { BrandTitle } from "@/components/BrandTitle";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ButtonLink } from "@/components/Button";
+import { JsonLd } from "@/components/JsonLd";
 import { PageColumn } from "@/components/PageColumn";
 import { FAQS, faqJsonLd } from "@/lib/faq";
 
@@ -13,15 +14,14 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   return (
     <PageColumn>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          // Escapes "<" so no answer can close the script tag.
-          __html: JSON.stringify(faqJsonLd(FAQS)).replace(/</g, "\\u003c"),
-        }}
+      <JsonLd data={faqJsonLd(FAQS)} />
+      <Breadcrumbs
+        crumbs={[
+          { name: "Home", href: "/" },
+          { name: "FAQ", href: "/faq/" },
+        ]}
       />
-      <BrandTitle as="p" />
-      <h1 className="mt-10 text-3xl font-bold italic tracking-tight">
+      <h1 className="mt-3 text-3xl font-bold italic tracking-tight">
         Questions and answers
       </h1>
 
