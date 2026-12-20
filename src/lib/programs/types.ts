@@ -7,10 +7,6 @@ export type ProgramPromo = {
   highlights: { title: string; text: string }[];
   /** The organizer's own figures. */
   stats: { value: string; label: string }[];
-  /** Who can join. */
-  audience: string;
-  /** Upcoming dates and places, one line each. */
-  upcoming: string[];
 };
 
 /** A skilled volunteering program employees can join. */

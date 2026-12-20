@@ -110,7 +110,7 @@ describe("ProgramPage", () => {
       screen.getByRole("heading", { level: 2, name: "Give a week. Leave a lasting mark." }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("link", { name: "See the schedule and details on WAKE’s site" }),
+      screen.getByRole("link", { name: "Learn more on WAKE’s site →" }),
     ).toHaveAttribute("href", "https://www.wakeinternational.org/volunteers-international-programs");
   });
 

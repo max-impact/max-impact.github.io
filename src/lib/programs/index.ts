@@ -14,7 +14,7 @@ const programs: Program[] = [
     name: "WAKE Tech2Empower",
     organizer: "WAKE",
     intro:
-      "Tech2Empower International matches Volunteer Advisors with local women-led nonprofits and social enterprises to partner on skilled volunteer projects on week-long travel to destinations like Colombia, Nepal, and Rwanda.",
+      "Use your match to travel to global destinations like Colombia, Nepal, and Rwanda, partnering with local non-profits on week-long skilled volunteering projects.",
     // Drawn from wakeinternational.org (December 2026).
     promo: {
       headline: "Give a week. Leave a lasting mark.",
@@ -35,19 +35,13 @@ const programs: Program[] = [
         },
         {
           title: "Come home with a community",
-          text: "Advisors stay connected long after the trip, and more than a quarter come back for another program.",
+          text: "Advisors stay connected long after the trip, and a quarter come back for another program.",
         },
       ],
       stats: [
-        { value: "340+", label: "social impact organizations supported" },
-        { value: "1,600+", label: "women and girls trained" },
-      ],
-      audience:
-        "No nonprofit experience needed. If you work in tech, communications, finance, entrepreneurship or leadership, you have something to give.",
-      upcoming: [
-        "Medellín, Colombia · March 6–13, 2027",
-        "Kathmandu, Nepal · May 15–22, 2027",
-        "Fall 2027 · destination coming soon",
+        { value: "~$5M", label: "given in pro-bono support"},
+        { value: "940+", label: "social impact organizations supported" },
+        { value: "1 in 4", label: "advisors return to volunteer again" },
       ],
     },
     photos: [

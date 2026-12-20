@@ -1,7 +1,7 @@
 import type { Program } from "@/lib/programs";
 import { HeartIcon } from "./HeartIcon";
 import { Stat } from "./Stat";
-import { TextLink } from "./TextLink";
+import { ButtonLink } from "./Button";
 
 const sectionTitle = "text-xl font-bold italic tracking-tight";
 
@@ -26,7 +26,7 @@ export function ProgramPromo({ program }: { program: Program }) {
         </ul>
       </section>
 
-      <ul className="grid gap-3 sm:grid-cols-2">
+      <ul className="grid gap-3 sm:grid-cols-3">
         {promo.stats.map((stat) => (
           <li key={stat.label} className="grid">
             <Stat {...stat} />
@@ -35,17 +35,10 @@ export function ProgramPromo({ program }: { program: Program }) {
       </ul>
 
       <section>
-        <h2 className={sectionTitle}>Upcoming programs</h2>
-        <ul className="mt-2 flex flex-col gap-1">
-          {promo.upcoming.map((line) => (
-            <li key={line}>{line}</li>
-          ))}
-        </ul>
-        <p className="mt-4 text-sm leading-relaxed text-ink-secondary">{promo.audience}</p>
         <p className="mt-4">
-          <TextLink href={program.website}>
-            See the schedule and details on {program.organizer}’s site
-          </TextLink>
+          <ButtonLink href={program.website} variant="tertiary">
+            Learn more on {program.organizer}’s site →
+          </ButtonLink>
         </p>
       </section>
     </div>
