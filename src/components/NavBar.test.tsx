@@ -1,15 +1,19 @@
 import { render, screen } from "@testing-library/react";
 import { NavBar } from "./NavBar";
 
+vi.mock("next/navigation", () => ({ usePathname: () => "/about/" }));
+
 describe("NavBar", () => {
-  it("links to about, rankings then programs, and leaves the logo to the page title", () => {
+  it("starts with the logo linking home, then about, rankings and programs", () => {
     render(<NavBar />);
     const links = screen.getAllByRole("link");
     expect(links.map((link) => link.textContent)).toEqual([
+      "Max",
       "about",
       "rankings",
       "programs",
     ]);
+    expect(screen.getByRole("link", { name: "max, home" })).toHaveAttribute("href", "/");
     expect(screen.getByRole("link", { name: "programs" })).toHaveAttribute(
       "href",
       "/programs",

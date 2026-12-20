@@ -1,12 +1,7 @@
-import Link from "next/link";
 import { AccentHearts } from "./AccentHearts";
+import { MobileMenu } from "./MobileMenu";
+import { NAV_LINKS, NavLink } from "./NavLink";
 import { NavLogo } from "./NavLogo";
-
-const LINKS = [
-  { href: "/about", label: "about" },
-  { href: "/rankings", label: "rankings" },
-  { href: "/programs", label: "programs" },
-];
 
 function NavRule({ className = "" }: { className?: string }) {
   return (
@@ -14,25 +9,32 @@ function NavRule({ className = "" }: { className?: string }) {
   );
 }
 
+/**
+ * Phone: logo (not on home), the hearts dead center (a 1fr/auto/1fr grid), and a menu
+ * button on the right. From `sm` up: logo (not on home), the links, then the hearts.
+ */
 export function NavBar() {
   return (
-    <header className="flex items-center gap-4 px-6 pt-5 sm:px-10">
-      <NavLogo />
-      <NavRule className="flex-1" />
-      {/* Desktop only for now; the phone nav will need its own design. */}
-      <nav aria-label="Main" className="hidden gap-6 sm:flex">
-        {LINKS.map(({ href, label }) => (
-          <Link
-            key={href}
-            href={href}
-            className="rounded font-bold text-ink no-underline transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-          >
-            {label}
-          </Link>
-        ))}
-      </nav>
-      <NavRule className="hidden w-8 sm:block" />
-      <AccentHearts />
+    <header className="relative grid grid-cols-[1fr_auto_1fr] items-center gap-4 px-6 pt-5 sm:flex sm:px-10">
+      <div className="flex items-center gap-4 sm:flex-1">
+        <NavLogo />
+        <NavRule className="flex-1" />
+      </div>
+      <div className="sm:order-last">
+        <AccentHearts />
+      </div>
+      <div className="flex items-center gap-4">
+        <NavRule className="flex-1 sm:hidden" />
+        <nav aria-label="Main" className="hidden gap-6 sm:flex">
+          {NAV_LINKS.map(({ href, label }) => (
+            <NavLink key={href} href={href}>
+              {label}
+            </NavLink>
+          ))}
+        </nav>
+        <NavRule className="hidden w-8 sm:block" />
+        <MobileMenu />
+      </div>
     </header>
   );
 }

@@ -16,12 +16,13 @@ describe("CompanyPage", () => {
     expect(generateStaticParams()).toHaveLength(getCompanies().length);
   });
 
-  it("shows the company name and its three benefits", async () => {
+  it("shows the company name and its three benefits, with no site title", async () => {
     const [company] = getCompanies();
     render(await CompanyPage(params(company.slug)));
     expect(
       screen.getByRole("heading", { level: 1, name: company.name }),
     ).toBeInTheDocument();
+    expect(screen.queryByText("your impact")).toBeNull();
     for (const name of ["Donation matching", "Volunteer matching", "Volunteer time off"]) {
       expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
     }

@@ -11,10 +11,4 @@ describe("BrandTitle", () => {
     expect(logo).toHaveTextContent(/^max$/i);
     expect(logo).toHaveAttribute("href", "/");
   });
-
-  it("is not a heading when rendered as a paragraph", () => {
-    render(<BrandTitle as="p" />);
-    expect(screen.queryByRole("heading")).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /max, home/i })).toBeInTheDocument();
-  });
 });

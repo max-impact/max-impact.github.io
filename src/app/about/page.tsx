@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { BrandTitle } from "@/components/BrandTitle";
 import { PageColumn } from "@/components/PageColumn";
 import { Stat } from "@/components/Stat";
 import { TextLink } from "@/components/TextLink";
@@ -34,8 +33,7 @@ const SOURCES = [
 export default function AboutPage() {
   return (
     <PageColumn>
-      <BrandTitle as="p" />
-      <h1 className="mt-10 text-3xl font-bold italic tracking-tight">About</h1>
+      <h1 className="text-3xl font-bold italic tracking-tight">About</h1>
 
       <ul className="mt-6 grid gap-3 sm:grid-cols-3">
         {STATS.map((stat) => (
