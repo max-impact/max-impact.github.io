@@ -25,7 +25,7 @@ describe("CompanyNotes", () => {
     const disclosure = container.querySelector("details");
     expect(container.querySelectorAll("details")).toHaveLength(1);
     expect(disclosure).not.toHaveAttribute("open");
-    fireEvent.click(screen.getByText("Notes"));
+    fireEvent.click(screen.getByText("Full details"));
     expect(disclosure).toHaveAttribute("open");
     const paragraphs = [...container.querySelectorAll("p.whitespace-pre-line")];
     expect(paragraphs.map((p) => p.textContent)).toEqual([

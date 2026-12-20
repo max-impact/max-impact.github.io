@@ -39,7 +39,7 @@ describe("Home", () => {
         `/company/${company.slug}`,
       );
       // A verified badge for verified companies only, then a heart per benefit.
-      const badge = within(rows[i]).queryByRole("img", { name: /verified$/ });
+      const badge = within(rows[i]).queryByRole("img", { name: /^Verified by/ });
       if (company.verified) {
         expect(badge).toBeInTheDocument();
         expect(within(rows[i]).getAllByRole("img")).toHaveLength(4);
@@ -61,7 +61,7 @@ describe("Home", () => {
   it("features a program below the top companies", () => {
     render(<Home />);
     const table = screen.getByRole("table", { name: "Top companies" });
-    const featured = screen.getByRole("region", { name: "Featured program" });
+    const featured = screen.getByRole("region", { name: "Featured programs" });
     expect(
       table.compareDocumentPosition(featured) & Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();

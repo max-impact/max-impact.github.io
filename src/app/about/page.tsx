@@ -10,9 +10,9 @@ export const metadata: Metadata = {
 };
 
 const STATS = [
-  { value: "$2.86B", label: "given to charity by U.S. company match in 2026" },
-  { value: "94%", label: "of large companies match employee donations" },
-  { value: "21%", label: "of employees, on average, use their match" },
+  { value: "3 in 4", label: "Americans support charitable causes" },
+  { value: "1 in 5", label: "employees, on average, use their match" },
+  { value: "$4-7B", label: "matching funds are estimated to go unclaimed each year" },
 ];
 
 const SOURCES = [
@@ -25,15 +25,20 @@ const SOURCES = [
     href: "https://www.3blmedia.com/news/new-cecp-research-corporate-employee-engagement-programs-hit-participation-ceiling-return",
   },
   {
-    label: "Double the Donation",
+    label: "Double the Donation 2026",
     href: "https://doublethedonation.com/tips/matching-grant-resources/matching-gift-statistics/",
   },
+  {
+    label: "Gallup 2026",
+    href: "https://news.gallup.com/poll/701204/volunteerism-recovered-pandemic-low"
+  }
 ];
 
 export default function AboutPage() {
   return (
     <PageColumn>
-      <h1 className="text-3xl font-bold italic tracking-tight">About</h1>
+
+      <h1 className="text-3xl font-bold italic tracking-tight">The majority of Americans give each year. So why do so few use company matching?</h1>
 
       <ul className="mt-6 grid gap-3 sm:grid-cols-3">
         {STATS.map((stat) => (
@@ -46,23 +51,24 @@ export default function AboutPage() {
       <div className="mt-6 flex flex-col gap-4 leading-relaxed">
         <p>
           Companies give tens of billions of dollars to charity every year, and
-          nearly 10% of their cash giving goes to matching what their employees
-          donate. Almost every large company offers a match, yet on average
-          only about 1 in 5 employees use it, and billions of dollars in
-          matching funds are estimated to go unclaimed each year.
+          close to 10% of their cash giving goes to matching what their employees
+          donate. The majority of Americans will donate and/or volunteer this year, 
+          and almost every large company offers a match, yet on average
+          only about 1 in 5 employees use their match. This leaves billions of dollars in
+          matching funds estimated to go unclaimed each year.
         </p>
         <p>
           As a board member of{" "}
-          <TextLink href="https://www.wakeinternational.org/">WAKE</TextLink>, I
-          saw us constantly educating people about their own company&rsquo;s
-          donation and volunteer matching programs. It shouldn&rsquo;t be hard
-          to find out what your company offers, or how to use it.
+          <TextLink href="/programs/wake/">WAKE</TextLink>, I
+          saw far too many volunteers and donors unfamiliar about their company&rsquo;s own
+          donation and volunteer match benefits. It shouldn&rsquo;t be hard
+          to find out what impact programs your company offers, or how to use it.
         </p>
         <p>
-          That&rsquo;s why I built Max: to bring transparency to these programs
-          and help more employees take advantage of their benefits.
+          That&rsquo;s why I built Max: to make these programs more transparent and discoverable,
+          and help more employees support the causes they care about.
         </p>
-        <p>How have you used your company&rsquo;s benefits?</p>
+        <p><strong>How have you used your impact benefits this year?</strong></p>
         <p className="font-bold">
           &mdash;{" "}
           <TextLink href="https://www.linkedin.com/in/tarinrickett/">Tarin</TextLink>

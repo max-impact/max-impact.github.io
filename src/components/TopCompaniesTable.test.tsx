@@ -30,7 +30,7 @@ describe("TopCompaniesTable", () => {
 
   it("shows the verified badge by a verified company's name, without a tooltip", () => {
     render(<TopCompaniesTable companies={[acme]} />);
-    const badge = screen.getByRole("img", { name: "Company verified" });
+    const badge = screen.getByRole("img", { name: "Verified by company sources" });
     expect(badge.closest("[tabindex]")).toBeNull();
     expect(screen.queryByRole("tooltip", { hidden: true })).not.toBeInTheDocument();
   });

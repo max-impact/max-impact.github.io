@@ -34,7 +34,7 @@ describe("CompanyPage", () => {
     const unverified = companies.find((c) => !c.verified)!;
 
     const { unmount } = render(await CompanyPage(params(verified.slug)));
-    expect(screen.getByRole("img", { name: "Company verified" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Verified by company sources" })).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { level: 1, name: verified.name }),
     ).toBeInTheDocument();
@@ -70,9 +70,9 @@ describe("CompanyPage", () => {
     const [company] = getCompanies();
     render(await CompanyPage(params(company.slug)));
     const heading = screen.getByRole("heading", { level: 1, name: company.name });
-    const featured = screen.getByRole("region", { name: "Featured program" });
+    const featured = screen.getByRole("region", { name: "Featured programs" });
     expect(heading.closest("section")?.contains(featured)).toBe(false);
-    expect(featured).toHaveTextContent("How to make the most of your company benefits");
+    expect(featured).toHaveTextContent("Make the most of your company benefits");
     expect(
       heading.compareDocumentPosition(featured) & Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
