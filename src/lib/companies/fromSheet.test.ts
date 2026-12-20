@@ -20,6 +20,7 @@ const HEADER = [
   "Volunteer Match: Notes",
   "VTO: Notes",
   "[DEPRECATED] Official Verified",
+  "Verified: Company Source",
 ];
 
 const row = (...cells: string[]) => cells;
@@ -77,6 +78,20 @@ describe("companiesFromSheet", () => {
     expect(company.donationMatch.notes).toBe("\"Quote one.\"\nhttps://example.com");
     expect(company.volunteerMatch).toEqual({ status: "none" });
     expect(company.volunteerTimeOff.notes).toBe("VTO note");
+  });
+
+  it.each([
+    ["https://example.com/giving", ["https://example.com/giving"]],
+    [" https://a.example.com\nhttp://b.example.com ", ["https://a.example.com", "http://b.example.com"]],
+    ["Source", undefined],
+    ["", undefined],
+  ])("source cell %j: sources are %j", (cell, sources) => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "", "", "", "", "", "", "", cell),
+    ]);
+    expect(company.sources).toEqual(sources);
+    if (!sources) expect(company).not.toHaveProperty("sources");
   });
 
   it("ignores [DEPRECATED] columns and no longer reads a Rank", () => {

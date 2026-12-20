@@ -16,7 +16,6 @@ export function CompanyBenefits({ company, className = "" }: CompanyBenefitsProp
           { label: "Match ratio", value: donationMatch.ratio },
           { label: "Annual max", value: donationMatch.annualMax },
         ]}
-        notes={donationMatch.notes}
       />
       <BenefitCard
         title="Volunteer matching"
@@ -26,7 +25,6 @@ export function CompanyBenefits({ company, className = "" }: CompanyBenefitsProp
           { label: "Grant per hour", value: volunteerMatch.grantPerHour },
           { label: "Annual max", value: volunteerMatch.annualMax },
         ]}
-        notes={volunteerMatch.notes}
       />
       <BenefitCard
         title="Volunteer time off"
@@ -38,7 +36,6 @@ export function CompanyBenefits({ company, className = "" }: CompanyBenefitsProp
             value: volunteerTimeOff.paidTime && daysText(volunteerTimeOff.paidTime),
           },
         ]}
-        notes={volunteerTimeOff.notes}
       />
     </div>
   );

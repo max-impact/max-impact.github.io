@@ -29,6 +29,8 @@ export const CompanySchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: z.string().min(1),
   verified: VerificationSchema.optional(),
+  /** Links to where the company publishes its benefits (Sheet column "Verified: Company Source"). */
+  sources: z.array(z.url()).min(1).optional(),
   donationMatch: z.object({
     status: BenefitStatusSchema,
     ratio: DetailText,

@@ -45,22 +45,4 @@ describe("BenefitCard", () => {
     expect(screen.getByText(note)).toBeInTheDocument();
     expect(screen.queryByText("1:1")).toBeNull();
   });
-
-  it("shows notes under the details, keeping line breaks, when the benefit is offered", () => {
-    const notes = "\"Matched dollar for dollar.\"\nhttps://example.com/giving";
-    render(<BenefitCard title="Donation matching" status="program" details={details} notes={notes} />);
-    const paragraph = screen.getByText(/Matched dollar for dollar/);
-    expect(paragraph.textContent).toBe(notes);
-    expect(paragraph).toHaveClass("whitespace-pre-line");
-  });
-
-  it.each(["none", "unknown"] as const)("hides notes when the benefit is %s", (status) => {
-    render(<BenefitCard title="Donation matching" status={status} notes="Some note" />);
-    expect(screen.queryByText("Some note")).toBeNull();
-  });
-
-  it("shows no notes paragraph when there are none", () => {
-    const { container } = render(<BenefitCard title="Donation matching" status="program" />);
-    expect(container.querySelector(".whitespace-pre-line")).toBeNull();
-  });
 });
