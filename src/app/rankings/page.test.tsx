@@ -3,8 +3,9 @@ import { getTopCompanies } from "@/lib/companies";
 import RankingsPage from "./page";
 
 describe("RankingsPage", () => {
-  it("lists every company by rank, each linking to its page", () => {
+  it("has no site title and lists every company by rank, each linking to its page", () => {
     render(<RankingsPage />);
+    expect(screen.queryByText("your impact")).toBeNull();
     const table = screen.getByRole("table", { name: "Company rankings" });
     const rows = within(table).getAllByRole("row").slice(1);
     const all = getTopCompanies();

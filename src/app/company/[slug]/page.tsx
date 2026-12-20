@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { BrandTitle } from "@/components/BrandTitle";
 import { CompanyBenefits } from "@/components/CompanyBenefits";
 import { CompanyNotes } from "@/components/CompanyNotes";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
@@ -34,12 +33,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
 
   return (
     <PageCard>
-      <BrandTitle as="p" />
-      <CompanySearchForm
-        companies={getCompanyOptions()}
-        compact
-        className="mt-6"
-      />
+      <CompanySearchForm companies={getCompanyOptions()} compact />
       <div className="mt-10 flex items-center gap-2">
         <h1 className="text-3xl font-bold italic tracking-tight">
           {company.name}

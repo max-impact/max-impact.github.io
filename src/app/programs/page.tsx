@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BrandTitle } from "@/components/BrandTitle";
 import { Card } from "@/components/Card";
 import { PageColumn } from "@/components/PageColumn";
 import { formatDollars } from "@/lib/dollars";
@@ -15,8 +14,7 @@ export const metadata: Metadata = {
 export default function ProgramsPage() {
   return (
     <PageColumn>
-      <BrandTitle as="p" />
-      <h1 className="mt-10 text-3xl font-bold italic tracking-tight">Programs</h1>
+      <h1 className="text-3xl font-bold italic tracking-tight">Programs</h1>
       <p className="mt-2 leading-relaxed text-ink-secondary">
         Volunteering programs your employer could help pay for. Pick one to see
         how much your company’s benefits would cover.

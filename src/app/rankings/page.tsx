@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { BrandTitle } from "@/components/BrandTitle";
 import { PageColumn } from "@/components/PageColumn";
 import { SortableCompaniesTable } from "@/components/SortableCompaniesTable";
 import { getTopCompanies } from "@/lib/companies";
@@ -13,8 +12,7 @@ export const metadata: Metadata = {
 export default function RankingsPage() {
   return (
     <PageColumn>
-      <BrandTitle as="p" />
-      <h1 id="rankings-heading" className="mt-10 text-3xl font-bold italic tracking-tight">
+      <h1 id="rankings-heading" className="text-3xl font-bold italic tracking-tight">
         Company rankings
       </h1>
       <p className="mt-2 leading-relaxed text-ink-secondary">
