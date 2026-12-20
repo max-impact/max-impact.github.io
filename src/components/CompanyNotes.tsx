@@ -1,5 +1,6 @@
 import type { Company } from "@/lib/companies";
 import { Disclosure } from "./Disclosure";
+import { TextLink } from "./TextLink";
 
 type CompanyNotesProps = { company: Company; className?: string };
 
@@ -26,15 +27,9 @@ export function CompanyNotes({ company, className = "" }: CompanyNotesProps) {
         {sources.length > 0 && (
           <p className="flex flex-wrap gap-x-4 gap-y-1">
             {sources.map((url, i) => (
-              <a
-                key={url}
-                href={url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-sm font-semibold text-ink underline underline-offset-4 transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
+              <TextLink key={url} href={url}>
                 {sources.length > 1 ? `Source ${i + 1}` : "Source"}
-              </a>
+              </TextLink>
             ))}
           </p>
         )}
