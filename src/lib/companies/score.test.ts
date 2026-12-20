@@ -36,23 +36,22 @@ describe("tierScore", () => {
 });
 
 describe("compareCompanies", () => {
-  it("puts breadth ahead of one top benefit, then breaks ties by Rank, then name", () => {
-    const narrow = company("Narrow", { rank: 20000, donationMatch: { status: "program", tier: "L" } });
+  it("puts breadth ahead of one top benefit, then breaks ties by name", () => {
+    const narrow = company("Narrow", { donationMatch: { status: "program", tier: "L" } });
     const broad = company("Broad", {
-      rank: 1000,
       donationMatch: { status: "program", tier: "S" },
       volunteerMatch: { status: "program", tier: "M" },
       volunteerTimeOff: { status: "program", tier: "S" },
     });
-    const tiedLower = company("Zed", { rank: 5000, volunteerTimeOff: { status: "program", tier: "L" } });
+    const tiedLower = company("Zed", { volunteerTimeOff: { status: "program", tier: "L" } });
     const tiedA = company("Alpha", { volunteerTimeOff: { status: "program", tier: "L" } });
     const tiedB = company("Beta", { volunteerTimeOff: { status: "program", tier: "L" } });
     expect([tiedB, narrow, tiedA, tiedLower, broad].sort(compareCompanies).map((c) => c.name)).toEqual([
       "Broad",
-      "Narrow",
-      "Zed",
       "Alpha",
       "Beta",
+      "Narrow",
+      "Zed",
     ]);
   });
 });

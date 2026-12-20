@@ -17,14 +17,7 @@ export function tierScore(company: Company): number {
     .reduce((sum, points) => sum + points, 0);
 }
 
-/**
- * Best first: higher score, then the Sheet's finer-grained "Rank" (higher
- * first, blank as 0), then name.
- */
+/** Best first: higher score, then name. */
 export function compareCompanies(a: Company, b: Company): number {
-  return (
-    tierScore(b) - tierScore(a) ||
-    (b.rank ?? 0) - (a.rank ?? 0) ||
-    a.name.localeCompare(b.name)
-  );
+  return tierScore(b) - tierScore(a) || a.name.localeCompare(b.name);
 }

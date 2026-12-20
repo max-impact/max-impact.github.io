@@ -2,21 +2,24 @@ import { companiesFromSheet } from "./fromSheet";
 
 const HEADER = [
   "Company",
-  "Notes",
-  "Offers Donation Matching?",
-  "Match",
-  "Maximum Donation Match",
-  "Offers Volunteer Match?",
-  "Hourly Grant",
-  "Maximum Volunteer Match",
-  "Offers VTO?",
-  "Maximum VTO Days",
-  "Official Verified",
-  "Employee Verified",
-  "Rank",
-  "Relative Rank: Donation Match",
-  "Relative Rank: Volunteer Match",
-  "Relative Rank: VTO",
+  "[DEPRECATED] Notes",
+  "Donation Match",
+  "Donation Match: Ratio",
+  "Donation Match: Max",
+  "Volunteer Match",
+  "Volunteer Match: Hourly Grant",
+  "Volunteer Match: Max",
+  "VTO",
+  "VTO: Paid Days",
+  "Verified: Company",
+  "Verified: Employee",
+  "Donation Match: Notes",
+  "Donation Match: Rank",
+  "Volunteer Match: Rank",
+  "VTO: Rank",
+  "Volunteer Match: Notes",
+  "VTO: Notes",
+  "[DEPRECATED] Official Verified",
 ];
 
 const row = (...cells: string[]) => cells;
@@ -63,28 +66,27 @@ describe("companiesFromSheet", () => {
     if (!verified) expect(company).not.toHaveProperty("verified");
   });
 
-  it.each([
-    ["10000", 10000],
-    ["1,500", 1500],
-    ["1,502.5", 1502.5],
-    ["0", 0],
-    ["", undefined],
-  ])("rank %j is %s", (cell, rank) => {
+  it("keeps each benefit's notes, line breaks included, only when it is offered", () => {
     const [company] = companiesFromSheet([
       HEADER,
-      row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", cell),
+      row(
+        "Acme", "", "Y", "", "", "N", "", "", "Y", "1", "", "",
+        "\"Quote one.\"\nhttps://example.com", "", "", "", "Volunteer note", "  VTO note  ",
+      ),
     ]);
-    expect(company.rank).toBe(rank);
-    if (rank === undefined) expect(company).not.toHaveProperty("rank");
+    expect(company.donationMatch.notes).toBe("\"Quote one.\"\nhttps://example.com");
+    expect(company.volunteerMatch).toEqual({ status: "none" });
+    expect(company.volunteerTimeOff.notes).toBe("VTO note");
   });
 
-  it("rejects a rank that is not a number", () => {
-    expect(() =>
-      companiesFromSheet([
-        HEADER,
-        row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "high"),
-      ]),
-    ).toThrow(/Rank" has unexpected value "high"/);
+  it("ignores [DEPRECATED] columns and no longer reads a Rank", () => {
+    const [company] = companiesFromSheet([
+      HEADER,
+      row("Acme", "old notes", "Y", "", "", "N", "", "", "N", "", "", "", "", "", "", "", "", "", "Y"),
+    ]);
+    expect(company).not.toHaveProperty("verified");
+    expect(company).not.toHaveProperty("rank");
+    expect(company.donationMatch).toEqual({ status: "program" });
   });
 
   it.each([
@@ -116,7 +118,7 @@ describe("companiesFromSheet", () => {
         HEADER,
         row("Acme", "", "Y", "", "", "N", "", "", "N", "", "", "", "", "XL"),
       ]),
-    ).toThrow(/Relative Rank: Donation Match" has unexpected value "XL"/);
+    ).toThrow(/Donation Match: Rank" has unexpected value "XL"/);
   });
 
   it("rejects unexpected status codes and duplicate slugs", () => {
