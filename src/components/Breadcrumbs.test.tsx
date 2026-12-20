@@ -3,7 +3,7 @@ import { Breadcrumbs } from "./Breadcrumbs";
 
 const CRUMBS = [
   { name: "Home", href: "/" },
-  { name: "FAQ", href: "/faq/" },
+  { name: "FAQ", href: "/faq" },
 ];
 
 describe("Breadcrumbs", () => {

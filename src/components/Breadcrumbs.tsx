@@ -5,6 +5,11 @@ import { JsonLd } from "./JsonLd";
 
 export type Crumb = { name: string; href: string };
 
+/** The page's full URL. The site is exported with trailing slashes, so its URLs end in one. */
+function canonicalUrl(href: string): string {
+  return new URL(href.endsWith("/") ? href : `${href}/`, SITE_URL).href;
+}
+
 /**
  * The trail from home to this page, last crumb being the page itself. Also
  * emits it as BreadcrumbList structured data, so search results can show it.
@@ -17,7 +22,7 @@ export function Breadcrumbs({ crumbs }: { crumbs: readonly Crumb[] }) {
       "@type": "ListItem",
       position: i + 1,
       name,
-      item: new URL(href, SITE_URL).href,
+      item: canonicalUrl(href),
     })),
   };
 
