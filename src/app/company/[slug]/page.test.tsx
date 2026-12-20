@@ -44,6 +44,24 @@ describe("CompanyPage", () => {
     expect(screen.getByRole("img", { name: "Not yet verified" })).toBeInTheDocument();
   });
 
+  it("puts the company search above the company card, not inside it", async () => {
+    const [company] = getCompanies();
+    render(await CompanyPage(params(company.slug)));
+    const search = screen.getByRole("search");
+    const heading = screen.getByRole("heading", { level: 1, name: company.name });
+    expect(search.contains(heading)).toBe(false);
+    expect(heading.closest("main")?.firstElementChild?.contains(search)).toBe(true);
+    expect(
+      search.compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+  });
+
+  it("prefills the search with the company name", async () => {
+    const [company] = getCompanies();
+    render(await CompanyPage(params(company.slug)));
+    expect(screen.getByRole("combobox", { name: "Company name" })).toHaveValue(company.name);
+  });
+
   it("is a 404 for an unknown slug", async () => {
     await expect(CompanyPage(params("not-a-company"))).rejects.toThrow("NEXT_NOT_FOUND");
   });
