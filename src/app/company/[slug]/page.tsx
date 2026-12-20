@@ -32,9 +32,17 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
   if (!company) notFound();
 
   return (
-    <PageCard>
-      <CompanySearchForm companies={getCompanyOptions()} compact />
-      <div className="mt-10 flex items-center gap-2">
+    <PageCard
+      before={
+        <CompanySearchForm
+          key={company.slug}
+          companies={getCompanyOptions()}
+          defaultQuery={company.name}
+          compact
+        />
+      }
+    >
+      <div className="flex items-center gap-2">
         <h1 className="text-3xl font-bold italic tracking-tight">
           {company.name}
         </h1>

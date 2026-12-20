@@ -8,6 +8,7 @@ import { getCompanyOptions, getTopCompanies } from "@/lib/companies";
 export default function Home() {
   return (
     <PageCard
+      centered
       after={
         <section aria-label="Top companies">
           <TopCompaniesTable
