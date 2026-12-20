@@ -793,6 +793,7 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$10,000",
+      "tier": "M",
       "notes": "\"Matching Gifts: employees' charitable gifts to a nonprofit or a higher education institution will be matched, dollar for dollar up to $10,000 annually.\" (2023 CSR report)"
     },
     "volunteerMatch": {
@@ -802,6 +803,7 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "1",
+      "tier": "S",
       "notes": "\"Volunteer Paid Time Off: employees are encouraged to use eight hours of company time to volunteer at a nonprofit of their choice.\" (8 hours ÷ 8)"
     }
   },
@@ -855,6 +857,7 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "1",
+      "tier": "S",
       "notes": "\"15 paid holidays, including one “spirit day” where our employees may volunteer in their community, and one personal day\" (Corporate Responsibility report)"
     }
   },
@@ -946,6 +949,7 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "1",
+      "tier": "S",
       "notes": "\"Volunteer / Employee Engagement: One day of paid time each year for volunteer and employee engagement activities.\""
     }
   },
@@ -1122,7 +1126,8 @@
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$2.50",
-      "annualMax": "$200.00"
+      "annualMax": "$200.00",
+      "tier": "S"
     },
     "volunteerTimeOff": {
       "status": "unknown"
