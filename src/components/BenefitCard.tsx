@@ -11,7 +11,8 @@ type BenefitCardProps = {
   /**
    * How the benefit ranks against other companies'. The heart of an offered
    * benefit fills a third, two thirds or all the way by tier; without one it is
-   * just an outline. Hovering a tiered heart says how good the benefit is.
+   * just an outline. Hovering the heart says how good the benefit is, or
+   * that we don't know the details.
    */
   tier?: Tier;
   /** Shown only when the benefit is offered. Items with no value are skipped. */
@@ -40,12 +41,15 @@ const STATUS_DISPLAY = {
 export function BenefitCard({ title, status, tier, details = [] }: BenefitCardProps) {
   const display = STATUS_DISPLAY[status];
   const tierDisplay = tier ? TIER_DISPLAY[tier] : undefined;
+  const heartDisplay = tierDisplay ?? UNTIERED_DISPLAY;
   const heart = status === "program" && (
-    <HeartIcon
-      fill={(tierDisplay ?? UNTIERED_DISPLAY).fill}
-      label={["offered", tierDisplay?.label].filter(Boolean).join(", ")}
-      className="h-6 w-auto"
-    />
+    <Tooltip text={heartDisplay.label}>
+      <HeartIcon
+        fill={heartDisplay.fill}
+        label={tierDisplay ? `offered, ${tierDisplay.label}` : UNTIERED_DISPLAY.label}
+        className="h-6 w-auto"
+      />
+    </Tooltip>
   );
   const items =
     status === "program"
@@ -56,7 +60,7 @@ export function BenefitCard({ title, status, tier, details = [] }: BenefitCardPr
     <Card size="md" tone={display.tone}>
       <div className="flex items-center justify-between gap-3">
         <h2 className="font-bold">{title}</h2>
-        {heart && tierDisplay ? <Tooltip text={tierDisplay.label}>{heart}</Tooltip> : heart}
+        {heart}
       </div>
       {items.length > 0 && <DescriptionList items={items} className="mt-2" />}
       {display.note && (

@@ -7,10 +7,11 @@ const details = [
 ];
 
 describe("BenefitCard", () => {
-  it("shows an outline heart labeled offered and only the details that have values", () => {
+  it("shows an outline heart, labeled and hovered as offered with details unknown, and only the details that have values", () => {
     render(<BenefitCard title="Donation matching" status="program" details={details} />);
     expect(screen.getByRole("heading", { name: "Donation matching" })).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "offered" })).toHaveAttribute("fill", "none");
+    expect(screen.getByRole("img", { name: "Offered, but details unknown" })).toHaveAttribute("fill", "none");
+    expect(screen.getByText("Offered, but details unknown")).toHaveAttribute("aria-hidden");
     expect(screen.getByText("Match ratio")).toBeInTheDocument();
     expect(screen.getByText("1:1")).toBeInTheDocument();
     expect(screen.queryByText("Annual max")).toBeNull();
