@@ -26,14 +26,13 @@
       "ratio": "1:1",
       "annualMax": "$10,000",
       "tier": "M",
-      "notes": "Retirees with 15+ years of service may also request matching grants for their donations, up to $5,000 annually!"
+      "notes": "\"Your charitable donations to eligible charities are matched 1:1 [...] up to $10,000 per year\n\nYou can also refer nonprofits for Adobe product donations.\n\nRetirees who have a minimum of 15 years of service at Adobe and who are age 50 or older may also request matching grants for their donations in June and December each year, up to $5,000 annually.\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$10,000.00",
       "tier": "L",
-      "notes": "Combined with donation match"
+      "notes": "\"[...] time spent volunteering earns $25 per hour to donate to an eligible charity of your choice, up to $10,000 per year. The $10,000 annual cap includes both 1:1 matches and volunteer hour grants\""
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -124,13 +123,14 @@
       "ratio": "1:1",
       "annualMax": "$10,000",
       "tier": "M",
-      "notes": "Staff can also donate publicly traded stock and have it matched by the Foundation. Each year on Giving Tuesday, the Foundation double matches all donations recorded on that day."
+      "notes": "\"The [Amgen Foundation Matching Gift Program] matches every dollar donated to qualified nonprofits in the U.S. and Puerto Rico, from $50 to $10,000 annually per staff member. Staff can also donate publicly traded stock and have it matched by the Foundation. Each year on Giving Tuesday, the Foundation double matches all donations recorded on that day.\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
       "annualMax": "$2,000.00",
-      "tier": "L"
+      "tier": "L",
+      "notes": "\"For each volunteer hour logged by Amgen staff [...] the Amgen Foundation will donate $25 per staff volunteer hour, up to an annual maximum of $2,000.\""
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -147,14 +147,14 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$10,000",
-      "tier": "M"
+      "tier": "M",
+      "notes": "\"When you give money to an eligible organization, we’ll match your donations one-for-one\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$10,000.00",
       "tier": "L",
-      "notes": "Combined with donation match"
+      "notes": "\"If you choose to donate your time, we’ll contribute $25 for every hour you volunteer. Whether you donate time or money, Apple will match your contributions up to $10,000 a year.\""
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -232,18 +232,19 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$5,000",
-      "tier": "S"
+      "tier": "S",
+      "notes": "\"Autodesk will match up to $5,000 of your charitable donations each year.\""
     },
     "volunteerMatch": {
       "status": "program",
       "tier": "M",
-      "notes": "For every 10 hours of volunteer time, you’ll receive a $100 Cause Card to donate to a nonprofit of your choice."
+      "notes": "\"For every 10 hours of volunteer time, you’ll receive a $100 Cause Card to donate to a nonprofit of your choice.\""
     },
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "6",
       "tier": "L",
-      "notes": "Pro bono and sabbatical volunteer opportunities are also available.\n\nIf you work 20–29 hours a week, you can volunteer up to 3 days (24 hours) per year."
+      "notes": "\"If you work 30 or more hours a week, you can volunteer up to 48 hours per year on company time. If you work 20–29 hours a week, you can volunteer up to 24 hours per year.\"\n\n\"Pro bono and sabbatical volunteer opportunities are also available.\""
     }
   },
   {
@@ -390,9 +391,7 @@
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$15.00",
-      "annualMax": "$5,000.00",
-      "tier": "M",
-      "notes": "Combined with donation match. \"We'll award grants of $15 for every hour an Associate or their eligible family member volunteers.\""
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -448,19 +447,20 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$10,000",
-      "tier": "M"
+      "tier": "M",
+      "notes": "\"Up to US$10,000 in matching gifts per employee per calendar year\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$10,000.00",
       "tier": "M",
-      "notes": "Combined with donation match"
+      "notes": "\"US$10 per hour of volunteer time for eligible volunteer efforts\""
     },
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "10",
-      "tier": "L"
+      "tier": "L",
+      "notes": "\"10 paid days off each calendar year for employees to volunteer through our Time2Give program\""
     }
   },
   {
@@ -674,6 +674,7 @@
   {
     "slug": "federal-reserve-bank-of-san-francisco",
     "name": "Federal Reserve Bank of San Francisco",
+    "verified": "both",
     "donationMatch": {
       "status": "unknown"
     },
@@ -681,7 +682,9 @@
       "status": "unknown"
     },
     "volunteerTimeOff": {
-      "status": "program"
+      "status": "program",
+      "paidTime": "2",
+      "tier": "S"
     }
   },
   {
@@ -718,7 +721,8 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$5,000",
-      "tier": "S"
+      "tier": "S",
+      "notes": "\"The GE Foundation created the concept of a corporate matching gift program in 1954 to support employees in their personal philanthropy/charitable giving by providing a 1:1 match.\"\n\n\"Eligible GE participants can match up to USD $5,000 each calendar year\""
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -816,21 +820,22 @@
   {
     "slug": "google",
     "name": "Google",
-    "verified": "company",
-    "sources": [
-      "https://blog.google/company-news/outreach-and-initiatives/google-org/wrapping-year-impact-holiday-giving/"
-    ],
+    "verified": "employee",
     "donationMatch": {
       "status": "program",
-      "annualMax": "$6,000",
-      "tier": "M",
-      "notes": "\"Year round, Google.org matches up to $6,000 in employee donations to nonprofits of their choice.\" (Google blog post about 2017; no newer official figure found)"
+      "annualMax": "$10,000",
+      "tier": "M"
     },
     "volunteerMatch": {
-      "status": "unknown"
+      "status": "program",
+      "grantPerHour": "$10.00",
+      "annualMax": "$2,500.00",
+      "tier": "M"
     },
     "volunteerTimeOff": {
-      "status": "unknown"
+      "status": "program",
+      "paidTime": "2.5",
+      "tier": "M"
     }
   },
   {
@@ -863,19 +868,19 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$5,000",
-      "tier": "S"
+      "tier": "S",
+      "notes": "\"The HPE Foundation has increased the annual HPE Gives matching to $5000 for each employee (effective 8/1/2018), which may be allocated to match monetary donations or donations of volunteer time.\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$5,000.00",
-      "tier": "M",
-      "notes": "Combined with donation match"
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "8",
-      "tier": "L"
+      "tier": "L",
+      "notes": "\"The company offers 60 hours of volunteer time off (VTO)\""
     }
   },
   {
@@ -1016,7 +1021,8 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$5,000",
-      "tier": "S"
+      "tier": "S",
+      "notes": "\"We match up to $5,000 (or equivalent outside the US) in donations by employees to eligible charitable organizations.\""
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -1024,7 +1030,8 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "5",
-      "tier": "M"
+      "tier": "M",
+      "notes": "\"Through our We Care and Give Back program, we empower our employees to take up to 40 hours of paid time off each year to volunteer for causes they believe in.\""
     }
   },
   {
@@ -1180,7 +1187,8 @@
       "notes": "\"Our employee matching gifts program, Give with Liberty, extends across the US and Canada, offering a 100% company match on qualified charitable contributions, with no upper limit.\" (No cap, so Max left blank.)"
     },
     "volunteerMatch": {
-      "status": "unknown"
+      "status": "program",
+      "notes": "Not a per-hour grant: \"all employees who volunteer and track their time are eligible for a $500 volunteer grant in our quarterly drawings to donate to a nonprofit of their choice.\""
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1203,9 +1211,7 @@
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$10.00",
-      "annualMax": "$15,000.00",
-      "tier": "M",
-      "notes": "Combined with donation match. \"This benefit can either be used to match donations, or can be unlocked with volunteer time at a rate of $10* for every hour logged.\""
+      "tier": "M"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1341,14 +1347,14 @@
       "status": "program",
       "ratio": "1:1",
       "annualMax": "$15,000",
-      "tier": "L"
+      "tier": "L",
+      "notes": "\"One-to-one match limit of up to a combined\nUSD 15,000, or local equivalent, per eligible\nemployee, per calendar year\""
     },
     "volunteerMatch": {
       "status": "program",
       "grantPerHour": "$25.00",
-      "annualMax": "$15,000.00",
       "tier": "L",
-      "notes": "Combined with donation match"
+      "notes": "\" Volunteer time matched at USD 25 per hour\""
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1375,13 +1381,16 @@
   {
     "slug": "netflix",
     "name": "Netflix",
-    "verified": "company",
+    "verified": "both",
     "sources": [
       "https://jobs.netflix.com/work-life-philosophy"
     ],
     "donationMatch": {
       "status": "program",
-      "notes": "\"We want to do our part to support you and the organizations important to you by matching your monetary donations and volunteer time through our Employee Giving Program.\" Ratio and cap not stated."
+      "ratio": "2:1",
+      "annualMax": "$10,000",
+      "tier": "L",
+      "notes": "\"We want to do our part to support you and the organizations important to you by matching your monetary donations and volunteer time through our Employee Giving Program.\""
     },
     "volunteerMatch": {
       "status": "program",
@@ -1445,9 +1454,7 @@
       "notes": "\"Matching Gifts: We amplify personal donations of time and money, up to $10,000 per year.\" Also: \"New-Hire Grants: We welcome new employees with a $25 gift to donate to a charity of their choice\""
     },
     "volunteerMatch": {
-      "status": "program",
-      "annualMax": "$10,000.00",
-      "notes": "Combined with donation match. \"We amplify personal donations of time and money, up to $10,000 per year.\" Hourly rate not stated."
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "program",
@@ -1531,9 +1538,7 @@
       "notes": "\"Each employee* is eligible for up to $15,500 in matching contributions from the Pacific Life Foundation, matching donations to eligible charities, colleges & universities, volunteer time, and through United Way.\""
     },
     "volunteerMatch": {
-      "status": "program",
-      "annualMax": "$15,500.00",
-      "notes": "Combined with donation match. \"We further support volunteer efforts with matching donations and volunteer grants.\" Hourly rate not stated."
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -1800,7 +1805,7 @@
       "ratio": "1:1",
       "annualMax": "$10,000",
       "tier": "M",
-      "notes": "Employees are also eligible for special grant programs tied to volunteering and tenure milestones."
+      "notes": "\"Our employees maximize their impact to causes they care about through up to $10,000 in matching gifts annually. Employees are also eligible for special grant programs tied to volunteering and tenure milestones.\""
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -1808,7 +1813,8 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "7",
-      "tier": "L"
+      "tier": "L",
+      "notes": "\"Salesforce employees get seven paid days of volunteer time off (VTO) each year.\""
     }
   },
   {
@@ -1823,7 +1829,7 @@
       "ratio": "1:1",
       "annualMax": "$1,000",
       "tier": "S",
-      "notes": "New hires also receive a monetary reward to donate to eligible charity of their choice"
+      "notes": "\"1-to-1 match of their charitable donations up to $1,000 per year. New hires receive a monetary reward to donate to eligible charity of\ntheir choices.\""
     },
     "volunteerMatch": {
       "status": "program",
@@ -1833,33 +1839,8 @@
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "2.5",
-      "tier": "M"
-    }
-  },
-  {
-    "slug": "splunk",
-    "name": "Splunk",
-    "verified": "company",
-    "sources": [
-      "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/people/employee-giving.html"
-    ],
-    "donationMatch": {
-      "status": "program",
-      "annualMax": "$10,000",
       "tier": "M",
-      "notes": "Splunk is now part of Cisco; splunk.com's giving page redirects to Cisco's program. \"Up to US$10,000 in matching gifts per employee per calendar year\""
-    },
-    "volunteerMatch": {
-      "status": "program",
-      "grantPerHour": "$10.00",
-      "tier": "M",
-      "notes": "\"US$10 per hour of volunteer time for eligible volunteer efforts\""
-    },
-    "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "10",
-      "tier": "L",
-      "notes": "\"10 paid days off each calendar year for employees to volunteer through our Time2Give program\""
+      "notes": "\"20 hours of paid time off for volunteer activities\""
     }
   },
   {
@@ -1897,9 +1878,7 @@
       "notes": "\"You may request a Starbucks Giving Match for your personal financial donations of $5 or more to qualified nonprofit organizations.\" \"Active Starbucks partners may request up to $1,000 per fiscal year through the Starbucks Giving Match program, using any combination of volunteer hours and personal financial donations...\""
     },
     "volunteerMatch": {
-      "status": "program",
-      "annualMax": "$1,000.00",
-      "notes": "Combined with donation match. \"You may request a Starbucks Giving Match for each hour you volunteer or perform community service for a qualified nonprofit organization.\" Hourly rate not stated."
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "unknown"
@@ -2015,17 +1994,18 @@
       "ratio": "1:1",
       "annualMax": "$5,000",
       "tier": "S",
-      "notes": "An additional 1:1 match up to $10,000 per employee each year is extended during the \"Season of Giving Campaign\". Retirees are also included in this seasonal campaign."
+      "notes": "\"Annual Matching Gifts Program — Donations are matched 1:1 up to $5,000 per employee each year. Season of Giving Campaign — Donations made via payroll deduction are matched 1:1 up to $10,000 per employee each year. We extend this same match to our retirees as part of this seasonal campaign.\""
     },
     "volunteerMatch": {
       "status": "program",
       "tier": "M",
-      "notes": "$500 grant after 50 hours as part of the \"Dollars for Doers\" Program"
+      "notes": "\"Dollars for Doers Program — When an employee volunteers 50 hours in a calendar year, Hershey rewards their volunteer service by providing a $500 grant to the nonprofit of their choice.\""
     },
     "volunteerTimeOff": {
       "status": "program",
       "paidTime": "2",
-      "tier": "S"
+      "tier": "S",
+      "notes": "\"Hershey offers up to two days of paid time off per year for employees to volunteer with the nonprofit organizations of their choice\""
     }
   },
   {
@@ -2117,8 +2097,9 @@
     "donationMatch": {
       "status": "program",
       "ratio": "1:1",
-      "annualMax": "$1,000",
-      "tier": "S"
+      "annualMax": "$5,000",
+      "tier": "S",
+      "notes": "\"Employees [...] each receive up to 16 paid volunteer hours and a corporate match on their donations of up to $5,000 annually. \""
     },
     "volunteerMatch": {
       "status": "unknown"
@@ -2219,9 +2200,7 @@
       "notes": "\"You may qualify to direct up to $2,000 in Community Care Grants to any of more than 1 million eligible charities each year by: • Volunteering in your community and recording your volunteer hours on the Community Care Portal. • Giving financially by payroll deduction or credit card any time of year via the Community Care Portal.\""
     },
     "volunteerMatch": {
-      "status": "program",
-      "annualMax": "$2,000.00",
-      "notes": "Combined with donation match. Community Care Grants can be earned by \"Volunteering in your community and recording your volunteer hours on the Community Care Portal.\""
+      "status": "program"
     },
     "volunteerTimeOff": {
       "status": "program",
@@ -2272,26 +2251,6 @@
     },
     "volunteerTimeOff": {
       "status": "unknown"
-    }
-  },
-  {
-    "slug": "youtube",
-    "name": "YouTube",
-    "donationMatch": {
-      "status": "program",
-      "ratio": "1:1",
-      "annualMax": "$10,000",
-      "tier": "M"
-    },
-    "volunteerMatch": {
-      "status": "program",
-      "grantPerHour": "$10.00",
-      "tier": "M"
-    },
-    "volunteerTimeOff": {
-      "status": "program",
-      "paidTime": "2.5",
-      "tier": "M"
     }
   },
   {
