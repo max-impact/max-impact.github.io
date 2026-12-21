@@ -5,7 +5,7 @@ import { daysText } from "@/lib/companies/format";
 import type { Sort, SortDirection, SortKey } from "@/lib/companies/sort";
 import { HeartIcon } from "./HeartIcon";
 import { SortableHeader } from "./SortableHeader";
-import { TIER_DISPLAY } from "./tierDisplay";
+import { TIER_DISPLAY, UNTIERED_DISPLAY } from "./tierDisplay";
 import { Tooltip } from "./Tooltip";
 import { VerifiedBadge } from "./VerifiedBadge";
 
@@ -65,26 +65,22 @@ type BenefitHeartProps = {
 };
 
 /**
- * Filled when offered: a third, two-thirds or all of the way by tier, fully
- * without one. Outline for anything else (not found or unconfirmed). With a
- * detail, hovering shows it; the heart then sits above the row's link, so it
- * links to the company's page too (out of the tab order: the row's link is
- * the one to tab to).
+ * When offered, filled a third, two-thirds or all of the way by tier, or just
+ * an outline without one. Nothing shows when it isn't offered (not found or
+ * unconfirmed), but screen readers still hear so. With a detail, hovering
+ * shows it; the heart then sits above the row's link, so it links to the
+ * company's page too (out of the tab order: the row's link is the one to tab
+ * to).
  */
 function BenefitHeart({ benefit, name, href, detail }: BenefitHeartProps) {
-  const offered = benefit.status === "program";
-  const tier = offered && "tier" in benefit && benefit.tier ? TIER_DISPLAY[benefit.tier] : undefined;
-  const label = [
-    `${name} ${offered ? "offered" : "not offered"}`,
-    tier?.label,
-    detail,
-  ]
-    .filter(Boolean)
-    .join(", ");
+  if (benefit.status !== "program") {
+    return <span className="sr-only">{`${name} not offered`}</span>;
+  }
+  const tier = "tier" in benefit && benefit.tier ? TIER_DISPLAY[benefit.tier] : undefined;
+  const label = [`${name} offered`, tier?.label, detail].filter(Boolean).join(", ");
   const heart = (
     <HeartIcon
-      variant={offered ? "filled" : "outline"}
-      fill={tier?.fill}
+      fill={(tier ?? UNTIERED_DISPLAY).fill}
       label={label}
       className="mx-auto h-5 w-auto"
     />
@@ -101,8 +97,6 @@ function BenefitHeart({ benefit, name, href, detail }: BenefitHeartProps) {
 
 type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
   companies: Company[];
-  /** Visible title. Without one, name the table another way (aria-labelledby). */
-  caption?: string;
   /**
    * Each company's number in the Rank column. Without it, rows are numbered
    * in order: 1, 2, 3.
@@ -114,8 +108,9 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
 };
 
 /**
- * Companies in the given order, numbered by rank, with a heart per benefit, filled by how the
- * benefit compares where it has a tier, and a verified badge by the name of
+ * Companies in the given order, numbered by rank, with a heart per offered
+ * benefit, filled by how the benefit compares where it has a tier (HeartKey
+ * explains them), and a verified badge by the name of
  * verified companies (unverified ones get none). Each row is one link to the
  * company's page: the name's link is stretched over the row.
  *
@@ -125,7 +120,6 @@ type TopCompaniesTableProps = ComponentPropsWithoutRef<"table"> & {
  */
 export function TopCompaniesTable({
   companies,
-  caption,
   ranks,
   sort,
   onSort,
@@ -139,11 +133,6 @@ export function TopCompaniesTable({
       className={`-mx-2 w-[calc(100%+--spacing(4))] border-collapse text-left sm:mx-0 sm:w-full ${className}`.trim()}
       {...props}
     >
-      {caption && (
-        <caption className="mb-3 pl-2 text-left text-xl font-bold italic tracking-tight sm:pl-0">
-          {caption}
-        </caption>
-      )}
       <thead>
         <tr className="border-b-2 border-ink/20 text-xs text-ink-secondary sm:text-sm">
           <ColumnHeader label="Rank" sortProps={sortProps("rank")} className="py-2 pl-2 font-semibold sm:pl-3">

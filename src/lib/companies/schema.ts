@@ -12,8 +12,8 @@ const DetailText = z.string().min(1).optional();
 
 /**
  * How a benefit compares with other companies' (Sheet columns "Donation Match:
- * Rank", "Volunteer Match: Rank" and "VTO: Rank"): S is offered but relatively
- * low, M is pretty good, L is top tier. Absent when the Sheet has no tier for it.
+ * Rank", "Volunteer Match: Rank" and "VTO: Rank"): shown as good (S), great
+ * (M) and best (L). Absent when the Sheet has no tier for it.
  */
 export const TierSchema = z.enum(["S", "M", "L"]);
 export type Tier = z.infer<typeof TierSchema>;

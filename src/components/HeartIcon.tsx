@@ -14,28 +14,30 @@ function heightForArea(area: number): number {
   return low + (high - low) * (at - i);
 }
 
+const TONES = { accent: "text-accent", ink: "text-ink" };
+
 type HeartIconProps = {
-  /** filled: solid in the accent. outline: an empty, ink-colored outline. */
-  variant: "filled" | "outline";
   /**
-   * For a filled heart, how much of its area is filled, from the bottom up:
-   * 0 to 1. Below 1 the rest shows as an accent outline. Defaults to 1.
+   * How much of the heart's area is filled, from the bottom up: 0 (just the
+   * outline) to 1 (solid). Defaults to 1.
    */
   fill?: number;
+  /** accent: the site accent. ink: the text color, for examples (the hearts' key). */
+  tone?: keyof typeof TONES;
   /** Accessible name. Omit to make the heart decorative. */
   label?: string;
   className?: string;
 };
 
 /** A single heart, the same shape as the nav hearts. */
-export function HeartIcon({ variant, fill = 1, label, className = "" }: HeartIconProps) {
-  const filled = variant === "filled";
-  const partial = filled && fill < 1;
+export function HeartIcon({ fill = 1, tone = "accent", label, className = "" }: HeartIconProps) {
+  const solid = fill >= 1;
+  const partial = fill > 0 && !solid;
   return (
     <svg
       viewBox="-8 -2 116 100"
-      className={`shrink-0 ${filled ? "text-accent" : "text-ink/70"} ${className}`.trim()}
-      fill={filled && !partial ? "currentColor" : "none"}
+      className={`shrink-0 ${TONES[tone]} ${className}`.trim()}
+      fill={solid ? "currentColor" : "none"}
       stroke="currentColor"
       strokeWidth="8"
       strokeLinejoin="round"

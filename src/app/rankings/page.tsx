@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HeartKey } from "@/components/HeartKey";
 import { PageColumn } from "@/components/PageColumn";
 import { SortableCompaniesTable } from "@/components/SortableCompaniesTable";
 import { getTopCompanies } from "@/lib/companies";
@@ -18,10 +19,11 @@ export default function RankingsPage() {
       <p className="mt-2 leading-relaxed text-ink-secondary">
         Every company we track, verified or not, best first. Tap a column to sort by it.
       </p>
+      <HeartKey className="mt-4" />
       <SortableCompaniesTable
         companies={getTopCompanies()}
         aria-labelledby="rankings-heading"
-        className="mt-6"
+        className="mt-4"
       />
     </PageColumn>
   );

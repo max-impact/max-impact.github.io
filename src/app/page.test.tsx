@@ -25,6 +25,13 @@ describe("Home", () => {
     ).toBeInTheDocument();
   });
 
+  it("explains the hearts above the top companies", () => {
+    render(<Home />);
+    const key = screen.getByRole("list", { name: "Heart key" });
+    const table = screen.getByRole("table", { name: "Top companies" });
+    expect(key.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   it("lists the top companies by rank, each linking to its page", () => {
     render(<Home />);
     const table = screen.getByRole("table", { name: "Top companies" });
@@ -38,15 +45,14 @@ describe("Home", () => {
         "href",
         `/company/${company.slug}`,
       );
-      // A verified badge for verified companies only, then a heart per benefit.
+      // A verified badge for verified companies only, then a heart per offered benefit.
       const badge = within(rows[i]).queryByRole("img", { name: /^Verified by/ });
-      if (company.verified) {
-        expect(badge).toBeInTheDocument();
-        expect(within(rows[i]).getAllByRole("img")).toHaveLength(4);
-      } else {
-        expect(badge).not.toBeInTheDocument();
-        expect(within(rows[i]).getAllByRole("img")).toHaveLength(3);
-      }
+      if (company.verified) expect(badge).toBeInTheDocument();
+      else expect(badge).not.toBeInTheDocument();
+      const offered = [company.donationMatch, company.volunteerMatch, company.volunteerTimeOff].filter(
+        (benefit) => benefit.status === "program",
+      );
+      expect(within(rows[i]).queryAllByRole("img", { name: / offered/ })).toHaveLength(offered.length);
     });
   });
 

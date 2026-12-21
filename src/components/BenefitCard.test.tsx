@@ -7,19 +7,19 @@ const details = [
 ];
 
 describe("BenefitCard", () => {
-  it("shows a filled heart labeled offered and only the details that have values", () => {
+  it("shows an outline heart labeled offered and only the details that have values", () => {
     render(<BenefitCard title="Donation matching" status="program" details={details} />);
     expect(screen.getByRole("heading", { name: "Donation matching" })).toBeInTheDocument();
-    expect(screen.getByRole("img", { name: "offered" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "offered" })).toHaveAttribute("fill", "none");
     expect(screen.getByText("Match ratio")).toBeInTheDocument();
     expect(screen.getByText("1:1")).toBeInTheDocument();
     expect(screen.queryByText("Annual max")).toBeNull();
   });
 
   it.each([
-    ["S", "offered, relatively low", true, "Nice"],
-    ["M", "offered, pretty good", true, "Pretty good"],
-    ["L", "offered, top tier", false, "Really great!"],
+    ["S", "offered, Good", true, "Good"],
+    ["M", "offered, Great", true, "Great"],
+    ["L", "offered, Best", false, "Best"],
   ] as const)(
     "tier %s: labels the heart %s, fills it by rank and has a tooltip",
     (tier, label, partial, tooltip) => {
@@ -31,17 +31,12 @@ describe("BenefitCard", () => {
     },
   );
 
-  it("ignores the tier when the benefit isn't offered", () => {
-    render(<BenefitCard title="Donation matching" status="none" tier="L" />);
-    expect(screen.getByRole("img", { name: "not found" })).toBeInTheDocument();
-  });
-
   it.each([
-    ["none", "not found", /didn’t find this benefit/],
-    ["unknown", "unconfirmed", /couldn’t confirm/],
-  ] as const)("%s: shows a heart labeled %s with a note and no details", (status, label, note) => {
-    render(<BenefitCard title="Donation matching" status={status} details={details} />);
-    expect(screen.getByRole("img", { name: label })).toBeInTheDocument();
+    ["none", /didn’t find this benefit/],
+    ["unknown", /couldn’t confirm/],
+  ] as const)("%s: shows no heart, a note and no details", (status, note) => {
+    render(<BenefitCard title="Donation matching" status={status} tier="L" details={details} />);
+    expect(screen.queryByRole("img")).toBeNull();
     expect(screen.getByText(note)).toBeInTheDocument();
     expect(screen.queryByText("1:1")).toBeNull();
   });
