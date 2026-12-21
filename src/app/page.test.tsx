@@ -52,7 +52,7 @@ describe("Home", () => {
       const offered = [company.donationMatch, company.volunteerMatch, company.volunteerTimeOff].filter(
         (benefit) => benefit.status === "program",
       );
-      expect(within(rows[i]).queryAllByRole("img", { name: / offered/ })).toHaveLength(offered.length);
+      expect(within(rows[i]).queryAllByRole("img", { name: / offered/i })).toHaveLength(offered.length);
     });
   });
 

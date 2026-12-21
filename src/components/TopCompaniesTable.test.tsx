@@ -15,11 +15,13 @@ describe("TopCompaniesTable", () => {
   it("links the name and shows a heart only for offered benefits", () => {
     render(<TopCompaniesTable companies={[acme]} />);
     expect(screen.getByRole("link", { name: "Acme" })).toHaveAttribute("href", "/company/acme");
-    // Offered without a tier: just the outline.
-    const offered = screen.getByRole("img", { name: "Donation matching offered" });
+    // Offered without a tier: just the outline, saying so on hover.
+    const offered = screen.getByRole("img", { name: "Donation matching: Offered, but details unknown" });
     expect(offered).toHaveAttribute("fill", "none");
     expect(offered.querySelectorAll("path")).toHaveLength(1);
-    expect(screen.getAllByRole("img", { name: /offered/ })).toHaveLength(1);
+    expect(screen.getByText("Offered, but details unknown")).toHaveAttribute("aria-hidden");
+    expect(offered.closest("a")).toHaveAttribute("href", "/company/acme");
+    expect(screen.getAllByRole("img", { name: /offered/i })).toHaveLength(1);
     expect(screen.getByText("Volunteer matching not offered")).toHaveClass("sr-only");
     expect(screen.getByText("Volunteer time off not offered")).toHaveClass("sr-only");
   });

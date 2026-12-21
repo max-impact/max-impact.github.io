@@ -67,17 +67,18 @@ type BenefitHeartProps = {
 /**
  * When offered, filled a third, two-thirds or all of the way by tier, or just
  * an outline without one. Nothing shows when it isn't offered (not found or
- * unconfirmed), but screen readers still hear so. With a detail, hovering
- * shows it; the heart then sits above the row's link, so it links to the
- * company's page too (out of the tab order: the row's link is the one to tab
- * to).
+ * unconfirmed), but screen readers still hear so. Hovering shows the detail,
+ * or for an outline with none, "Offered, but details unknown"; the heart then
+ * sits above the row's link, so it links to the company's page too (out of
+ * the tab order: the row's link is the one to tab to).
  */
 function BenefitHeart({ benefit, name, href, detail }: BenefitHeartProps) {
   if (benefit.status !== "program") {
     return <span className="sr-only">{`${name} not offered`}</span>;
   }
   const tier = "tier" in benefit && benefit.tier ? TIER_DISPLAY[benefit.tier] : undefined;
-  const label = [`${name} offered`, tier?.label, detail].filter(Boolean).join(", ");
+  const hover = detail ?? (tier ? undefined : UNTIERED_DISPLAY.label);
+  const label = tier || detail ? [`${name} offered`, tier?.label, detail].filter(Boolean).join(", ") : `${name}: ${hover}`;
   const heart = (
     <HeartIcon
       fill={(tier ?? UNTIERED_DISPLAY).fill}
@@ -85,10 +86,10 @@ function BenefitHeart({ benefit, name, href, detail }: BenefitHeartProps) {
       className="mx-auto h-5 w-auto"
     />
   );
-  if (!detail) return heart;
+  if (!hover) return heart;
   return (
     <Link href={href} tabIndex={-1} className="flex justify-center">
-      <Tooltip text={detail} className="z-10">
+      <Tooltip text={hover} className="z-10">
         {heart}
       </Tooltip>
     </Link>
