@@ -2,6 +2,7 @@ import { BrandTitle } from "@/components/BrandTitle";
 import { ButtonLink } from "@/components/Button";
 import { CompanySearchForm } from "@/components/CompanySearchForm";
 import { FeaturedPrograms } from "@/components/FeaturedPrograms";
+import { HeartKey } from "@/components/HeartKey";
 import { PageCard } from "@/components/PageCard";
 import { TopCompaniesTable } from "@/components/TopCompaniesTable";
 import { getCompanyOptions, getTopCompanies } from "@/lib/companies";
@@ -12,10 +13,15 @@ export default function Home() {
       centered
       after={
         <>
-          <section aria-label="Top companies">
+          <section aria-labelledby="top-companies-heading">
+            <h2 id="top-companies-heading" className="text-xl font-bold italic tracking-tight">
+              Top companies
+            </h2>
+            <HeartKey className="mt-2" />
             <TopCompaniesTable
               companies={getTopCompanies(10)}
-              caption="Top companies"
+              aria-labelledby="top-companies-heading"
+              className="mt-4"
             />
             <div className="mt-6 flex justify-end">
               <ButtonLink href="/rankings" variant="tertiary">

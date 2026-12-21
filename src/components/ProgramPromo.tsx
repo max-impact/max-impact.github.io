@@ -16,7 +16,7 @@ export function ProgramPromo({ program }: { program: Program }) {
         <ul className="mt-6 grid gap-5 sm:grid-cols-2">
           {promo.highlights.map(({ title, text }) => (
             <li key={title} className="flex gap-3">
-              <HeartIcon variant="filled" className="mt-1 h-4 w-auto" />
+              <HeartIcon className="mt-1 h-4 w-auto" />
               <div>
                 <h3 className="font-bold">{title}</h3>
                 <p className="mt-1 text-sm leading-relaxed text-ink-secondary">{text}</p>

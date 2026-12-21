@@ -12,12 +12,18 @@ const acme: Company = {
 };
 
 describe("TopCompaniesTable", () => {
-  it("links the name and fills a heart only for offered benefits", () => {
+  it("links the name and shows a heart only for offered benefits", () => {
     render(<TopCompaniesTable companies={[acme]} />);
     expect(screen.getByRole("link", { name: "Acme" })).toHaveAttribute("href", "/company/acme");
-    expect(screen.getByRole("img", { name: "Donation matching offered" })).toHaveAttribute("fill", "currentColor");
-    expect(screen.getByRole("img", { name: "Volunteer matching not offered" })).toHaveAttribute("fill", "none");
-    expect(screen.getByRole("img", { name: "Volunteer time off not offered" })).toHaveAttribute("fill", "none");
+    // Offered without a tier: just the outline, saying so on hover.
+    const offered = screen.getByRole("img", { name: "Donation matching: Offered, but details unknown" });
+    expect(offered).toHaveAttribute("fill", "none");
+    expect(offered.querySelectorAll("path")).toHaveLength(1);
+    expect(screen.getByText("Offered, but details unknown")).toHaveAttribute("aria-hidden");
+    expect(offered.closest("a")).toHaveAttribute("href", "/company/acme");
+    expect(screen.getAllByRole("img", { name: /offered/i })).toHaveLength(1);
+    expect(screen.getByText("Volunteer matching not offered")).toHaveClass("sr-only");
+    expect(screen.getByText("Volunteer time off not offered")).toHaveClass("sr-only");
   });
 
   it("numbers each row by rank in a Rank column", () => {
@@ -41,9 +47,9 @@ describe("TopCompaniesTable", () => {
   });
 
   it.each([
-    ["S", "relatively low"],
-    ["M", "pretty good"],
-    ["L", "top tier"],
+    ["S", "Good"],
+    ["M", "Great"],
+    ["L", "Best"],
   ] as const)("names donation tier %s as %s", (tier, label) => {
     render(<TopCompaniesTable companies={[{ ...acme, donationMatch: { status: "program", tier } }]} />);
     expect(screen.getByRole("img", { name: `Donation matching offered, ${label}` })).toBeInTheDocument();
@@ -56,14 +62,14 @@ describe("TopCompaniesTable", () => {
       />,
     );
     expect(
-      screen.getByRole("img", { name: "Volunteer time off offered, pretty good, 2.5 days" }),
+      screen.getByRole("img", { name: "Volunteer time off offered, Great, 2.5 days" }),
     ).toBeInTheDocument();
     expect(screen.getByText("2.5 days")).toHaveAttribute("aria-hidden");
   });
 
   it("tiers volunteer matching too", () => {
     render(<TopCompaniesTable companies={[{ ...acme, volunteerMatch: { status: "program", tier: "M" } }]} />);
-    expect(screen.getByRole("img", { name: "Volunteer matching offered, pretty good" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Volunteer matching offered, Great" })).toBeInTheDocument();
   });
 
   it("shows the annual max on hover and names it for screen readers", () => {
@@ -73,7 +79,7 @@ describe("TopCompaniesTable", () => {
       />,
     );
     const heart = screen.getByRole("img", {
-      name: "Donation matching offered, top tier, $20,000 annual max",
+      name: "Donation matching offered, Best, $20,000 annual max",
     });
     expect(heart.closest("a")).toHaveAttribute("href", "/company/acme");
     expect(heart.closest("a")).toHaveAttribute("tabindex", "-1");

@@ -17,4 +17,11 @@ describe("RankingsPage", () => {
       );
     });
   });
+
+  it("explains the hearts above the table", () => {
+    render(<RankingsPage />);
+    const key = screen.getByRole("list", { name: "Heart key" });
+    const table = screen.getByRole("table", { name: "Company rankings" });
+    expect(key.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
 });
